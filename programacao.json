@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T16:11:36.463714-03:00",
+ "gerado_em": "2026-11-28T21:20:40.063498-03:00",
  "mes": {
   "postados": 13,
   "teto": 93,
@@ -10,7 +10,7 @@
    "ativo": false,
    "manual": true,
    "cadencia": "manual (Metricool)",
-   "na_fila": 35,
+   "na_fila": 36,
    "ultimo_post": "2026-11-20",
    "dias_parado": 8,
    "parado": true,
@@ -77,13 +77,13 @@
      "quando": "2026-12-04T21:30:00-03:00"
     },
     {
-     "video_id": "5VryqAW8h-4",
-     "titulo": "Esses caras estão construindo o Batmóvel na vida real",
+     "video_id": "cYnwSHC7Bok",
+     "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
      "quando": "2026-12-05T21:30:00-03:00"
     },
     {
-     "video_id": "cYnwSHC7Bok",
-     "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
+     "video_id": "5VryqAW8h-4",
+     "titulo": "Esses caras estão construindo o Batmóvel na vida real",
      "quando": "2026-12-06T21:30:00-03:00"
     },
     {
