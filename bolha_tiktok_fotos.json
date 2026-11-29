@@ -1055,7 +1055,7 @@
 "v": 431
 }
 ],
-"views": 4707
+"views": 4716
 },
 "7693291794297015604": {
 "titulo": "o alien muda de forma dependendo de quem ele usou #alien #xenomorfo #...",
@@ -6761,9 +6761,13 @@
 {
 "t": 1795933358,
 "v": 1181
+},
+{
+"t": 1795940606,
+"v": 1182
 }
 ],
-"views": 1181
+"views": 1182
 },
 "7710603106383449351": {
 "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores b...",
@@ -6936,6 +6940,10 @@
 {
 "t": 1795918863,
 "v": 352
+},
+{
+"t": 1795940606,
+"v": 352
 }
 ],
 "views": 352
@@ -7050,6 +7058,10 @@
 },
 {
 "t": 1795918863,
+"v": 13600
+},
+{
+"t": 1795940606,
 "v": 13600
 }
 ],
