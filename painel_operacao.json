@@ -2886,9 +2886,9 @@
   {
    "tipo": "Short",
    "titulo": "Ela tentou fazer o lançador de gancho do Batman de verdade (canal 2)",
-   "etapa": "pronto pra publicar (tudo preenchido no canal 2 com 3 produtos, capa conferida e o Mewtwo como vídeo relacionado; data aprovada por você: terça 01/12 às 18h; a janela está aberta no Mac, parada no botão Programar; youtube.com/shorts/_mLnMJzU2B4)",
+   "etapa": "agendado ter 01/12 às 18h (você confirmou em 01/12; não conferi no Studio; youtube.com/shorts/_mLnMJzU2B4)",
    "responsavel": "Leme",
-   "falta_murilo": "na janela aberta, conferir 01/12 às 18:00 e clicar em Programar. Se a janela fechar, abrir https://studio.youtube.com/channel/UCo9m5c9tfbQ7NTWefLN24-Q/videos/short?d=ud&udvid=_mLnMJzU2B4 (se cair em outra página, clicar em Editar rascunho, canto de cima à direita), ir em Visibilidade, Programar, 01/12 às 18:00 e clicar em Programar",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -4757,9 +4757,11 @@
    "video": "TikTok parado desde 20/11",
    "o_que": "no terminal do Leme no Maestri: digitar /mcp e logar no Metricool; e aprovar o comando que ele pede (atualiza o repo e hospeda os vídeos do TikTok). Plano pronto: 02 teia, 03 Mewtwo, 04 Pokémon no Subnautica, 05 bateria",
    "onde": "Decidir",
-   "status": "aberta",
-   "chave": "leme:tiktok-metricool-login-0112"
+   "status": "feita",
+   "chave": "leme:tiktok-metricool-login-0112",
+   "fechada_em": "2026-12-01T01:24-03:00",
+   "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
   }
  ],
- "gerado_em": "2026-12-01T01:23-03:00"
+ "gerado_em": "2026-12-01T01:24-03:00"
 }
