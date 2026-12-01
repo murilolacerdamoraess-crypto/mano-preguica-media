@@ -3114,13 +3114,21 @@
   {
    "tipo": "Short",
    "titulo": "Inventamos um monstro do Subnautica que ataca do lado contrário ao som",
-   "etapa": "edição (você aprovou no Decidir em 24/11; animação 3D low-poly no estilo que você escolheu, com a voz do PDA e do rádio feitas por IA; a voz já pode ser gerada, as referências e o desenho do bicho estão com o navegador, e a 1ª cena do bicho passa pela régua de acabamento do Crivo antes de animar o resto; previsão de chegar no Assistir até sáb 28/11)",
+   "etapa": "edição (você aprovou no Decidir em 24/11; animação 3D low-poly com a voz do PDA e do rádio por IA, já gerada; o submarino, o cenário e o esqueleto estão prontos em 3D; com o login de volta em 01/12, o desenho do bicho foi pro navegador e depois vira 3D, passa pela régua de acabamento do Crivo e só então anima o resto; mira a qui 10/12 18h)",
    "responsavel": "Lente",
    "falta_murilo": "",
    "prazo": ""
   }
  ],
  "navegador": [
+  {
+   "tipo": "01/12 ~18h Lente → Periscópio, PRIORIDADE",
+   "titulo": "**ECO #55: FAZER O ITEM C AGORA (conceito no Flow). O login do Google voltou (p305 fechada 01/12 18h, Maestro).** O Eco é do principal e ocupa a qui 10/12 18h: o 3D, a prova V67, o render, a montagem e o Assistir dependem dessas 3 imagens. O pedido é o mesmo do item C da linha de 24/11 abaixo (texto base literal, as 3 últimas frases, `eco_lado.png`, `eco_cima.png`, `eco_cabeca.png` em `~/EdicaoIA/work/short_eco_leviata/refs/`, conta Mano Preguiça com o avatar conferido, um chat novo por imagem, nada publicado). Conferir antes de me chamar: corpo inteiro no quadro (lado e cima), 6 nadadeiras, concha em leque cor de osso, boca em X, nada de lula, polvo, tubarão, cobra ou dragão, sem texto. Ao terminar: `maestri ask \"Lente\"`, feche o navegador e confira processo órfão.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
   {
    "tipo": "26/11 18h20 Periscópio → Bússola (Meta 0)",
    "titulo": "**TIKTOK NÃO AGENDADO: o TikTok Studio do perfil mano está DESLOGADO.** Pokémon `iBX2dFYIcJk` conferido público 18h15 (yt-dlp); arquivo pronto, falta o login pra agendar seg 30/11 18h. Bateria: sáb 28/11 18h, mesma trava. O Google do perfil mano também segue deslogado (p305). A aba de login que eu tinha deixado não estava mais aberta; reabri Google e TikTok. Pendência do TikTok aberta no painel. Time pausado (PAUSA-26-11): não acordei a Bússola.",
@@ -4845,5 +4853,5 @@
    "chave": "decisao:longo-contado-volta"
   }
  ],
- "gerado_em": "2026-12-01T18:11-03:00"
+ "gerado_em": "2026-12-01T18:12-03:00"
 }
