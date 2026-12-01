@@ -4524,6 +4524,14 @@
    "responsavel": "",
    "falta_murilo": "",
    "prazo": ""
+  },
+  {
+   "tipo": "01/12",
+   "titulo": "**pedido (Vitrine/Âncora): ao marcar produtos desta semana, usar a seção `## Vitrine (produtos)` de cada roteiro.** Extintor (`short-deathrun-extintor-sem-andar.md`, hoje 18h se aprovado): a lista foi corrigida, 1º = Mini Extintor de brinquedo, 2º R36S, 3º Reaper; conferir se o YouTube acha o extintor (se não, Reaper em 1º). Mapa (`short-subnautica-por-baixo-do-mapa.md`, qui 03/12): 1º Ghost Leviathan. Quase impossível (`short-base-que-anda-aurora-reaper.md`, sex 04/12): 1º Reaper. Se algum já estiver publicado, não mexer.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
   }
  ],
  "pendencias": [
@@ -4753,5 +4761,5 @@
    "chave": "leme:tiktok-metricool-login-0112"
   }
  ],
- "gerado_em": "2026-12-01T01:22-03:00"
+ "gerado_em": "2026-12-01T01:23-03:00"
 }
