@@ -4829,7 +4829,17 @@
    "onde": "Decidir",
    "status": "aberta",
    "chave": "tiktok:ganhos:2026-11"
+  },
+  {
+   "id": "p311",
+   "aberta_em": "2026-12-01T11:29-03:00",
+   "agente": "Sextante",
+   "video": "Longo contado volta ou não (34 leviatãs)",
+   "o_que": "decidir se o longo contado (narração sobre o jogo) volta: o dos 34 leviatãs fez 3.578 views em 20 dias (o dobro de um longo normal), mas o público assiste só 26% (meta 30%) e precisou de 3 versões. 3 opções e a sugestão no placar de formatos, seção 'Decisão que você deixou pra depois dos números'",
+   "onde": "Decidir",
+   "status": "aberta",
+   "chave": "decisao:longo-contado-volta"
   }
  ],
- "gerado_em": "2026-12-01T11:25-03:00"
+ "gerado_em": "2026-12-01T11:29-03:00"
 }
