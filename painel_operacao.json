@@ -4723,7 +4723,17 @@
    "o_que": "No Chrome do agente (perfil mano), deixei duas abas de login: uma do Google (conta manopreguicacontato, é a p305) e uma do TikTok (conta @manopreguica). Entre nas duas; a senha é você que digita. Sem o TikTok, o vídeo do Pokémon não é agendado pra seg 30/11 18h, nem o da bateria pra sáb 28/11 18h.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p309",
+   "aberta_em": "2026-12-01T01:12-03:00",
+   "agente": "Leme",
+   "video": "TikTok parado desde 20/11",
+   "o_que": "no terminal do Leme no Maestri: digitar /mcp e logar no Metricool; e aprovar o comando que ele pede (atualiza o repo e hospeda os vídeos do TikTok). Plano pronto: 02 teia, 03 Mewtwo, 04 Pokémon no Subnautica, 05 bateria",
+   "onde": "Decidir",
+   "status": "aberta",
+   "chave": "leme:tiktok-metricool-login-0112"
   }
  ],
- "gerado_em": "2026-12-01T01:10-03:00"
+ "gerado_em": "2026-12-01T01:12-03:00"
 }
