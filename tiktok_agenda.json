@@ -378,6 +378,67 @@
    "metricool_id": null,
    "status": "agendado",
    "agendado_por": "tiktok-web"
+  },
+  {
+   "video_id": "XwpnJaFxWSk",
+   "quando": "2026-11-21T18:00:00-03:00",
+   "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores burlam um deles",
+   "metricool_id": null,
+   "status": "publicado",
+   "agendado_por": "tiktok-web",
+   "conferido": "2026-11-22T09:55-03:00 (TikTok Studio, conteúdo; conferência feita na manhã de 22/11, não às 18h05 de 21/11)",
+   "views_conferencia": 229,
+   "curtidas": 21,
+   "comentarios": 0,
+   "print": "~/EdicaoIA/provas_publicacao/tiktok_capsula_22-11_conferencia.png"
+  },
+  {
+   "video_id": "H9afjwf8wIc",
+   "quando": "2026-11-23T18:00:00-03:00",
+   "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante",
+   "metricool_id": null,
+   "status": "agendado",
+   "agendado_por": "tiktok-web"
+  },
+  {
+   "video_id": "1fd8I1HEeAA",
+   "quando": "2026-11-26T18:00:00-03:00",
+   "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar o jogo saindo de lá",
+   "metricool_id": null,
+   "status": "agendado",
+   "agendado_por": "tiktok-web"
+  },
+  {
+   "video_id": "8TO6GuNGHNo",
+   "quando": "2026-12-02T18:00:00-03:00",
+   "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
+   "metricool_id": 448834913,
+   "status": "agendado",
+   "agendado_por": "metricool"
+  },
+  {
+   "video_id": "iBX2dFYIcJk",
+   "quando": "2026-12-03T18:00:00-03:00",
+   "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
+   "metricool_id": 448834964,
+   "status": "agendado",
+   "agendado_por": "metricool"
+  },
+  {
+   "video_id": "cYnwSHC7Bok",
+   "quando": "2026-12-05T18:00:00-03:00",
+   "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
+   "metricool_id": 448834988,
+   "status": "agendado",
+   "agendado_por": "metricool"
+  },
+  {
+   "video_id": "ov_w_YyWk90",
+   "quando": "2026-12-07T18:00:00-03:00",
+   "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
+   "metricool_id": 448835024,
+   "status": "agendado",
+   "agendado_por": "metricool"
   }
  ]
 }
