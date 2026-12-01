@@ -2709,14 +2709,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
-   "etapa": "agendado (sai qui 26/11 às 18h no principal, na playlist VIDEOS CURTOS; youtube.com/shorts/iBX2dFYIcJk)",
-   "responsavel": "Periscópio",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "Estão fundindo jogos com inteligência artificial",
    "etapa": "roteiro (na fila, espera a fila do Gravar baixar de 8 roteiros; versão 5 no modo notícia: abre na TNT do Minecraft jogando um inimigo do Skyrim pro alto e pergunta como um jogo roda dentro do outro; mostra a casinha, a água e o inimigo desviando do bloco, a IA e a onda, responde e fecha na água do Minecraft num rio do Skyrim; uns 90 s)",
    "responsavel": "Tarrafa",
@@ -2832,14 +2824,6 @@
    "titulo": "Ele fez a luva do One Punch Man, e testou o que ela não consegue explodir",
    "etapa": "edição (título escolhido por você em 12/11: \"Esse cara fez a luva do One Punch Man e saiu socando tudo até uma coisa não explodir\"; canal 2; você gravou as 15 frases em 11 e 12/11, uns 2:38 de takes; o roteiro virou a sua fala; está na fila de edição depois dos vídeos do principal; versão 3; sai dom 22/11 às 18h)",
    "responsavel": "Tesoura",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
-   "titulo": "Se você jogou Subnautica, a sua bateria sumia na zona de lava",
-   "etapa": "agendado (sex 27/11 às 18h no principal, youtube.com/shorts/cYnwSHC7Bok, programado conferido na API pelo Vigia em 23/11)",
-   "responsavel": "Periscópio",
    "falta_murilo": "",
    "prazo": ""
   },
@@ -4735,5 +4719,5 @@
    "chave": "leme:tiktok-metricool-login-0112"
   }
  ],
- "gerado_em": "2026-12-01T01:12-03:00"
+ "gerado_em": "2026-12-01T01:15-03:00"
 }
