@@ -915,11 +915,11 @@
   },
   {
    "id": "R115",
-   "titulo": "No longo de desafio gravado, a frase confiante do Murilo volta, com a voz dele, colada no erro que vem logo depois.",
+   "titulo": "No longo de desafio gravado, a frase confiante do Murilo fica no lugar dela e o corte vai seco pro erro; se o erro vem minutos depois, a narração lembra a frase numa linha, no passado.",
    "onde": "[[caderno-de-desafios]] do Farol (mapa de emoção do D1 e do D7) e o roteiro de montagem do longo de desafio. Não entra em Short nem em longo narrado (C95).",
-   "confianca": "fraca (1 vídeo de referência, sem teste no canal).",
-   "status": "volta pro Farol (não sobe)",
-   "simples": "Quando você fala com certeza na gameplay (\"agora vai\", \"esse aqui não me pega\") e logo depois dá errado, o longo guarda essa sua fala e toca ela de novo, com a sua voz, bem antes do erro. É o que o MrBeast faz: \"o carro foi benzido, nada pode dar errado\", e na cena seguinte a batida."
+   "confianca": "fraca (1 vídeo de referência, sem teste no canal). Sobe como teste nos próximos longos de desafio (D1 e D7), pelo C99.",
+   "status": "aguardando",
+   "simples": "Quando você fala com certeza na gameplay (\"agora vai\", \"esse aqui não me pega\") e logo depois dá errado, a edição deixa essa sua fala no lugar dela e corta direto pro erro, pra quem assiste ainda ter a sua certeza na cabeça quando vem o tombo, como o MrBeast faz com \"nada pode dar errado\" e a batida logo em seguida. Se o erro vier minutos depois, você lembra numa frase da narração, tipo \"e eu tinha acabado de falar que esse não me pegava\", sem repetir o trecho."
   },
   {
    "id": "R116",
@@ -4739,5 +4739,5 @@
    "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
   }
  ],
- "gerado_em": "2026-12-01T01:27-03:00"
+ "gerado_em": "2026-12-01T01:28-03:00"
 }
