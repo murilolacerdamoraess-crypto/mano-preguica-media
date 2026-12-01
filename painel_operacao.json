@@ -912,68 +912,44 @@
    "confianca": "forte (9 vídeos, sem sobreposição, nas duas redes). Ressalva: a marca \"com risco\" foi dada depois de saber o resultado em parte dos casos; daqui pra frente o Sonar marca antes, na pauta. Não proíbe nada (pedido de 14/11, \"não ser muito restritivo\") e não mexe nos 3 por semana (R82, C8).",
    "status": "aguardando",
    "simples": "No canal secundário, na hora de escolher os 3 Shorts da semana de gente construindo ou tentando alguma coisa, vão na frente os que têm risco, tamanho ou valor dito no título (como o traje de FNAF que esmaga quem veste, 366 mil views em 7 dias) e a construção sem risco (como o PS2 virando portátil, 5 mil) só entra quando não houver uma com risco pronta. Nada fica proibido: a sem risco continua saindo, só não toma a vaga de uma com risco."
+  },
+  {
+   "id": "R115",
+   "titulo": "No longo de desafio gravado, a frase confiante do Murilo volta, com a voz dele, colada no erro que vem logo depois.",
+   "onde": "[[caderno-de-desafios]] do Farol (mapa de emoção do D1 e do D7) e o roteiro de montagem do longo de desafio. Não entra em Short nem em longo narrado (C95).",
+   "confianca": "fraca (1 vídeo de referência, sem teste no canal).",
+   "status": "aguardando",
+   "simples": "Quando você fala com certeza na gameplay (\"agora vai\", \"esse aqui não me pega\") e logo depois dá errado, o longo guarda essa sua fala e toca ela de novo, com a sua voz, bem antes do erro. É o que o MrBeast faz: \"o carro foi benzido, nada pode dar errado\", e na cena seguinte a batida."
+  },
+  {
+   "id": "R116",
+   "titulo": "No longo de desafio gravado, regra mudada no meio se diz na hora, com a regra do começo e o motivo.",
+   "onde": "[[caderno-de-desafios]] do Farol (D1 e D7) e o roteiro de montagem do longo de desafio. Completa a R94, que cuida só da escolha feita antes de começar. Não entra em longo narrado (C95).",
+   "confianca": "fraca (1 vídeo de referência, sem teste no canal).",
+   "status": "aguardando",
+   "simples": "Se você muda alguma coisa no meio do desafio (ligar o escudo do Cyclops, recarregar, trocar de veículo), fala na hora: \"eu falei lá no começo que era X, só que aconteceu Y, então dessa vez Z\". Assim quem assiste vê a regra e o motivo e não acha que você roubou, como o MrBeast faz quando abre uma exceção na viagem."
   }
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
-  },
-  {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
-  },
-  {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -4763,5 +4739,5 @@
    "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
   }
  ],
- "gerado_em": "2026-12-01T01:24-03:00"
+ "gerado_em": "2026-12-01T01:25-03:00"
 }
