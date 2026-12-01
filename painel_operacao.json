@@ -2988,14 +2988,6 @@
    "prazo": ""
   },
   {
-   "tipo": "Short",
-   "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho (canal 2)",
-   "etapa": "agendado (qui 26/11 às 18h no canal 2, youtube.com/shorts/ov_w_YyWk90, programado conferido na API pelo Vigia em 23/11)",
-   "responsavel": "Leme",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
    "tipo": "Tarefa",
    "titulo": "Pacote de chamadas premium (curtir, hype, inscrever, sininho, compartilhar e membro em 3D, com a preguiça de vinil apertando o inscrever)",
    "etapa": "edição (ordem pronta 04/11; começa por um teste de 10 s, depois do #36 v4)",
@@ -4721,5 +4713,5 @@
    "chave": "leme:tiktok-metricool-login-0112"
   }
  ],
- "gerado_em": "2026-12-01T01:16-03:00"
+ "gerado_em": "2026-12-01T01:19-03:00"
 }
