@@ -918,16 +918,16 @@
    "titulo": "No longo de desafio gravado, a frase confiante do Murilo volta, com a voz dele, colada no erro que vem logo depois.",
    "onde": "[[caderno-de-desafios]] do Farol (mapa de emoção do D1 e do D7) e o roteiro de montagem do longo de desafio. Não entra em Short nem em longo narrado (C95).",
    "confianca": "fraca (1 vídeo de referência, sem teste no canal).",
-   "status": "aguardando",
+   "status": "volta pro Farol (não sobe)",
    "simples": "Quando você fala com certeza na gameplay (\"agora vai\", \"esse aqui não me pega\") e logo depois dá errado, o longo guarda essa sua fala e toca ela de novo, com a sua voz, bem antes do erro. É o que o MrBeast faz: \"o carro foi benzido, nada pode dar errado\", e na cena seguinte a batida."
   },
   {
    "id": "R116",
    "titulo": "No longo de desafio gravado, regra mudada no meio se diz na hora, com a regra do começo e o motivo.",
    "onde": "[[caderno-de-desafios]] do Farol (D1 e D7) e o roteiro de montagem do longo de desafio. Completa a R94, que cuida só da escolha feita antes de começar. Não entra em longo narrado (C95).",
-   "confianca": "fraca (1 vídeo de referência, sem teste no canal).",
+   "confianca": "fraca (1 vídeo de referência, sem teste no canal). Sobe como teste nos próximos longos de desafio (D1 e D7), pelo C99: lido no 21º dia de cada um (comentários de \"roubou\" e queda de retenção no trecho da mudança).",
    "status": "aguardando",
-   "simples": "Se você muda alguma coisa no meio do desafio (ligar o escudo do Cyclops, recarregar, trocar de veículo), fala na hora: \"eu falei lá no começo que era X, só que aconteceu Y, então dessa vez Z\". Assim quem assiste vê a regra e o motivo e não acha que você roubou, como o MrBeast faz quando abre uma exceção na viagem."
+   "simples": "Se você muda alguma coisa no meio do desafio (ligar o escudo do Cyclops, recarregar, trocar de veículo), fala na hora: \"eu falei lá no começo que era X, só que aconteceu Y, então dessa vez Z\". Assim quem assiste vê a regra e o motivo e não acha que você roubou, como o MrBeast faz quando abre uma exceção na viagem. É o jeito, falado do seu jeito, não uma frase pra decorar, e vale como teste nos próximos 2 desafios."
   }
  ],
  "equipe": [
@@ -4739,5 +4739,5 @@
    "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
   }
  ],
- "gerado_em": "2026-12-01T01:25-03:00"
+ "gerado_em": "2026-12-01T01:27-03:00"
 }
