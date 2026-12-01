@@ -954,6 +954,42 @@
  ],
  "backlog": [
   {
+   "id": "P151",
+   "titulo": "Saiu a maior atualização do Subnautica 2, e eu fui ver o que tem na região nova",
+   "rodada": "Rotina de segunda, 30/11 feita em 01/12/2026 (Sonar, depois da pausa do time): P151 a P153 e o cardápio 1",
+   "gancho": "",
+   "por_que_agora": "sai hoje às 13h; o trailer fez 1.228.730 views em 3 dias. Vale 1 a 2 semanas.",
+   "formato": "Short 1 a 1,5 min (gameplay dele + 1 min de voz)",
+   "concorrencia": "a medir depois do lançamento",
+   "status": "no backlog (nota 7,5; está no cardápio 1 como a ideia 1 do principal, com prazo curto; se o Murilo escolher, ele decide se fura a fila de roteiros, porque a janela é curta)",
+   "frente": "1 (Subnautica 2), FAST-TRACK pela janela.",
+   "pendente": ""
+  },
+  {
+   "id": "P152",
+   "titulo": "Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho",
+   "rodada": "Rotina de segunda, 30/11 feita em 01/12/2026 (Sonar, depois da pausa do time): P151 a P153 e o cardápio 1",
+   "gancho": "",
+   "por_que_agora": "saiu em 29/11/2026 e tem 304.657 views em 2 dias.",
+   "formato": "Short 2 a 3 min",
+   "concorrencia": "a versão 2 sem vídeo em português",
+   "status": "no backlog (nota 8,5 assim que o fim for confirmado; antes disso não vai pro roteirista; está no cardápio 1 como a ideia 1 do canal 2)",
+   "frente": "2 (canal 2).",
+   "pendente": ""
+  },
+  {
+   "id": "P153",
+   "titulo": "Um gatinho que bate na sua barra de tarefas está sendo mais jogado que Call of Duty na Steam",
+   "rodada": "Rotina de segunda, 30/11 feita em 01/12/2026 (Sonar, depois da pausa do time): P151 a P153 e o cardápio 1",
+   "gancho": "",
+   "por_que_agora": "está em 3º na Steam hoje, à frente do PUBG e do Call of Duty.",
+   "formato": "Short 30 a 45 s",
+   "concorrencia": "quase livre (vídeos de 77 a 4.646 views)",
+   "status": "no backlog (nota 5, TESTE; está no cardápio 1 como a ideia 4 do canal 2)",
+   "frente": "2 (outros jogos), canal 2.",
+   "pendente": ""
+  },
+  {
    "id": "P138",
    "titulo": "Ele zerou o Subnautica começando na pior cápsula do jogo, com um fabricador que erra 2 de cada 3 coisas",
    "rodada": "Rotina de segunda, 23/11/2026 (Sonar): P138 a P142",
@@ -4739,5 +4775,5 @@
    "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
   }
  ],
- "gerado_em": "2026-12-01T01:37-03:00"
+ "gerado_em": "2026-12-01T01:41-03:00"
 }
