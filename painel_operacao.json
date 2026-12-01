@@ -4666,8 +4666,10 @@
    "video": "Studio do canal 2 deslogado",
    "o_que": "entrar na conta do canal 2 na janela do Studio do MP2 (perfil mp2 do navegador do agente, já está na tela de login do Google; login é você). Sem isso o Batman não sobe pra sex 27/11 18h e os produtos da Teia ficam parados.",
    "onde": "Outro",
-   "status": "aberta",
-   "chave": "leme:mp2-studio-login"
+   "status": "feita",
+   "chave": "leme:mp2-studio-login",
+   "fechada_em": "2026-12-01T01:16-03:00",
+   "nota": "Murilo logou no Studio do canal 2 em 27/11 e agendou o Batman (01/12 18h)"
   },
   {
    "id": "p304",
@@ -4719,5 +4721,5 @@
    "chave": "leme:tiktok-metricool-login-0112"
   }
  ],
- "gerado_em": "2026-12-01T01:15-03:00"
+ "gerado_em": "2026-12-01T01:16-03:00"
 }
