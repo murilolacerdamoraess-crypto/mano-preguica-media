@@ -4720,7 +4720,9 @@
    "video": "Metricool desconectado",
    "o_que": "No terminal da Bússola, digitar /mcp, escolher o metricool e entrar com a sua conta (login é você). Sem isso ela não confere o TikTok de sex 20 a dom 22.",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "feita",
+   "fechada_em": "2026-12-01T11:25-03:00",
+   "nota": "Bússola 01/12: li o Metricool daqui (marca Mano Preguiça e agendados de 01 a 15/12). Voltaram 4 posts do TikTok pendentes: 02, 03, 05 e 07/12 às 18h."
   },
   {
    "id": "p285",
@@ -4729,7 +4731,9 @@
    "video": "Chave API teste da Anthropic vence em 7 dias",
    "o_que": "decidir se renova a chave 'API teste' da Anthropic (e-mail de 21/11, vence em 28/11); se nada usa, pode deixar vencer",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-01T11:24-03:00",
+   "nota": "Maestro 01/12: a chave venceu em 28/11 e nada quebrou; não precisa decisão."
   },
   {
    "id": "p301",
@@ -4827,5 +4831,5 @@
    "chave": "tiktok:ganhos:2026-11"
   }
  ],
- "gerado_em": "2026-12-01T11:04-03:00"
+ "gerado_em": "2026-12-01T11:25-03:00"
 }
