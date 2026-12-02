@@ -4861,7 +4861,17 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:1GgXA1l83J9vUvgLgDB6jbw7RKv0LGZhj"
+  },
+  {
+   "id": "p313",
+   "aberta_em": "2026-12-02T02:13-03:00",
+   "agente": "Tesoura",
+   "video": "Short: Luva do One Punch Man (canal 2)",
+   "o_que": "assistir a v1 e aprovar ou pedir ajuste",
+   "onde": "Assistir",
+   "status": "aberta",
+   "chave": "video:1CJao8YuuvmeG80lPkiVxmw6n6nKpcIMo"
   }
  ],
- "gerado_em": "2026-12-02T02:00-03:00"
+ "gerado_em": "2026-12-02T02:13-03:00"
 }
