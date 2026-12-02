@@ -2937,14 +2937,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Ela tentou fazer o lançador de gancho do Batman de verdade (canal 2)",
-   "etapa": "agendado ter 01/12 às 18h (você confirmou em 01/12; não conferi no Studio; youtube.com/shorts/_mLnMJzU2B4)",
-   "responsavel": "Leme",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "O maior predador do Subnautica 2 não morre, então três amigos prenderam ele onde ele nasce",
    "etapa": "gravação (texto no Gravar com 23 frases; aprovado pelo Crivo em 26/11, versão 5)",
    "responsavel": "Arpão",
@@ -4861,5 +4853,5 @@
    "chave": "decisao:longo-contado-volta"
   }
  ],
- "gerado_em": "2026-12-01T21:31-03:00"
+ "gerado_em": "2026-12-02T00:02-03:00"
 }
