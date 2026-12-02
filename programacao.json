@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T06:34:07.058446-03:00",
+ "gerado_em": "2026-12-02T18:46:50.403583-03:00",
  "mes": {
   "postados": 0,
   "teto": 93,
@@ -11,16 +11,10 @@
    "manual": true,
    "cadencia": "manual (Metricool)",
    "na_fila": 38,
-   "ultimo_post": "2026-11-26",
-   "dias_parado": 6,
-   "parado": true,
+   "ultimo_post": "2026-12-02",
+   "dias_parado": 0,
+   "parado": false,
    "agendados": [
-    {
-     "video_id": "8TO6GuNGHNo",
-     "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
-     "quando": "2026-12-02T18:00:00-03:00",
-     "fonte": "metricool"
-    },
     {
      "video_id": "iBX2dFYIcJk",
      "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
@@ -47,12 +41,12 @@
      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #shorts"
     },
     {
-     "video_id": "gRnOqCtgnA0",
-     "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts"
-    },
-    {
      "video_id": "6mmAweQoCAo",
      "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor"
+    },
+    {
+     "video_id": "gRnOqCtgnA0",
+     "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts"
     }
    ]
   },
@@ -112,23 +106,23 @@
      "quando": "2026-12-10T21:30:00-03:00"
     },
     {
+     "video_id": "6mmAweQoCAo",
+     "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor",
+     "quando": "2026-12-11T21:30:00-03:00"
+    },
+    {
      "video_id": "_YCpqe5Uxuc",
      "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
-     "quando": "2026-12-11T21:30:00-03:00"
+     "quando": "2026-12-12T21:30:00-03:00"
     },
     {
      "video_id": "F7HiSnCGUi0",
      "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
-     "quando": "2026-12-12T21:30:00-03:00"
+     "quando": "2026-12-13T21:30:00-03:00"
     },
     {
      "video_id": "gRnOqCtgnA0",
      "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts",
-     "quando": "2026-12-13T21:30:00-03:00"
-    },
-    {
-     "video_id": "6mmAweQoCAo",
-     "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor",
      "quando": "2026-12-14T21:30:00-03:00"
     },
     {
