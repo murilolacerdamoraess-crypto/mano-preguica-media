@@ -2849,11 +2849,11 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Esse cara fez dois sabres de luz de Star Wars de verdade pra um duelo ao vivo, e um quebrou 1 hora antes (canal 2)",
-   "etapa": "edição (você gravou as 14 frases em 11 e 12/11, uns 2:55 de takes; o roteiro virou a sua fala; está na fila de edição depois dos vídeos do principal; versão 9)",
-   "responsavel": "Tesoura",
-   "falta_murilo": "",
-   "prazo": ""
+   "titulo": "Esse cara tá fazendo um sabre de luz de verdade, e um erro de madrugada salvou o projeto (canal 2)",
+   "etapa": "rascunho pronto no Studio do canal 2, privado (título, descrição, capa conferida, 6 produtos, relacionado provisório no Batman, jogo, tags); vídeo da Tesoura aprovado pelo Crivo, falta você assistir e aprovar",
+   "responsavel": "Leme",
+   "falta_murilo": "depois de aprovar o vídeo, abrir https://studio.youtube.com/channel/UCo9m5c9tfbQ7NTWefLN24-Q/videos/short?d=ud&udvid=q7k1RgkWo7s, clicar em Editar rascunho (canto de cima à direita), fazer a Adequação e Programar para ter 08/12 às 18h (a aba já está aberta na Adequação)",
+   "prazo": "ter 08/12 18h"
   },
   {
    "tipo": "Short",
@@ -4863,5 +4863,5 @@
    "chave": "video:1GgXA1l83J9vUvgLgDB6jbw7RKv0LGZhj"
   }
  ],
- "gerado_em": "2026-12-02T01:46-03:00"
+ "gerado_em": "2026-12-02T02:00-03:00"
 }
