@@ -4592,6 +4592,14 @@
    "responsavel": "",
    "falta_murilo": "",
    "prazo": ""
+  },
+  {
+   "tipo": "",
+   "titulo": "FEITO 01/12 21h40 (Periscópio): produtos da Âncora da semana. Mapa (qui 03/12, crFXsVL0ayU): tinha a Caneca em 1º e o Ghost em último; refeito na ordem da Vitrine (Ghost, R36S, Reaper, Gargantuan, Sea Emperor, Switch Subnautica, Quest 3S), salvo e reconferido após recarregar (7 produtos). Quase impossível (sex 04/12, rascunho HeZzTS8mOhE): já estava na ordem da Vitrine (Reaper, R36S, Ghost, Gargantuan, Sea Emperor, Switch, Quest), nada a mudar. Extintor publicado, não mexido. Navegador fechado, sem órfão.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
   }
  ],
  "pendencias": [
@@ -4853,5 +4861,5 @@
    "chave": "decisao:longo-contado-volta"
   }
  ],
- "gerado_em": "2026-12-01T21:26-03:00"
+ "gerado_em": "2026-12-01T21:31-03:00"
 }
