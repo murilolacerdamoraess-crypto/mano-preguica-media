@@ -932,64 +932,24 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
-  },
-  {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
-  },
-  {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -2946,9 +2906,9 @@
   {
    "tipo": "Short",
    "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo quase impossível",
-   "etapa": "edição (22/11: o vídeo está no Assistir, aprovado pelo Crivo; se você aprovar, sai sáb 28/11 às 18h no principal)",
-   "responsavel": "Tesoura",
-   "falta_murilo": "assistir e aprovar o vídeo",
+   "etapa": "agendado (você aprovou e programou; sai sex 04/12 às 18h no principal)",
+   "responsavel": "Periscópio",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -3084,7 +3044,7 @@
    "titulo": "Trilhas novas por clima, pra não repetir a mesma música em todo vídeo",
    "etapa": "amostras prontas (19/11: um vídeo de 6 min com as trilhas novas tocando por clima, construção, emoção, mistério e tensão, está no Assistir; a trava que não deixa a mesma faixa em 2 dos últimos 8 vídeos já funciona desde 19/11; 05/11 você decidiu não reassinar o ElevenLabs, \"é muito caro\")",
    "responsavel": "Tesoura",
-   "falta_murilo": "ouvir as trilhas novas e escolher quais ficam",
+   "falta_murilo": "nada (você escolheu as trilhas em 24/11)",
    "prazo": ""
   },
   {
