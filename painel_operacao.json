@@ -4885,7 +4885,16 @@
    "onde": "Decidir",
    "status": "aberta",
    "chave": "eco55:3d-reprovado:caminho"
+  },
+  {
+   "id": "p315",
+   "aberta_em": "2026-12-02T11:05-03:00",
+   "agente": "Periscópio",
+   "video": "Quests pagas novas no Lurkit (02/12)",
+   "o_que": "Ver 3 quests pagas do Lurkit e dizer se algum serve: EverRail (sobrevivência num trem, YouTube 12+ min ou live de 2 h, lance seu, ângulo: sobrevivência no gelo combina, mas pede longo); MOGA TD (tower defense co-op, aceita Short, lance seu, até 09/12, ângulo: não dá pra dizer sem ver o jogo); DiscPods (corrida em arena, só YouTube longo 10+ min, lance seu, sem ângulo claro). Nenhuma mostra valor fixo, você propõe o preço. Nada foi pedido.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-02T10:56-03:00"
+ "gerado_em": "2026-12-02T11:06-03:00"
 }
