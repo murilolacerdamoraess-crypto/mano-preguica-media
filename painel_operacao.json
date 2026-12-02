@@ -4859,8 +4859,10 @@
    "video": "Short: Sabre de luz (duelo, canal 2)",
    "o_que": "assistir a v1 e aprovar ou pedir ajuste",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1GgXA1l83J9vUvgLgDB6jbw7RKv0LGZhj"
+   "status": "feita",
+   "chave": "video:1GgXA1l83J9vUvgLgDB6jbw7RKv0LGZhj",
+   "fechada_em": "2026-12-02T10:52-03:00",
+   "nota": "Murilo programou 02/12 (Studio: Programado, 8 de dez.); assistir+aprovar implícito no programar"
   },
   {
    "id": "p313",
@@ -4869,8 +4871,10 @@
    "video": "Short: Luva do One Punch Man (canal 2)",
    "o_que": "assistir a v1 e aprovar ou pedir ajuste",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1CJao8YuuvmeG80lPkiVxmw6n6nKpcIMo"
+   "status": "feita",
+   "chave": "video:1CJao8YuuvmeG80lPkiVxmw6n6nKpcIMo",
+   "fechada_em": "2026-12-02T10:52-03:00",
+   "nota": "Murilo programou 02/12 (Studio: Programado, 11 de dez.)"
   },
   {
    "id": "p314",
@@ -4883,5 +4887,5 @@
    "chave": "eco55:3d-reprovado:caminho"
   }
  ],
- "gerado_em": "2026-12-02T02:47-03:00"
+ "gerado_em": "2026-12-02T10:52-03:00"
 }
