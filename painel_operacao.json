@@ -932,24 +932,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4854,7 +4894,17 @@
    "o_que": "Ver 3 quests pagas do Lurkit e dizer se algum serve: EverRail (sobrevivência num trem, YouTube 12+ min ou live de 2 h, lance seu, ângulo: sobrevivência no gelo combina, mas pede longo); MOGA TD (tower defense co-op, aceita Short, lance seu, até 09/12, ângulo: não dá pra dizer sem ver o jogo); DiscPods (corrida em arena, só YouTube longo 10+ min, lance seu, sem ângulo claro). Nenhuma mostra valor fixo, você propõe o preço. Nada foi pedido.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p316",
+   "aberta_em": "2026-12-02T11:31-03:00",
+   "agente": "Maestro",
+   "video": "URGENTE: Drive/Gmail do canal sem espaço",
+   "o_que": "A conta Google do Mano Preguiça voltou pro plano grátis: usa 804,8 GB de 15 GB. Desde hoje 10h08 nada sobe pro Drive (o Hulk pronto e as capas estão presos) e o Gmail do canal para de receber e-mail, inclusive de patrocinador. Ver em one.google.com (conta do canal) se a assinatura venceu ou o pagamento falhou, e renovar. Assinatura é decisão sua; ninguém apaga nada.",
+   "onde": "Decidir",
+   "status": "aberta",
+   "chave": "drive:cota-excedida:2026-12-02"
   }
  ],
- "gerado_em": "2026-12-02T11:27-03:00"
+ "gerado_em": "2026-12-02T11:31-03:00"
 }
