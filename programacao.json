@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T13:19:36.801846-03:00",
+ "gerado_em": "2026-12-02T06:34:07.058446-03:00",
  "mes": {
   "postados": 0,
   "teto": 93,
@@ -10,9 +10,9 @@
    "ativo": false,
    "manual": true,
    "cadencia": "manual (Metricool)",
-   "na_fila": 36,
+   "na_fila": 38,
    "ultimo_post": "2026-11-26",
-   "dias_parado": 5,
+   "dias_parado": 6,
    "parado": true,
    "agendados": [
     {
@@ -51,8 +51,8 @@
      "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts"
     },
     {
-     "video_id": "s_TWIGeMQWc",
-     "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #shorts"
+     "video_id": "6mmAweQoCAo",
+     "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor"
     }
    ]
   },
@@ -60,81 +60,81 @@
    "ativo": true,
    "manual": false,
    "cadencia": "todo dia 21h30",
-   "na_fila": 30,
+   "na_fila": 32,
    "ultimo_post": "2026-11-18",
-   "dias_parado": 13,
+   "dias_parado": 14,
    "parado": true,
    "agendados": [],
    "previstos": [
     {
      "video_id": "H9afjwf8wIc",
      "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante",
-     "quando": "2026-12-01T21:30:00-03:00"
+     "quando": "2026-12-02T21:30:00-03:00"
     },
     {
      "video_id": "hBKPf5T3vDs",
      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #shorts",
-     "quando": "2026-12-02T21:30:00-03:00"
+     "quando": "2026-12-03T21:30:00-03:00"
     },
     {
      "video_id": "1fd8I1HEeAA",
      "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar o jogo saindo de lá",
-     "quando": "2026-12-03T21:30:00-03:00"
+     "quando": "2026-12-04T21:30:00-03:00"
     },
     {
      "video_id": "XwpnJaFxWSk",
      "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores burlam um deles",
-     "quando": "2026-12-04T21:30:00-03:00"
+     "quando": "2026-12-05T21:30:00-03:00"
     },
     {
      "video_id": "ov_w_YyWk90",
      "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
-     "quando": "2026-12-05T21:30:00-03:00"
+     "quando": "2026-12-06T21:30:00-03:00"
     },
     {
      "video_id": "iBX2dFYIcJk",
      "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
-     "quando": "2026-12-06T21:30:00-03:00"
+     "quando": "2026-12-07T21:30:00-03:00"
     },
     {
      "video_id": "cYnwSHC7Bok",
      "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
-     "quando": "2026-12-07T21:30:00-03:00"
+     "quando": "2026-12-08T21:30:00-03:00"
     },
     {
      "video_id": "aiHu__LRO7U",
      "titulo": "Esse cara construiu o Wakemaker do Subnautica 2 de verdade",
-     "quando": "2026-12-08T21:30:00-03:00"
+     "quando": "2026-12-09T21:30:00-03:00"
     },
     {
      "video_id": "5VryqAW8h-4",
      "titulo": "Esses caras estão construindo o Batmóvel na vida real",
-     "quando": "2026-12-09T21:30:00-03:00"
+     "quando": "2026-12-10T21:30:00-03:00"
     },
     {
      "video_id": "_YCpqe5Uxuc",
      "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
-     "quando": "2026-12-10T21:30:00-03:00"
+     "quando": "2026-12-11T21:30:00-03:00"
     },
     {
      "video_id": "F7HiSnCGUi0",
      "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
-     "quando": "2026-12-11T21:30:00-03:00"
+     "quando": "2026-12-12T21:30:00-03:00"
     },
     {
      "video_id": "gRnOqCtgnA0",
      "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts",
-     "quando": "2026-12-12T21:30:00-03:00"
+     "quando": "2026-12-13T21:30:00-03:00"
+    },
+    {
+     "video_id": "6mmAweQoCAo",
+     "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor",
+     "quando": "2026-12-14T21:30:00-03:00"
     },
     {
      "video_id": "s_TWIGeMQWc",
      "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #shorts",
-     "quando": "2026-12-13T21:30:00-03:00"
-    },
-    {
-     "video_id": "8TO6GuNGHNo",
-     "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
-     "quando": "2026-12-14T21:30:00-03:00"
+     "quando": "2026-12-15T21:30:00-03:00"
     }
    ],
    "proximos_da_fila": [
@@ -156,9 +156,9 @@
    "ativo": true,
    "manual": false,
    "cadencia": "toda quinta 20h",
-   "na_fila": 68,
+   "na_fila": 70,
    "ultimo_post": "2026-11-18",
-   "dias_parado": 13,
+   "dias_parado": 14,
    "parado": true,
    "agendados": [],
    "previstos": [
