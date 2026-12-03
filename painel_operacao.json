@@ -4702,18 +4702,6 @@
    "chave": "roteiro:short-collector-preso-onde-nasce-subnautica-2.md@v5"
   },
   {
-   "id": "p305",
-   "aberta_em": "2026-11-26T14:00-03:00",
-   "agente": "Periscópio",
-   "video": "URGENTE: entrar na conta Mano Preguiça no navegador do agente (perfil mano)",
-   "o_que": "Na janela do Chrome do agente que está na tela de login do Google, entre com a conta manopreguicacontato (a senha é você que digita). Sem isso não sai a capa nova do Hulk (canal 2), nem as imagens do Eco, nem o YouTube Studio do principal.",
-   "onde": "Outro",
-   "status": "feita",
-   "chave": "login:perfil-mano",
-   "fechada_em": "2026-12-01T18:11-03:00",
-   "nota": "01/12 ~18h: Murilo logou a conta do canal no perfil mano; Studio abre no principal (UCRKX-GV-beUtYs2IQD-f6jg)."
-  },
-  {
    "id": "p307",
    "aberta_em": "2026-11-26T17:30-03:00",
    "agente": "Tesoura",
@@ -4850,5 +4838,5 @@
    "chave": "periscopio:noiz-login"
   }
  ],
- "gerado_em": "2026-12-03T17:52-03:00"
+ "gerado_em": "2026-12-03T18:14-03:00"
 }
