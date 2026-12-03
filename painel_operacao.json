@@ -4766,18 +4766,6 @@
    "chave": "roteiro:short-mister-peeps-peixinho-capsula.md@v4"
   },
   {
-   "id": "p303",
-   "aberta_em": "2026-11-25T10:08-03:00",
-   "agente": "Leme",
-   "video": "Studio do canal 2 deslogado",
-   "o_que": "entrar na conta do canal 2 na janela do Studio do MP2 (perfil mp2 do navegador do agente, já está na tela de login do Google; login é você). Sem isso o Batman não sobe pra sex 27/11 18h e os produtos da Teia ficam parados.",
-   "onde": "Outro",
-   "status": "feita",
-   "chave": "leme:mp2-studio-login",
-   "fechada_em": "2026-12-01T01:16-03:00",
-   "nota": "Murilo logou no Studio do canal 2 em 27/11 e agendou o Batman (01/12 18h)"
-  },
-  {
    "id": "p304",
    "aberta_em": "2026-11-26T13:10-03:00",
    "agente": "Arpão",
@@ -4930,5 +4918,5 @@
    "fechada_em": "2026-12-02T21:27-03:00"
   }
  ],
- "gerado_em": "2026-12-03T01:06-03:00"
+ "gerado_em": "2026-12-03T01:17-03:00"
 }
