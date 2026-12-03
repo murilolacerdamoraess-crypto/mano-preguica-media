@@ -932,24 +932,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4863,7 +4903,26 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:17THb3P5udc95GkF5vkQgneEI41PNmNSz"
+  },
+  {
+   "id": "p320",
+   "aberta_em": "2026-12-03T11:08-03:00",
+   "agente": "Periscópio",
+   "video": "Lurkit: 14: Overmind (quest nova, 03/12)",
+   "o_que": "Ver a quest paga nova do Lurkit 14: Overmind e dizer se vale propor um preço: survival espacial em gravidade zero, demo na Steam, cita Subnautica e Planet Crafter, aceita vídeo ou Short ('dedicated content'), publicar em até 10 dias. Você escolhe o valor (lance); o perfil do Lurkit precisa ser completado pra enviar. Ângulo possível: o público de Subnautica reage a um jogo que se diz mais duro e sombrio que ele. Link: https://www.lurkit.com/campaigns/quests/14-overmind. Nada foi pedido ainda.",
+   "onde": "Outro",
+   "status": "aberta"
+  },
+  {
+   "id": "p321",
+   "aberta_em": "2026-12-03T11:09-03:00",
+   "agente": "Periscópio",
+   "video": "noiz deslogado",
+   "o_que": "Entrar de novo no noiz (o login venceu 02/12 17h30): o Periscópio deixa a página de login aberta no navegador dele; é só digitar o login. Sem isso ninguém vê as campanhas pagas novas.",
+   "onde": "Decidir",
+   "status": "aberta",
+   "chave": "periscopio:noiz-login"
   }
  ],
- "gerado_em": "2026-12-03T10:51-03:00"
+ "gerado_em": "2026-12-03T11:09-03:00"
 }
