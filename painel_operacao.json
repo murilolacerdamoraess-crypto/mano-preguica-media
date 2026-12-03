@@ -932,24 +932,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4684,28 +4724,6 @@
    "chave": "roteiro:short-reaper-contra-megalodon.md@v4"
   },
   {
-   "id": "p278",
-   "aberta_em": "2026-11-19T09:31-03:00",
-   "agente": "Bússola",
-   "video": "Metricool desconectado",
-   "o_que": "No terminal da Bússola, digitar /mcp, escolher o metricool e entrar com a sua conta (login é você). Sem isso ela não confere o TikTok de sex 20 a dom 22.",
-   "onde": "Outro",
-   "status": "feita",
-   "fechada_em": "2026-12-01T11:25-03:00",
-   "nota": "Bússola 01/12: li o Metricool daqui (marca Mano Preguiça e agendados de 01 a 15/12). Voltaram 4 posts do TikTok pendentes: 02, 03, 05 e 07/12 às 18h."
-  },
-  {
-   "id": "p285",
-   "aberta_em": "2026-11-21T11:33-03:00",
-   "agente": "Periscópio",
-   "video": "Chave API teste da Anthropic vence em 7 dias",
-   "o_que": "decidir se renova a chave 'API teste' da Anthropic (e-mail de 21/11, vence em 28/11); se nada usa, pode deixar vencer",
-   "onde": "Outro",
-   "status": "cancelada",
-   "fechada_em": "2026-12-01T11:24-03:00",
-   "nota": "Maestro 01/12: a chave venceu em 28/11 e nada quebrou; não precisa decisão."
-  },
-  {
    "id": "p301",
    "aberta_em": "2026-11-25T09:31-03:00",
    "agente": "Bússola",
@@ -4884,5 +4902,5 @@
    "chave": "periscopio:noiz-login"
   }
  ],
- "gerado_em": "2026-12-03T11:13-03:00"
+ "gerado_em": "2026-12-03T11:29-03:00"
 }
