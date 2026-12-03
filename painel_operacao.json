@@ -4798,17 +4798,6 @@
    "chave": "video:1YO2eyRFCBcxMvKREUzi_1BeXkZDgpGU6"
   },
   {
-   "id": "p308",
-   "aberta_em": "2026-11-26T18:16-03:00",
-   "agente": "Periscópio",
-   "video": "Entrar no TikTok no navegador do agente",
-   "o_que": "No Chrome do agente (perfil mano), deixei duas abas de login: uma do Google (conta manopreguicacontato, é a p305) e uma do TikTok (conta @manopreguica). Entre nas duas; a senha é você que digita. Sem o TikTok, o vídeo do Pokémon não é agendado pra seg 30/11 18h, nem o da bateria pra sáb 28/11 18h.",
-   "onde": "Outro",
-   "status": "cancelada",
-   "fechada_em": "2026-12-01T09:32-03:00",
-   "nota": "Maestro 01/12: o TikTok já é agendado pelo Metricool, e ler os Ganhos pelo login não adianta: o modo automático bloqueia o agente na Monetização do TikTok Studio (rotina Ganhos do TikTok desligada por isso). Trocado por pedir o número direto ao Murilo."
-  },
-  {
    "id": "p310",
    "aberta_em": "2026-12-01T09:32-03:00",
    "agente": "Sextante",
@@ -4916,5 +4905,5 @@
    "chave": "video:17THb3P5udc95GkF5vkQgneEI41PNmNSz"
   }
  ],
- "gerado_em": "2026-12-03T04:37-03:00"
+ "gerado_em": "2026-12-03T09:38-03:00"
 }
