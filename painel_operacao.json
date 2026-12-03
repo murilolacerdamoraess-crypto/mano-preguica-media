@@ -4904,7 +4904,17 @@
    "status": "feita",
    "chave": "maestro:drive-migracao-completa",
    "fechada_em": "2026-12-02T21:27-03:00"
+  },
+  {
+   "id": "p319",
+   "aberta_em": "2026-12-03T02:09-03:00",
+   "agente": "Tesoura",
+   "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
+   "o_que": "Ver o Short do Hulk (canal 2, 1:59) e aprovar ou apontar o que muda. Link: https://drive.google.com/file/d/17THb3P5udc95GkF5vkQgneEI41PNmNSz/view",
+   "onde": "Assistir",
+   "status": "aberta",
+   "chave": "video:17THb3P5udc95GkF5vkQgneEI41PNmNSz"
   }
  ],
- "gerado_em": "2026-12-03T01:55-03:00"
+ "gerado_em": "2026-12-03T02:10-03:00"
 }
