@@ -4769,18 +4769,6 @@
    "nota": "Maestro 01/12: o TikTok já é agendado pelo Metricool, e ler os Ganhos pelo login não adianta: o modo automático bloqueia o agente na Monetização do TikTok Studio (rotina Ganhos do TikTok desligada por isso). Trocado por pedir o número direto ao Murilo."
   },
   {
-   "id": "p309",
-   "aberta_em": "2026-12-01T01:12-03:00",
-   "agente": "Leme",
-   "video": "TikTok parado desde 20/11",
-   "o_que": "no terminal do Leme no Maestri: digitar /mcp e logar no Metricool; e aprovar o comando que ele pede (atualiza o repo e hospeda os vídeos do TikTok). Plano pronto: 02 teia, 03 Mewtwo, 04 Pokémon no Subnautica, 05 bateria",
-   "onde": "Decidir",
-   "status": "feita",
-   "chave": "leme:tiktok-metricool-login-0112",
-   "fechada_em": "2026-12-01T01:24-03:00",
-   "nota": "Metricool logado e hospedagem rodada em 01/12; 4 TikToks agendados (02, 03, 05 e 07/12, 18h)"
-  },
-  {
    "id": "p310",
    "aberta_em": "2026-12-01T09:32-03:00",
    "agente": "Sextante",
@@ -4878,5 +4866,5 @@
    "fechada_em": "2026-12-02T21:27-03:00"
   }
  ],
- "gerado_em": "2026-12-03T01:20-03:00"
+ "gerado_em": "2026-12-03T01:25-03:00"
 }
