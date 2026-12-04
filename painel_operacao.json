@@ -2825,14 +2825,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Ele atravessou o Subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade",
-   "etapa": "agendado (sai ter 24/11 às 18h no principal, na playlist VIDEOS CURTOS; youtube.com/shorts/crFXsVL0ayU)",
-   "responsavel": "Periscópio",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "Ele zerou o Subnautica com dias de 1 segundo, e a comida apodrecia antes de chegar na boca",
    "etapa": "gravação (texto no Gravar com 19 frases; versão 4 aprovada pelo Crivo em 18/11: o dia de 20 minutos vira 1 segundo no mod dele, os peixes que explodem voltam a cada 3 segundos, o peixe e a fruta apodrecem na hora, e no fim o peixe salgado, o foguete com mais de 24 mil dias e o que ele deixou na cápsula do tempo; uns 2 min 30)",
    "responsavel": "Tarrafa",
@@ -4838,5 +4830,5 @@
    "chave": "periscopio:noiz-login"
   }
  ],
- "gerado_em": "2026-12-03T18:14-03:00"
+ "gerado_em": "2026-12-04T00:08-03:00"
 }
