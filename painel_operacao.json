@@ -4751,17 +4751,6 @@
    "status": "aberta"
   },
   {
-   "id": "p317",
-   "aberta_em": "2026-12-02T15:27-03:00",
-   "agente": "Maestro",
-   "video": "URGENTE: Drive do canal sem espaço, migrar pra conta de 5 TB",
-   "o_que": "Dar o OK pro teste de migração: os arquivos do Drive do canal passam a pertencer à conta murilo.lacerda.moraess (5 TB), nas mesmas pastas e links, sem apagar nada. Primeiro testo com uma pasta pequena; você só entra nas duas contas uma vez pra autorizar. Até isso, nada sobe pro Drive (Hulk e capas presos).",
-   "onde": "Decidir",
-   "status": "feita",
-   "chave": "maestro:drive-migracao-5tb",
-   "fechada_em": "2026-12-02T17:27-03:00"
-  },
-  {
    "id": "p318",
    "aberta_em": "2026-12-02T17:27-03:00",
    "agente": "Maestro",
@@ -4820,5 +4809,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T15:28-03:00"
+ "gerado_em": "2026-12-04T17:30-03:00"
 }
