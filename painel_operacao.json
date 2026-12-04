@@ -928,6 +928,14 @@
    "confianca": "fraca (1 vídeo de referência, sem teste no canal). Sobe como teste nos próximos longos de desafio (D1 e D7), pelo C99: lido no 21º dia de cada um (comentários de \"roubou\" e queda de retenção no trecho da mudança).",
    "status": "aguardando",
    "simples": "Se você muda alguma coisa no meio do desafio (ligar o escudo do Cyclops, recarregar, trocar de veículo), fala na hora: \"eu falei lá no começo que era X, só que aconteceu Y, então dessa vez Z\". Assim quem assiste vê a regra e o motivo e não acha que você roubou, como o MrBeast faz quando abre uma exceção na viagem. É o jeito, falado do seu jeito, não uma frase pra decorar, e vale como teste nos próximos 2 desafios."
+  },
+  {
+   "id": "R118",
+   "titulo": "O noiz deixa de pedir login todo dia: o Periscópio lê os e-mails de quest e só pede o login no dia em que chegar uma quest paga de vídeo curto.",
+   "onde": "",
+   "confianca": "forte no problema (7 pendências, 3 leituras logadas em 25 dias); a troca depende do e-mail chegar no mesmo dia em que a quest abre, conferir na 1ª quest.",
+   "status": "aguardando",
+   "simples": "Hoje o sistema pede que você entre no noiz todo dia, porque o site te desloga 24 h depois do login, e quase nunca dá tempo: desde 09/11 o noiz ficou deslogado na maioria dos dias e, quando estava logado, não tinha quest nenhuma. A proposta é parar de pedir o login diário: o Periscópio continua lendo os e-mails do noiz todo dia (o aviso de quest paga chega por e-mail), e só quando chegar uma quest paga de Short, TikTok ou Reels ele abre uma tarefa pedindo que você entre naquele dia pra ele se inscrever."
   }
  ],
  "equipe": [
@@ -4830,5 +4838,5 @@
    "chave": "periscopio:noiz-login"
   }
  ],
- "gerado_em": "2026-12-04T00:08-03:00"
+ "gerado_em": "2026-12-04T09:32-03:00"
 }
