@@ -4847,7 +4847,25 @@
    "o_que": "Reabrir o Claude Code no terminal do Maestro (o que se chama Claude Code no Maestri): em 04/12 11h ele estava no prompt comum do Mac, e os textos das rotinas estavam sendo executados como comando, ou seja, não estão sendo feitas. Comando pra retomar a conversa de ontem: claude --resume 4f5bfbd2-79cb-48c3-be49-a2b2ff0a01dd (se perguntar se confia na pasta, escolher Yes, I trust this folder).",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p324",
+   "aberta_em": "2026-12-04T18:53-03:00",
+   "agente": "Sextante",
+   "video": "Por baixo do mapa (crFXsVL0ayU)",
+   "o_que": "Pôr o Short 'Por baixo do mapa' como vídeo relacionado em 3 Shorts: o do extintor (youtube.com/shorts/6mmAweQoCAo), o do Void (youtube.com/shorts/1fd8I1HEeAA) e o 'quase impossível' de hoje (youtube.com/shorts/HeZzTS8mOhE). Motivo: o mapa fechou 24 h com 35.555 views (10,5x a régua) e ainda sobe 4.238/h; os 3 passam a mandar gente pra ele. Também conta como 2º caso do teste T3 (Short ligado a Short).",
+   "onde": "Studio",
+   "status": "aberta"
+  },
+  {
+   "id": "p325",
+   "aberta_em": "2026-12-04T18:53-03:00",
+   "agente": "Sextante",
+   "video": "Por baixo do mapa (crFXsVL0ayU)",
+   "o_que": "Fixar um comentário no Short 'Por baixo do mapa' (youtube.com/shorts/crFXsVL0ayU) puxando pro Short do extintor. Sugestão de texto: 'Se atravessar por baixo do mapa já é loucura, esse cara zerou o Subnautica sem andar, só com um extintor: youtube.com/shorts/6mmAweQoCAo'. Pode mudar o texto como quiser.",
+   "onde": "Studio",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T18:46-03:00"
+ "gerado_em": "2026-12-04T18:53-03:00"
 }
