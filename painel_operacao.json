@@ -4751,18 +4751,6 @@
    "status": "aberta"
   },
   {
-   "id": "p316",
-   "aberta_em": "2026-12-02T11:31-03:00",
-   "agente": "Maestro",
-   "video": "URGENTE: Drive/Gmail do canal sem espaço",
-   "o_que": "A conta Google do Mano Preguiça voltou pro plano grátis: usa 804,8 GB de 15 GB. Desde hoje 10h08 nada sobe pro Drive (o Hulk pronto e as capas estão presos) e o Gmail do canal para de receber e-mail, inclusive de patrocinador. Ver em one.google.com (conta do canal) se a assinatura venceu ou o pagamento falhou, e renovar. Assinatura é decisão sua; ninguém apaga nada.",
-   "onde": "Decidir",
-   "status": "cancelada",
-   "chave": "drive:cota-excedida:2026-12-02",
-   "fechada_em": "2026-12-02T15:27-03:00",
-   "nota": "02/12 14h40: Murilo decidiu não renovar; a conta murilo.lacerda.moraess agora tem os 5 TB. Virou a migração (item novo)."
-  },
-  {
    "id": "p317",
    "aberta_em": "2026-12-02T15:27-03:00",
    "agente": "Maestro",
@@ -4832,5 +4820,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T11:07-03:00"
+ "gerado_em": "2026-12-04T15:28-03:00"
 }
