@@ -4812,7 +4812,25 @@
    "onde": "Decidir",
    "status": "aberta",
    "chave": "periscopio:noiz-login"
+  },
+  {
+   "id": "p322",
+   "aberta_em": "2026-12-04T11:06-03:00",
+   "agente": "Periscópio",
+   "video": "Quests pagas novas no Lurkit (04/12)",
+   "o_que": "Ver 2 quests pagas novas do Lurkit e dizer se alguma vale propor preço (as duas são por lance, sem valor fixo, e o perfil do Lurkit precisa ser completado pra enviar). 1) Aether & Iron (RPG narrativo numa Nova York flutuante dos anos 30): aceita vídeo curto de 30 s a 2 min com os pontos deles, publicar de 07/12 a 02/01; a página sugere média de 6.000 views por Short; ângulo possível: a Nova York real que inspirou a cidade que voa. https://www.lurkit.com/campaigns/quests/aether-iron-update-4 2) Ready or Not, The Fifth Gate: pede live de 2 h ou vídeo dedicado no YouTube mais 1 post, publicar até 20/12; a página pede inglês, francês ou alemão (marca como não atendido); ângulo: não dá pra dizer sem ver o jogo. https://www.lurkit.com/campaigns/quests/ready-or-not-the-fifth-gate-launch Nada foi pedido.",
+   "onde": "Outro",
+   "status": "aberta"
+  },
+  {
+   "id": "p323",
+   "aberta_em": "2026-12-04T11:07-03:00",
+   "agente": "Periscópio",
+   "video": "Terminal do Maestro caiu",
+   "o_que": "Reabrir o Claude Code no terminal do Maestro (o que se chama Claude Code no Maestri): em 04/12 11h ele estava no prompt comum do Mac, e os textos das rotinas estavam sendo executados como comando, ou seja, não estão sendo feitas. Comando pra retomar a conversa de ontem: claude --resume 4f5bfbd2-79cb-48c3-be49-a2b2ff0a01dd (se perguntar se confia na pasta, escolher Yes, I trust this folder).",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T10:54-03:00"
+ "gerado_em": "2026-12-04T11:07-03:00"
 }
