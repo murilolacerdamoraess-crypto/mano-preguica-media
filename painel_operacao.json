@@ -940,64 +940,24 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
-  },
-  {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
-  },
-  {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -2937,14 +2897,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo quase impossível",
-   "etapa": "publicado (sex 04/12 18h no principal; youtube.com/shorts/HeZzTS8mOhE)",
-   "responsavel": "Periscópio",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "Ela trouxe de volta o maior monstro do Subnautica e tentou zerar com dezenas deles soltos",
    "etapa": "gravação (texto no Gravar com 18 frases desde 23/11, versão 7 aprovada pelo Crivo, que explica a doença e a arma do fim do jogo em 385 palavras; antes, versão 5 versão 5 aprovada pelo Crivo, reescrita no molde de jornada: ela usou um mod pra soltar dezenas de Gargantuans, foi tudo nadando porque veículo destruído some de vez, morreu e voltou pra buscar a chave, chegou na cura com 5 de vida, e no fim construiu o Cyclops no meio deles pra fazer a última peça e decolou; sai qui 03/12 às 18h no principal se a voz chegar até sáb 28/11)",
    "responsavel": "Arpão",
@@ -4850,5 +4802,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T23:47-03:00"
+ "gerado_em": "2026-12-05T00:00-03:00"
 }
