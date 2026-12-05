@@ -4743,17 +4743,6 @@
    "status": "aberta"
   },
   {
-   "id": "p318",
-   "aberta_em": "2026-12-02T17:27-03:00",
-   "agente": "Maestro",
-   "video": "URGENTE: Drive do canal sem espaço, migrar pra conta de 5 TB",
-   "o_que": "O teste passou (pasta de 175 MB saiu da cota do canal e continua no mesmo lugar no Mac). Dar o OK pra migração completa: os ~1.700 arquivos maiores (710 GB) e a lixeira (143 GB) passam a pertencer à murilo.lacerda.moraess, em segundo plano por algumas horas, sem copiar nem apagar nada. Até isso, nada sobe pro Drive (Hulk e capas presos).",
-   "onde": "Decidir",
-   "status": "feita",
-   "chave": "maestro:drive-migracao-completa",
-   "fechada_em": "2026-12-02T21:27-03:00"
-  },
-  {
    "id": "p319",
    "aberta_em": "2026-12-03T02:09-03:00",
    "agente": "Tesoura",
@@ -4821,5 +4810,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-04T21:01-03:00"
+ "gerado_em": "2026-12-04T21:28-03:00"
 }
