@@ -439,6 +439,22 @@
    "metricool_id": 448835024,
    "status": "agendado",
    "agendado_por": "metricool"
+  },
+  {
+   "video_id": "crFXsVL0ayU",
+   "quando": "2026-12-10T18:00:00-03:00",
+   "titulo": "ele atravessou o subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade",
+   "metricool_id": 455348303,
+   "status": "agendado",
+   "agendado_por": "metricool"
+  },
+  {
+   "video_id": "6mmAweQoCAo",
+   "quando": "2026-12-12T18:00:00-03:00",
+   "titulo": "ele zerou o mod mais difícil do subnautica sem andar, só com um extintor",
+   "metricool_id": 455348354,
+   "status": "agendado",
+   "agendado_por": "metricool"
   }
  ]
 }
