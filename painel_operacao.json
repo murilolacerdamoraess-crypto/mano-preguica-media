@@ -4849,7 +4849,16 @@
    "o_que": "Ver 2 quests pagas novas do Lurkit (Spawn) e dizer se algum serve; as duas pedem LIVE, por lance, e o perfil não atende todos os requisitos. 1) Spellwreck Wizard Brawl (briga de magos no navegador): live de 120 min mais clipe de 30 a 90 s, até 11/12, pede média de 20 pessoas ao vivo; ângulo: não dá pra dizer sem ver o jogo. https://www.lurkit.com/campaigns/quests/spellwreck-wizard-brawl-on-spawn-co 2) Chaos Build (todos construindo juntos com IA): live de 90 min em inglês HOJE, sáb 05/12, 21h de Brasília, pede 10 pessoas ao vivo; sem ângulo pro canal (live em inglês). https://www.lurkit.com/campaigns/quests/chaos-build-everyone-builds-at-once-on-spawn-co Nada foi pedido.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p327",
+   "aberta_em": "2026-12-06T14:15-03:00",
+   "agente": "Periscópio",
+   "video": "Lurkit deslogado",
+   "o_que": "Entrar de novo no Lurkit (caiu em 06/12; o login é pela conta Google/Twitch, o agente não entra sozinho). A página de login fica aberta no navegador do Periscópio. Sem isso ninguém vê as quests pagas novas. Junto com o noiz (p321).",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-06T13:45-03:00"
+ "gerado_em": "2026-12-06T14:15-03:00"
 }
