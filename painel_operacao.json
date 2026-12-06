@@ -4813,17 +4813,6 @@
    "status": "aberta"
   },
   {
-   "id": "p323",
-   "aberta_em": "2026-12-04T11:07-03:00",
-   "agente": "Periscópio",
-   "video": "Terminal do Maestro caiu",
-   "o_que": "Reabrir o Claude Code no terminal do Maestro (o que se chama Claude Code no Maestri): em 04/12 11h ele estava no prompt comum do Mac, e os textos das rotinas estavam sendo executados como comando, ou seja, não estão sendo feitas. Comando pra retomar a conversa de ontem: claude --resume 4f5bfbd2-79cb-48c3-be49-a2b2ff0a01dd (se perguntar se confia na pasta, escolher Yes, I trust this folder).",
-   "onde": "Outro",
-   "status": "feita",
-   "fechada_em": "2026-12-04T19:31-03:00",
-   "nota": "Maestro de volta: sessão nova do Claude Code rodando no Maestri desde 04/12 17h49, rotinas sendo executadas"
-  },
-  {
    "id": "p324",
    "aberta_em": "2026-12-04T18:53-03:00",
    "agente": "Sextante",
@@ -4860,5 +4849,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-06T18:05-03:00"
+ "gerado_em": "2026-12-06T19:39-03:00"
 }
