@@ -1002,6 +1002,54 @@
  ],
  "backlog": [
   {
+   "id": "P154",
+   "titulo": "Ele transformou o mapa inteiro do Subnautica na Dead Zone, com um Gargantuan de vizinho, e zerou depois de 170 mortes",
+   "rodada": "Rotina de segunda, 07/12/2026 (Sonar): P154 a P157",
+   "gancho": "",
+   "por_que_agora": "saiu em 30/11/2026 e tem 154.151 views em 7 dias, com 2.710 inscritos.",
+   "formato": "Short 2 a 3 min",
+   "concorrencia": "nenhum vídeo em português sobre este feito (busca de 07/12 \"subnautica zona morta mapa inteiro\": só vídeos em inglês de outros assuntos).",
+   "status": "na fila do roteiro (posição 2 das de Subnautica, atrás da P138; não sai colada com ela, porque as duas são desafio dentro do jogo com mod; vai pro Arpão quando abrir vaga)",
+   "frente": "1 (feito no Subnautica).",
+   "pendente": ""
+  },
+  {
+   "id": "P155",
+   "titulo": "O Subnautica 2 deixou o Collector inteligente, e agora ele anda pelas pedras atrás de você",
+   "rodada": "Rotina de segunda, 07/12/2026 (Sonar): P154 a P157",
+   "gancho": "",
+   "por_que_agora": "o vídeo é da versão experimental (27/10/2026, 305.643 views); a Tar Trek levou isso pra todo mundo em 01/12/2026, e os comentários do dia ainda falam do Collector (\"this update has made everyone, including myself, absolutely TERRIFIED anytime we hear a Collector roar\", 44, no vídeo do Anthomnia de 01/12).",
+   "formato": "Short 1 a 1,5 min",
+   "concorrencia": "nenhum vídeo em português sobre o Collector da Tar Trek na busca de 07/12.",
+   "status": "no backlog (nota 7; se o Murilo gravar a P151, este comportamento pode ser o achado dela, com gameplay dele)",
+   "frente": "1 (novidade do Subnautica 2).",
+   "pendente": ""
+  },
+  {
+   "id": "P156",
+   "titulo": "Ele tinha tanto medo do Subnautica que fugia no primeiro leviatã, e passou 100 dias no Subnautica 2 em realidade virtual",
+   "rodada": "Rotina de segunda, 07/12/2026 (Sonar): P154 a P157",
+   "gancho": "",
+   "por_que_agora": "saiu em 21/11/2026 e tem 1.116.714 views; a Tar Trek pôs o Subnautica 2 na busca desta semana.",
+   "formato": "Short 2 a 3 min",
+   "concorrencia": "100 dias no Subnautica 1 existem (TROUSY 2.013.820, Xedou 1.107.464, blonkz 701.299); no Subnautica 2 em VR, nada em português na busca de 07/12.",
+   "status": "no backlog (nota 7)",
+   "frente": "1 (feito no Subnautica 2).",
+   "pendente": ""
+  },
+  {
+   "id": "P157",
+   "titulo": "Ele fez o jogo do dinossauro do Chrome de verdade, e quando o dino bate no cacto ele cai",
+   "rodada": "Rotina de segunda, 07/12/2026 (Sonar): P154 a P157",
+   "gancho": "",
+   "por_que_agora": "saiu em 05/12/2026 e tem 516.019 views em 2 dias.",
+   "formato": "Short 2 a 3 min",
+   "concorrencia": "nenhum vídeo em português sobre esta construção (busca de 07/12).",
+   "status": "na fila do roteiro (posição 2 do canal 2, atrás da P152; não sai colada com ela, porque as duas são objeto feito de verdade: entre as duas vai outra forma; vai pra Tarrafa quando abrir vaga)",
+   "frente": "2 (canal 2).",
+   "pendente": ""
+  },
+  {
    "id": "P151",
    "titulo": "Saiu a maior atualização do Subnautica 2, e eu fui ver o que tem na região nova",
    "rodada": "Rotina de segunda, 30/11 feita em 01/12/2026 (Sonar, depois da pausa do time): P151 a P153 e o cardápio 1",
@@ -4849,5 +4897,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-07T09:32-03:00"
+ "gerado_em": "2026-12-07T10:00-03:00"
 }
