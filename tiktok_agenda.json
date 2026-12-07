@@ -1,468 +1,476 @@
 {
- "_leia": "Agenda do TikTok no Metricool. O TikTok não passa pelo robô (DAILY_TT=0) e o Metricool não dá token permanente no plano grátis, então QUEM AGENDA grava aqui no mesmo passo. programacao_json.py lê isto e o painel mostra. Status real de publicação: checar_saude.py (quando houver METRICOOL_TOKEN).",
- "posts": [
-  {
-   "video_id": null,
-   "quando": "2026-09-02T18:00:00-03:00",
-   "titulo": "sobrevivi 24h",
-   "metricool_id": null,
-   "status": "publicado",
-   "agendado_por": "manual"
-  },
-  {
-   "video_id": "PfMR4CvUThA",
-   "quando": "2026-09-14T18:00:00-03:00",
-   "titulo": "o brasil está quase ganhando a copa do mundo de project zomboid",
-   "metricool_id": 374706775,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "ltppiL7lOaU",
-   "quando": "2026-09-16T18:00:00-03:00",
-   "titulo": "o maior monstro de subnautica voltou e agora ele te ouve no jogo",
-   "metricool_id": 374707194,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "vLoHwfGSffI",
-   "quando": "2026-09-18T18:00:00-03:00",
-   "titulo": "esse personagem de alien isolation morreu de verdade no twitter",
-   "metricool_id": 374707207,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "BP51Jqo1NFc",
-   "quando": "2026-09-21T18:00:00-03:00",
-   "titulo": "colocaram dinossauros no project zomboid e o jogo quebrou",
-   "metricool_id": 374707217,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "EcQSPXWiEE8",
-   "quando": "2026-09-23T18:00:00-03:00",
-   "titulo": "acharam uma criatura escondida nos arquivos de subnautica 2",
-   "metricool_id": 374707222,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "uxL1gwa0wfA",
-   "quando": "2026-09-25T18:00:00-03:00",
-   "titulo": "vazou o dlss 5 da nvidia por engano e pode ter matado os remakes",
-   "metricool_id": 379126140,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "J6XFb909Tg4",
-   "quando": "2026-09-28T18:00:00-03:00",
-   "titulo": "esse jogo mandou fita cassete pelo correio e ninguém entendia por quê",
-   "metricool_id": 379126184,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "sbaSX77OnfA",
-   "quando": "2026-09-30T18:00:00-03:00",
-   "titulo": "o sangue desse monstro derruba a nave inteira",
-   "metricool_id": 379126196,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "Ty5b7NugQNQ",
-   "quando": "2026-10-02T18:00:00-03:00",
-   "titulo": "esse monstro de subnautica 2 esconde os filhotes no meio de cópias falsas",
-   "metricool_id": 379126221,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "NzY7XmWAcso",
-   "quando": "2026-10-05T18:00:00-03:00",
-   "titulo": "o alien muda de forma dependendo de quem ele usou",
-   "metricool_id": 379126249,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "bSA49omtoY4",
-   "quando": "2026-10-07T18:00:00-03:00",
-   "titulo": "esse npc do world of warcraft tem a voz de um menino que já morreu",
-   "metricool_id": 379126289,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "DG5kj_Tyf2g",
-   "quando": "2026-10-09T18:00:00-03:00",
-   "titulo": "o jogo que o alien deveria ter copiado",
-   "metricool_id": 388564046,
-   "status": "cancelado",
-   "obs": "virou rascunho no Metricool em 05/10 a pedido do Murilo (517 views no YouTube, abaixo do piso)",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "WkcpDGnBaUc",
-   "quando": "2026-10-12T18:00:00-03:00",
-   "titulo": "subnautica tinha um buraco que ia até a lava e apagaram ele do jogo",
-   "metricool_id": 379126364,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "5F8Zkv79qZ8",
-   "quando": "2026-10-13T18:00:00-03:00",
-   "titulo": "os jogos de terror mais jogados da steam de 2015 até hoje, mês a mês",
-   "metricool_id": 392981157,
-   "status": "publicado",
-   "nota": "Ranking 09 terror do MP2, versão de 73 s (release rank-06-terror-72s). Agendado em 10/10 como teste dos Rankings no TikTok; registrado aqui pelo Leme em 12/10.",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "KYi45DujK_A",
-   "quando": "2026-10-14T18:00:00-03:00",
-   "titulo": "essa fruta de subnautica 2 é um bicho que faz filhotes dentro da sua barriga",
-   "metricool_id": 379126399,
-   "status": "publicado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "CZbwiBSKafE",
-   "quando": "2026-10-17T18:00:00-03:00",
-   "titulo": "ele afundou o subnautica 10 mil metros e achou uma mensagem de outro jogador",
-   "metricool_id": 398548981,
-   "status": "publicado",
-   "nota": "exceção aos 7 dias (41 mil em 15 h), OK do Murilo 17/10",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "GzZE02iibIA",
-   "quando": "2026-10-19T18:00:00-03:00",
-   "titulo": "esse cara tá tentando ser o homem-aranha com tecnologia de lagartixa",
-   "metricool_id": 399395246,
-   "status": "publicado",
-   "nota": "Short do MP2 (44 mil no YouTube); OK do Murilo no chat 18/10 ('pode, se n tiver nada nesse horario já'); release GzZE02iibIA",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "KjX2UtWiO7A",
-   "quando": "2026-10-22T18:00:00-03:00",
-   "titulo": "O produtor do Street Fighter pediu desculpas ao Brasil pelo Blanka",
-   "metricool_id": 401182883,
-   "status": "publicado",
-   "nota": "rotina de 19/10; 2.230 views no YouTube; release KjX2UtWiO7A; mídia copiada pro Metricool (static.metricool.com) | 20/10 11h47: #EntretenimentoEmDobro acrescentada no fim da legenda (campanha do TikTok até 31/10, Murilo confirmou); id antigo 399999364, uuid -3003796369234442965; data, mídia e PUBLIC_TO_EVERYONE conferidos depois",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "uPbMO5a3DLk",
-   "quando": "2026-10-24T18:00:00-03:00",
-   "titulo": "Esse cara descobriu uma mecânica escondida pra zerar o Subnautica",
-   "metricool_id": 405055859,
-   "status": "publicado",
-   "nota": "acerto cedo (63,1x a régua com 24 h), rotina diária de 24/10; Subnautica puro, fora da #EntretenimentoEmDobro",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "F3kaiclPuWw",
-   "quando": "2026-10-29T18:00:00-03:00",
-   "titulo": "Ela teve que construir a moto do Mario Kart World pra fantasia de Halloween",
-   "metricool_id": 406627879,
-   "status": "agendado",
-   "nota": "Short do MP2; exceção da campanha #EntretenimentoEmDobro (Murilo 20/10), 4.423 views no YouTube em 26/10 (piso 2 mil ok); TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 26/10",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "weC-ObCZ7Xw",
-   "quando": "2026-10-30T18:00:00-03:00",
-   "titulo": "Esse cara tá tentando transformar o quarto inteiro numa Pokédex",
-   "metricool_id": 406628009,
-   "status": "agendado",
-   "nota": "Short do MP2; exceção da campanha (pula 7 dias e piso, Murilo 20/10), com #EntretenimentoEmDobro; YouTube programado qui 29/10; vídeo subiu do arquivo do Drive (privado no YouTube) e a hospedagem no GitHub foi apagada depois que o Metricool copiou; TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 26/10",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "6Syk3Iw5E0U",
-   "quando": "2026-10-27T18:00:00-03:00",
-   "titulo": "Esse cara tá tentando imprimir em 3D o maior Pokémon da primeira geração",
-   "metricool_id": 406627468,
-   "status": "agendado",
-   "nota": "Short do MP2; Murilo antecipou de sáb 31/10 pra ter 27/10 (26/10, 209 mil no YouTube em 40 h); com #EntretenimentoEmDobro (Pokémon); agendado pelo Leme em 26/10",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "PBw5xlifJpM",
-   "quando": "2026-11-07T18:00:00-03:00",
-   "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo",
-   "metricool_id": 415392181,
-   "status": "agendado",
-   "nota": "rotina TikTok da semana de 03/11 (5.872 views no YouTube); agendado pelo Leme em 03/11 12h09 depois do novo login do Metricool",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "C6wqfeLVQ1s",
-   "quando": "2026-11-05T18:00:00-03:00",
-   "titulo": "Esse cara tá tentando zerar Subnautica com o oxigênio acabando rápido",
-   "metricool_id": 416451662,
-   "status": "agendado",
-   "nota": "34.999 views no YouTube, 13 dias no ar; o tiktok_semana.py pulava ele porque a sincronização do perfil casa o título com o da Pokédex (\"Esse cara tá tentando...\") e marca como postado; agendado pelo Leme em 04/11 à mão",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "lybLU6Q9xV8",
-   "quando": "2026-11-08T18:00:00-03:00",
-   "titulo": "Esse cara tinha um cartucho do Mario que valia mais de 10 mil dólares",
-   "metricool_id": 416451727,
-   "status": "agendado",
-   "nota": "Short do MP2 à mão (regra do principal: 121 mil views, 7 dias em 03/11); TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 04/11",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "5VryqAW8h-4",
-   "quando": "2026-11-10T18:00:00-03:00",
-   "titulo": "Esses caras estão construindo o Batmóvel na vida real",
-   "metricool_id": 416460397,
-   "status": "agendado",
-   "nota": "Short do MP2 (regra nova de 04/11: canal 2 vai pro TikTok); 5,7 mil views, 7 dias em 07/11; voz real, sem selo de IA; agendado pelo Leme em 04/11",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "nlNDHXyED70",
-   "quando": "2026-11-06T18:00:00-03:00",
-   "titulo": "O jogo de estratégia mais jogado da Steam mudou em 2026",
-   "metricool_id": 419225107,
-   "status": "rascunho",
-   "isAigc": false,
-   "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
-   "agendado_por": "metricool",
-   "metricool_id_antigo": 418227764
-  },
-  {
-   "video_id": "1QprFcx4k8I",
-   "quando": "2026-11-09T18:00:00-03:00",
-   "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show",
-   "metricool_id": 418227799,
-   "status": "agendado",
-   "isAigc": false,
-   "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: abaixo de 1x a régua pela regra 10, mas fica agendado (Murilo: \"não, vamos manter pq ai temos conteudo\").",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "09Iaww-aTvg",
-   "quando": "2026-11-11T18:00:00-03:00",
-   "titulo": "Qual simulador você acha que é o mais jogado da Steam?",
-   "metricool_id": 419225118,
-   "status": "rascunho",
-   "isAigc": false,
-   "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
-   "agendado_por": "metricool",
-   "metricool_id_antigo": 418227835
-  },
-  {
-   "video_id": "35MMvMmb38Y",
-   "quando": "2026-11-12T18:00:00-03:00",
-   "titulo": "O jogo de corrida mais jogado da Steam mudou em 2026",
-   "metricool_id": 419225134,
-   "status": "rascunho",
-   "isAigc": false,
-   "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
-   "agendado_por": "metricool",
-   "metricool_id_antigo": 418227852
-  },
-  {
-   "video_id": "ECIQgi3sFVY",
-   "quando": "2026-11-18T18:00:00-03:00",
-   "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99",
-   "metricool_id": 418227870,
-   "status": "agendado",
-   "isAigc": false,
-   "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views; GTA 6 fora do nicho, incluído a pedido (Maestro), na véspera do lançamento | 06/11: passa da trava dos 30 dias (79 no dia do post), mas fica como EXCEÇÃO do Murilo (\"pode manter esse do gta\"), pelo timing do lançamento em 19/11. A trava continua valendo pro resto.",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "YAXA2f5lzMs",
-   "quando": "2026-11-13T18:00:00-03:00",
-   "titulo": "Ela matou o chefe mais difícil de Elden Ring usando um tapete de dança",
-   "metricool_id": null,
-   "status": "agendado",
-   "isAigc": false,
-   "agendado_por": "tiktok-web",
-   "nota": "05/11: 1º item pelo TikTok web (Periscópio, perfil mano), conferido por ele na lista do TikTok Studio: 13/11 18:00 GMT-3, público, IA desligado. O calendário do web liberava até 30 dias à frente. | 06/11: abaixo de 1x a régua pela regra 10, mas fica agendado (Murilo: \"não, vamos manter pq ai temos conteudo\")."
-  },
-  {
-   "video_id": "wcahyOJAlmU",
-   "quando": "2026-11-06T18:00:00-03:00",
-   "titulo": "O REAPER SEMPRE TE OLHOU 😨",
-   "metricool_id": 419231137,
-   "status": "agendado",
-   "isAigc": false,
-   "agendado_por": "metricool",
-   "nota": "06/11: no lugar do Ranking da Steam (pedido do Maestro). Short do principal de fev/2026, voz real; 8.236 views, 2,17x a régua do canal. O estoque novo de 1 min+ acabou, então veio do backlog: criatura/medo e jornada, ainda não postado no TikTok (conferido no perfil). | 06/11 noite: também furava a regra de 18/08 (backlog); já tinha saído às 18h e o Murilo disse \"n precisa fazer nada com esse que ja ta postado\"."
-  },
-  {
-   "video_id": "3YLDRx25l0E",
-   "quando": "2026-11-11T18:00:00-03:00",
-   "titulo": "O MAIOR ERRO NO SUBNAUTICA HARDCORE 🪦",
-   "metricool_id": 419598180,
-   "status": "rascunho",
-   "isAigc": false,
-   "agendado_por": "metricool",
-   "nota": "06/11: no lugar do Ranking da Steam (pedido do Maestro). Short do principal de fev/2026, voz real; 3.907 views, 1,03x a régua do canal. O estoque novo de 1 min+ acabou, então veio do backlog: criatura/medo e jornada, ainda não postado no TikTok (conferido no perfil). | 06/11 noite: furava a regra de 18/08 (sem repost de backlog). Murilo autorizou e o Maestro passou pra RASCUNHO no Metricool (id novo 419598180); não publica; o 11/11 fica vazio.",
-   "metricool_id_antigo": 419231185
-  },
-  {
-   "video_id": "qV_Zq6Eb40k",
-   "quando": "2026-11-11T18:00:00-03:00",
-   "titulo": "Como o Reaper Leviatã caça suas presas no Subnautica",
-   "metricool_id": 420807388,
-   "status": "agendado",
-   "agendado_por": "metricool",
-   "nota": "acerto cedo (2,9x a régua com 24 h), rotina de 08/11; Short de 06/11, voz real (isAigc false), PUBLIC_TO_EVERYONE conferido no getScheduledPosts"
-  },
-  {
-   "video_id": "_aSy4jUW1ZY",
-   "quando": "2026-11-12T18:00:00-03:00",
-   "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água",
-   "metricool_id": 423929870,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "wGVF6ThIv9I",
-   "quando": "2026-11-14T18:00:00-03:00",
-   "titulo": "Esse cara usou as bolsas de gás de um bicho como bala contra o Reaper do Subnautica",
-   "metricool_id": 423929982,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "_YCpqe5Uxuc",
-   "quando": "2026-11-15T18:00:00-03:00",
-   "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
-   "metricool_id": 423930037,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "fmRy7htiKf8",
-   "quando": "2026-11-16T18:00:00-03:00",
-   "titulo": "Fizeram o traje de FNAF que esmaga quem veste, e testaram num boneco de 3 mil dólares",
-   "metricool_id": 428024976,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "F7HiSnCGUi0",
-   "quando": "2026-11-17T18:00:00-03:00",
-   "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
-   "metricool_id": 430362732,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "aiHu__LRO7U",
-   "quando": "2026-11-19T18:00:00-03:00",
-   "titulo": "Esse cara construiu o Wakemaker do Subnautica 2 de verdade",
-   "metricool_id": 430362790,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "cH1aeAYcJ6A",
-   "quando": "2026-11-20T18:00:00-03:00",
-   "titulo": "Ela tinha só 1 hora pra zerar o Subnautica, e inundou a própria base pra conseguir",
-   "metricool_id": null,
-   "status": "agendado",
-   "agendado_por": "tiktok-web"
-  },
-  {
-   "video_id": "XwpnJaFxWSk",
-   "quando": "2026-11-21T18:00:00-03:00",
-   "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores burlam um deles",
-   "metricool_id": null,
-   "status": "publicado",
-   "agendado_por": "tiktok-web",
-   "conferido": "2026-11-22T09:55-03:00 (TikTok Studio, conteúdo; conferência feita na manhã de 22/11, não às 18h05 de 21/11)",
-   "views_conferencia": 229,
-   "curtidas": 21,
-   "comentarios": 0,
-   "print": "~/EdicaoIA/provas_publicacao/tiktok_capsula_22-11_conferencia.png"
-  },
-  {
-   "video_id": "H9afjwf8wIc",
-   "quando": "2026-11-23T18:00:00-03:00",
-   "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante",
-   "metricool_id": null,
-   "status": "agendado",
-   "agendado_por": "tiktok-web"
-  },
-  {
-   "video_id": "1fd8I1HEeAA",
-   "quando": "2026-11-26T18:00:00-03:00",
-   "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar o jogo saindo de lá",
-   "metricool_id": null,
-   "status": "agendado",
-   "agendado_por": "tiktok-web"
-  },
-  {
-   "video_id": "8TO6GuNGHNo",
-   "quando": "2026-12-02T18:00:00-03:00",
-   "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
-   "metricool_id": 448834913,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "iBX2dFYIcJk",
-   "quando": "2026-12-03T18:00:00-03:00",
-   "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
-   "metricool_id": 448834964,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "cYnwSHC7Bok",
-   "quando": "2026-12-05T18:00:00-03:00",
-   "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
-   "metricool_id": 448834988,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "ov_w_YyWk90",
-   "quando": "2026-12-07T18:00:00-03:00",
-   "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
-   "metricool_id": 448835024,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "crFXsVL0ayU",
-   "quando": "2026-12-10T18:00:00-03:00",
-   "titulo": "ele atravessou o subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade",
-   "metricool_id": 455348303,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "6mmAweQoCAo",
-   "quando": "2026-12-12T18:00:00-03:00",
-   "titulo": "ele zerou o mod mais difícil do subnautica sem andar, só com um extintor",
-   "metricool_id": 455348354,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  },
-  {
-   "video_id": "HeZzTS8mOhE",
-   "quando": "2026-12-14T18:00:00-03:00",
-   "titulo": "disseram que o subnautica dele tava fácil, então ele deixou o jogo quase impossível",
-   "metricool_id": 455349897,
-   "status": "agendado",
-   "agendado_por": "metricool"
-  }
- ]
+  "_leia": "Agenda do TikTok no Metricool. O TikTok não passa pelo robô (DAILY_TT=0) e o Metricool não dá token permanente no plano grátis, então QUEM AGENDA grava aqui no mesmo passo. programacao_json.py lê isto e o painel mostra. Status real de publicação: checar_saude.py (quando houver METRICOOL_TOKEN).",
+  "posts": [
+    {
+      "video_id": null,
+      "quando": "2026-09-02T18:00:00-03:00",
+      "titulo": "sobrevivi 24h",
+      "metricool_id": null,
+      "status": "publicado",
+      "agendado_por": "manual"
+    },
+    {
+      "video_id": "PfMR4CvUThA",
+      "quando": "2026-09-14T18:00:00-03:00",
+      "titulo": "o brasil está quase ganhando a copa do mundo de project zomboid",
+      "metricool_id": 374706775,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "ltppiL7lOaU",
+      "quando": "2026-09-16T18:00:00-03:00",
+      "titulo": "o maior monstro de subnautica voltou e agora ele te ouve no jogo",
+      "metricool_id": 374707194,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "vLoHwfGSffI",
+      "quando": "2026-09-18T18:00:00-03:00",
+      "titulo": "esse personagem de alien isolation morreu de verdade no twitter",
+      "metricool_id": 374707207,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "BP51Jqo1NFc",
+      "quando": "2026-09-21T18:00:00-03:00",
+      "titulo": "colocaram dinossauros no project zomboid e o jogo quebrou",
+      "metricool_id": 374707217,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "EcQSPXWiEE8",
+      "quando": "2026-09-23T18:00:00-03:00",
+      "titulo": "acharam uma criatura escondida nos arquivos de subnautica 2",
+      "metricool_id": 374707222,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "uxL1gwa0wfA",
+      "quando": "2026-09-25T18:00:00-03:00",
+      "titulo": "vazou o dlss 5 da nvidia por engano e pode ter matado os remakes",
+      "metricool_id": 379126140,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "J6XFb909Tg4",
+      "quando": "2026-09-28T18:00:00-03:00",
+      "titulo": "esse jogo mandou fita cassete pelo correio e ninguém entendia por quê",
+      "metricool_id": 379126184,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "sbaSX77OnfA",
+      "quando": "2026-09-30T18:00:00-03:00",
+      "titulo": "o sangue desse monstro derruba a nave inteira",
+      "metricool_id": 379126196,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "Ty5b7NugQNQ",
+      "quando": "2026-10-02T18:00:00-03:00",
+      "titulo": "esse monstro de subnautica 2 esconde os filhotes no meio de cópias falsas",
+      "metricool_id": 379126221,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "NzY7XmWAcso",
+      "quando": "2026-10-05T18:00:00-03:00",
+      "titulo": "o alien muda de forma dependendo de quem ele usou",
+      "metricool_id": 379126249,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "bSA49omtoY4",
+      "quando": "2026-10-07T18:00:00-03:00",
+      "titulo": "esse npc do world of warcraft tem a voz de um menino que já morreu",
+      "metricool_id": 379126289,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "DG5kj_Tyf2g",
+      "quando": "2026-10-09T18:00:00-03:00",
+      "titulo": "o jogo que o alien deveria ter copiado",
+      "metricool_id": 388564046,
+      "status": "cancelado",
+      "obs": "virou rascunho no Metricool em 05/10 a pedido do Murilo (517 views no YouTube, abaixo do piso)",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "WkcpDGnBaUc",
+      "quando": "2026-10-12T18:00:00-03:00",
+      "titulo": "subnautica tinha um buraco que ia até a lava e apagaram ele do jogo",
+      "metricool_id": 379126364,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "5F8Zkv79qZ8",
+      "quando": "2026-10-13T18:00:00-03:00",
+      "titulo": "os jogos de terror mais jogados da steam de 2015 até hoje, mês a mês",
+      "metricool_id": 392981157,
+      "status": "publicado",
+      "nota": "Ranking 09 terror do MP2, versão de 73 s (release rank-06-terror-72s). Agendado em 10/10 como teste dos Rankings no TikTok; registrado aqui pelo Leme em 12/10.",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "KYi45DujK_A",
+      "quando": "2026-10-14T18:00:00-03:00",
+      "titulo": "essa fruta de subnautica 2 é um bicho que faz filhotes dentro da sua barriga",
+      "metricool_id": 379126399,
+      "status": "publicado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "CZbwiBSKafE",
+      "quando": "2026-10-17T18:00:00-03:00",
+      "titulo": "ele afundou o subnautica 10 mil metros e achou uma mensagem de outro jogador",
+      "metricool_id": 398548981,
+      "status": "publicado",
+      "nota": "exceção aos 7 dias (41 mil em 15 h), OK do Murilo 17/10",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "GzZE02iibIA",
+      "quando": "2026-10-19T18:00:00-03:00",
+      "titulo": "esse cara tá tentando ser o homem-aranha com tecnologia de lagartixa",
+      "metricool_id": 399395246,
+      "status": "publicado",
+      "nota": "Short do MP2 (44 mil no YouTube); OK do Murilo no chat 18/10 ('pode, se n tiver nada nesse horario já'); release GzZE02iibIA",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "KjX2UtWiO7A",
+      "quando": "2026-10-22T18:00:00-03:00",
+      "titulo": "O produtor do Street Fighter pediu desculpas ao Brasil pelo Blanka",
+      "metricool_id": 401182883,
+      "status": "publicado",
+      "nota": "rotina de 19/10; 2.230 views no YouTube; release KjX2UtWiO7A; mídia copiada pro Metricool (static.metricool.com) | 20/10 11h47: #EntretenimentoEmDobro acrescentada no fim da legenda (campanha do TikTok até 31/10, Murilo confirmou); id antigo 399999364, uuid -3003796369234442965; data, mídia e PUBLIC_TO_EVERYONE conferidos depois",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "uPbMO5a3DLk",
+      "quando": "2026-10-24T18:00:00-03:00",
+      "titulo": "Esse cara descobriu uma mecânica escondida pra zerar o Subnautica",
+      "metricool_id": 405055859,
+      "status": "publicado",
+      "nota": "acerto cedo (63,1x a régua com 24 h), rotina diária de 24/10; Subnautica puro, fora da #EntretenimentoEmDobro",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "F3kaiclPuWw",
+      "quando": "2026-10-29T18:00:00-03:00",
+      "titulo": "Ela teve que construir a moto do Mario Kart World pra fantasia de Halloween",
+      "metricool_id": 406627879,
+      "status": "agendado",
+      "nota": "Short do MP2; exceção da campanha #EntretenimentoEmDobro (Murilo 20/10), 4.423 views no YouTube em 26/10 (piso 2 mil ok); TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 26/10",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "weC-ObCZ7Xw",
+      "quando": "2026-10-30T18:00:00-03:00",
+      "titulo": "Esse cara tá tentando transformar o quarto inteiro numa Pokédex",
+      "metricool_id": 406628009,
+      "status": "agendado",
+      "nota": "Short do MP2; exceção da campanha (pula 7 dias e piso, Murilo 20/10), com #EntretenimentoEmDobro; YouTube programado qui 29/10; vídeo subiu do arquivo do Drive (privado no YouTube) e a hospedagem no GitHub foi apagada depois que o Metricool copiou; TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 26/10",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "6Syk3Iw5E0U",
+      "quando": "2026-10-27T18:00:00-03:00",
+      "titulo": "Esse cara tá tentando imprimir em 3D o maior Pokémon da primeira geração",
+      "metricool_id": 406627468,
+      "status": "agendado",
+      "nota": "Short do MP2; Murilo antecipou de sáb 31/10 pra ter 27/10 (26/10, 209 mil no YouTube em 40 h); com #EntretenimentoEmDobro (Pokémon); agendado pelo Leme em 26/10",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "PBw5xlifJpM",
+      "quando": "2026-11-07T18:00:00-03:00",
+      "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo",
+      "metricool_id": 415392181,
+      "status": "agendado",
+      "nota": "rotina TikTok da semana de 03/11 (5.872 views no YouTube); agendado pelo Leme em 03/11 12h09 depois do novo login do Metricool",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "C6wqfeLVQ1s",
+      "quando": "2026-11-05T18:00:00-03:00",
+      "titulo": "Esse cara tá tentando zerar Subnautica com o oxigênio acabando rápido",
+      "metricool_id": 416451662,
+      "status": "agendado",
+      "nota": "34.999 views no YouTube, 13 dias no ar; o tiktok_semana.py pulava ele porque a sincronização do perfil casa o título com o da Pokédex (\"Esse cara tá tentando...\") e marca como postado; agendado pelo Leme em 04/11 à mão",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "lybLU6Q9xV8",
+      "quando": "2026-11-08T18:00:00-03:00",
+      "titulo": "Esse cara tinha um cartucho do Mario que valia mais de 10 mil dólares",
+      "metricool_id": 416451727,
+      "status": "agendado",
+      "nota": "Short do MP2 à mão (regra do principal: 121 mil views, 7 dias em 03/11); TikTok marcado como conteúdo de IA (voz clonada); agendado pelo Leme em 04/11",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "5VryqAW8h-4",
+      "quando": "2026-11-10T18:00:00-03:00",
+      "titulo": "Esses caras estão construindo o Batmóvel na vida real",
+      "metricool_id": 416460397,
+      "status": "agendado",
+      "nota": "Short do MP2 (regra nova de 04/11: canal 2 vai pro TikTok); 5,7 mil views, 7 dias em 07/11; voz real, sem selo de IA; agendado pelo Leme em 04/11",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "nlNDHXyED70",
+      "quando": "2026-11-06T18:00:00-03:00",
+      "titulo": "O jogo de estratégia mais jogado da Steam mudou em 2026",
+      "metricool_id": 419225107,
+      "status": "rascunho",
+      "isAigc": false,
+      "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
+      "agendado_por": "metricool",
+      "metricool_id_antigo": 418227764
+    },
+    {
+      "video_id": "1QprFcx4k8I",
+      "quando": "2026-11-09T18:00:00-03:00",
+      "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show",
+      "metricool_id": 418227799,
+      "status": "agendado",
+      "isAigc": false,
+      "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: abaixo de 1x a régua pela regra 10, mas fica agendado (Murilo: \"não, vamos manter pq ai temos conteudo\").",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "09Iaww-aTvg",
+      "quando": "2026-11-11T18:00:00-03:00",
+      "titulo": "Qual simulador você acha que é o mais jogado da Steam?",
+      "metricool_id": 419225118,
+      "status": "rascunho",
+      "isAigc": false,
+      "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
+      "agendado_por": "metricool",
+      "metricool_id_antigo": 418227835
+    },
+    {
+      "video_id": "35MMvMmb38Y",
+      "quando": "2026-11-12T18:00:00-03:00",
+      "titulo": "O jogo de corrida mais jogado da Steam mudou em 2026",
+      "metricool_id": 419225134,
+      "status": "rascunho",
+      "isAigc": false,
+      "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views | 06/11: Murilo vendo o painel ('tem um vídeo de números no tiktok, não vamos postar isso né? foi um fracasso'); o Maestro passou pra RASCUNHO no Metricool (não apagou). Ranking da Steam fechou abaixo de 1x a régua no YouTube; o tiktok_semana.py não escolhe mais bar race.",
+      "agendado_por": "metricool",
+      "metricool_id_antigo": 418227852
+    },
+    {
+      "video_id": "ECIQgi3sFVY",
+      "quando": "2026-11-18T18:00:00-03:00",
+      "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99",
+      "metricool_id": 418227870,
+      "status": "agendado",
+      "isAigc": false,
+      "nota": "05/11 regra nova: 1 por dia; abaixo do piso de 2 mil, escolhido por tema e views; GTA 6 fora do nicho, incluído a pedido (Maestro), na véspera do lançamento | 06/11: passa da trava dos 30 dias (79 no dia do post), mas fica como EXCEÇÃO do Murilo (\"pode manter esse do gta\"), pelo timing do lançamento em 19/11. A trava continua valendo pro resto.",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "YAXA2f5lzMs",
+      "quando": "2026-11-13T18:00:00-03:00",
+      "titulo": "Ela matou o chefe mais difícil de Elden Ring usando um tapete de dança",
+      "metricool_id": null,
+      "status": "agendado",
+      "isAigc": false,
+      "agendado_por": "tiktok-web",
+      "nota": "05/11: 1º item pelo TikTok web (Periscópio, perfil mano), conferido por ele na lista do TikTok Studio: 13/11 18:00 GMT-3, público, IA desligado. O calendário do web liberava até 30 dias à frente. | 06/11: abaixo de 1x a régua pela regra 10, mas fica agendado (Murilo: \"não, vamos manter pq ai temos conteudo\")."
+    },
+    {
+      "video_id": "wcahyOJAlmU",
+      "quando": "2026-11-06T18:00:00-03:00",
+      "titulo": "O REAPER SEMPRE TE OLHOU 😨",
+      "metricool_id": 419231137,
+      "status": "agendado",
+      "isAigc": false,
+      "agendado_por": "metricool",
+      "nota": "06/11: no lugar do Ranking da Steam (pedido do Maestro). Short do principal de fev/2026, voz real; 8.236 views, 2,17x a régua do canal. O estoque novo de 1 min+ acabou, então veio do backlog: criatura/medo e jornada, ainda não postado no TikTok (conferido no perfil). | 06/11 noite: também furava a regra de 18/08 (backlog); já tinha saído às 18h e o Murilo disse \"n precisa fazer nada com esse que ja ta postado\"."
+    },
+    {
+      "video_id": "3YLDRx25l0E",
+      "quando": "2026-11-11T18:00:00-03:00",
+      "titulo": "O MAIOR ERRO NO SUBNAUTICA HARDCORE 🪦",
+      "metricool_id": 419598180,
+      "status": "rascunho",
+      "isAigc": false,
+      "agendado_por": "metricool",
+      "nota": "06/11: no lugar do Ranking da Steam (pedido do Maestro). Short do principal de fev/2026, voz real; 3.907 views, 1,03x a régua do canal. O estoque novo de 1 min+ acabou, então veio do backlog: criatura/medo e jornada, ainda não postado no TikTok (conferido no perfil). | 06/11 noite: furava a regra de 18/08 (sem repost de backlog). Murilo autorizou e o Maestro passou pra RASCUNHO no Metricool (id novo 419598180); não publica; o 11/11 fica vazio.",
+      "metricool_id_antigo": 419231185
+    },
+    {
+      "video_id": "qV_Zq6Eb40k",
+      "quando": "2026-11-11T18:00:00-03:00",
+      "titulo": "Como o Reaper Leviatã caça suas presas no Subnautica",
+      "metricool_id": 420807388,
+      "status": "agendado",
+      "agendado_por": "metricool",
+      "nota": "acerto cedo (2,9x a régua com 24 h), rotina de 08/11; Short de 06/11, voz real (isAigc false), PUBLIC_TO_EVERYONE conferido no getScheduledPosts"
+    },
+    {
+      "video_id": "_aSy4jUW1ZY",
+      "quando": "2026-11-12T18:00:00-03:00",
+      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água",
+      "metricool_id": 423929870,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "wGVF6ThIv9I",
+      "quando": "2026-11-14T18:00:00-03:00",
+      "titulo": "Esse cara usou as bolsas de gás de um bicho como bala contra o Reaper do Subnautica",
+      "metricool_id": 423929982,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "_YCpqe5Uxuc",
+      "quando": "2026-11-15T18:00:00-03:00",
+      "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
+      "metricool_id": 423930037,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "fmRy7htiKf8",
+      "quando": "2026-11-16T18:00:00-03:00",
+      "titulo": "Fizeram o traje de FNAF que esmaga quem veste, e testaram num boneco de 3 mil dólares",
+      "metricool_id": 428024976,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "F7HiSnCGUi0",
+      "quando": "2026-11-17T18:00:00-03:00",
+      "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
+      "metricool_id": 430362732,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "aiHu__LRO7U",
+      "quando": "2026-11-19T18:00:00-03:00",
+      "titulo": "Esse cara construiu o Wakemaker do Subnautica 2 de verdade",
+      "metricool_id": 430362790,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "cH1aeAYcJ6A",
+      "quando": "2026-11-20T18:00:00-03:00",
+      "titulo": "Ela tinha só 1 hora pra zerar o Subnautica, e inundou a própria base pra conseguir",
+      "metricool_id": null,
+      "status": "agendado",
+      "agendado_por": "tiktok-web"
+    },
+    {
+      "video_id": "XwpnJaFxWSk",
+      "quando": "2026-11-21T18:00:00-03:00",
+      "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores burlam um deles",
+      "metricool_id": null,
+      "status": "publicado",
+      "agendado_por": "tiktok-web",
+      "conferido": "2026-11-22T09:55-03:00 (TikTok Studio, conteúdo; conferência feita na manhã de 22/11, não às 18h05 de 21/11)",
+      "views_conferencia": 229,
+      "curtidas": 21,
+      "comentarios": 0,
+      "print": "~/EdicaoIA/provas_publicacao/tiktok_capsula_22-11_conferencia.png"
+    },
+    {
+      "video_id": "H9afjwf8wIc",
+      "quando": "2026-11-23T18:00:00-03:00",
+      "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante",
+      "metricool_id": null,
+      "status": "agendado",
+      "agendado_por": "tiktok-web"
+    },
+    {
+      "video_id": "1fd8I1HEeAA",
+      "quando": "2026-11-26T18:00:00-03:00",
+      "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar o jogo saindo de lá",
+      "metricool_id": null,
+      "status": "agendado",
+      "agendado_por": "tiktok-web"
+    },
+    {
+      "video_id": "8TO6GuNGHNo",
+      "quando": "2026-12-02T18:00:00-03:00",
+      "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
+      "metricool_id": 448834913,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "iBX2dFYIcJk",
+      "quando": "2026-12-03T18:00:00-03:00",
+      "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
+      "metricool_id": 448834964,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "cYnwSHC7Bok",
+      "quando": "2026-12-05T18:00:00-03:00",
+      "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
+      "metricool_id": 448834988,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "ov_w_YyWk90",
+      "quando": "2026-12-07T18:00:00-03:00",
+      "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
+      "metricool_id": 448835024,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "crFXsVL0ayU",
+      "quando": "2026-12-10T18:00:00-03:00",
+      "titulo": "ele atravessou o subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade",
+      "metricool_id": 455348303,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "6mmAweQoCAo",
+      "quando": "2026-12-12T18:00:00-03:00",
+      "titulo": "ele zerou o mod mais difícil do subnautica sem andar, só com um extintor",
+      "metricool_id": 455348354,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "HeZzTS8mOhE",
+      "quando": "2026-12-14T18:00:00-03:00",
+      "titulo": "disseram que o subnautica dele tava fácil, então ele deixou o jogo quase impossível",
+      "metricool_id": 455349897,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "_mLnMJzU2B4",
+      "quando": "2026-12-08T18:00:00-03:00",
+      "titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais difícil que já fez",
+      "metricool_id": 457705124,
+      "status": "agendado",
+      "agendado_por": "metricool"
+    }
+  ]
 }
