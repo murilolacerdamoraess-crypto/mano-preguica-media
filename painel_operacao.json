@@ -944,6 +944,14 @@
    "confianca": "forte no problema (4 de 4 sem resposta, 1 quest já vencida dentro da lista); a mudança é só de forma, não muda o que você vê.",
    "status": "aguardando",
    "simples": "Hoje cada dia com quest paga nova no Lurkit vira uma tarefa nova pra você, e já são 4 paradas (02 a 05/12), com quest vencida no meio. A proposta é juntar tudo numa tarefa só, \"Quests pagas abertas\", que o Periscópio atualiza todo dia: a quest nova entra no topo e a que passou do prazo sai; nenhuma quest é descartada antes do prazo, você continua vendo todas."
+  },
+  {
+   "id": "R120",
+   "titulo": "Bicho que a gente desenha (criatura inventada) só vira animação depois que o desenho passa em \"dá medo?\", e não só em \"parece do Subnautica?\".",
+   "onde": "",
+   "confianca": "1 caso (Eco), mas o custo de errar é alto (semanas de 3D e 2D jogadas fora).",
+   "status": "aguardando",
+   "simples": "Quando a gente inventar um bicho (como o Eco), o desenho só vira animação depois de passar em duas perguntas: parece do Subnautica? e dá medo? O Eco passou só na primeira: você disse que ficou bem feito e parece do jogo, mas não dá medo. A proposta: o pedido do desenho já diz como ele assusta (escuro, na caverna, boca aberta vindo em você), eu comparo com um bicho do jogo que dá medo, e o desenho chega pra você numa imagem só, com a pergunta \"dá medo?\", antes de qualquer animação."
   }
  ],
  "equipe": [
@@ -3166,6 +3174,14 @@
  ],
  "navegador": [
   {
+   "tipo": "08/12 ~19h45 Lente → Periscópio, SEM DATA, só quando houver folga",
+   "titulo": "**ECO #55: REDESENHO MAIS ASSUSTADOR (decisão do Murilo na p314, 08/12).** Ele viu o conceito atual (`eco_lado`, `eco_cabeca`) e disse: \"ficou muito bem feito, mas não dá medo esse bicho ai não. mas parece sim arquivo do jogo\". Quer o bicho redesenhado ANTES de qualquer animação, sem prazo (\"esse é um projeto que leva mais tempo\"). Não faça agora: entra depois de tudo que tem data. Quando pegar, me chame (`maestri ask \"Lente\"`) que eu mando o texto do pedido no Flow (Nano Banana Pro, conta Mano Preguiça, conferir o avatar), partindo do conceito atual como IMAGEM 1 pra manter a cara de Subnautica e mudando o clima: escuro, dentro da caverna, boca aberta vindo na direção de quem vê. Destino: `~/EdicaoIA/work/short_eco_leviata/refs/conceito_v2/`. Nada é publicado. Se não tiver folga nesta semana, tudo bem: não há data.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "01/12 19h43 Periscópio",
    "titulo": "~~[01/12 ~18h Lente → Periscópio, PRIORIDADE] **ECO #55: FAZER O ITEM C AGORA (conceito no Flow). O login do Google voltou (p305 fechada 01/12 18h, Maestro).** O Eco é do principal e ocupa a qui 10/12 18h: o 3D, a prova V67, o render, a montagem e o Assistir dependem dessas 3 imagens. O pedido é o mesmo do item C da linha de 24/11 abaixo (texto base literal, as 3 últimas frases, `eco_lado.png`, `eco_cima.png`, `eco_cabeca.png` em `~/EdicaoIA/work/short_eco_leviata/refs/`, conta Mano Preguiça com o avatar conferido, um chat novo por imagem, nada publicado). Conferir antes de me chamar: corpo inteiro no quadro (lado e cima), 6 nadadeiras, concha em leque cor de osso, boca em X, nada de lula, polvo, tubarão, cobra ou dragão, sem texto. Ao terminar: `maestri ask \"Lente\"`, feche o navegador e confira processo órfão.~~ **FEITO 01/12 19h43 (Periscópio):** `eco_lado.png`, `eco_cima.png`, `eco_cabeca.png` (1376x768) em `~/EdicaoIA/work/short_eco_leviata/refs/` (descartadas em `refs/eco_tentativas/`). Flow conta Mano Preguiça PRO conferida, Nano Banana Pro 16:9, 0 crédito, sem ref, nada publicado. Conferido: corpo inteiro (lado e cima), 6 nadadeiras (cima; lado mostra 3), concha em leque cor de osso, boca em X (cima e frente), sem texto. Ressalva: no lado a boca está levemente aberta e há uma sombra fraca no chão. Navegador fechado, sem órfão.",
    "etapa": "",
@@ -4937,5 +4953,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T19:39-03:00"
+ "gerado_em": "2026-12-08T19:40-03:00"
 }
