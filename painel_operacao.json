@@ -940,24 +940,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4855,7 +4895,16 @@
    "o_que": "Entrar de novo no Lurkit (caiu em 06/12; o login é pela conta Google/Twitch, o agente não entra sozinho). A página de login fica aberta no navegador do Periscópio. Sem isso ninguém vê as quests pagas novas. Junto com o noiz (p321).",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p328",
+   "aberta_em": "2026-12-08T09:30-03:00",
+   "agente": "Bússola",
+   "video": "Metricool deslogado",
+   "o_que": "Entrar de novo no Metricool no terminal da Bússola (digitar /mcp, escolher metricool e fazer o login que abre no navegador; uns 2 min). Sem isso ninguém confere os posts do TikTok nas metas.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T09:24-03:00"
+ "gerado_em": "2026-12-08T09:30-03:00"
 }
