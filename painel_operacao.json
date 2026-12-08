@@ -970,6 +970,18 @@
  ],
  "backlog": [
   {
+   "id": "P158",
+   "titulo": "Levaram 5 meses montando o Gargantuan do Subnautica em LEGO, e a boca dele come o bonequinho de verdade",
+   "rodada": "Pedido do Sextante, 08/12/2026 (sinal dos comentários): P158, outro leviatã em LEGO",
+   "gancho": "",
+   "por_que_agora": "",
+   "formato": "Short 1,5 a 2 min",
+   "concorrencia": "LIVRE. Busca de 08/12 por \"gargantuan de lego\" e \"leviatã de lego subnautica\": nenhum vídeo em português, só o próprio Atreat e vídeos de outros assuntos.",
+   "status": "na fila do roteiro (posição 2 das de Subnautica, entre a P138 e a P154: as duas são desafio dentro do jogo e não podem sair coladas, e a P158 é objeto feito, por isso fica no meio; vai pro Arpão quando abrir vaga)",
+   "frente": "1 (feito em volta do Subnautica).",
+   "pendente": ""
+  },
+  {
    "id": "P154",
    "titulo": "Ele transformou o mapa inteiro do Subnautica na Dead Zone, com um Gargantuan de vizinho, e zerou depois de 170 mortes",
    "rodada": "Rotina de segunda, 07/12/2026 (Sonar): P154 a P157",
@@ -977,7 +989,7 @@
    "por_que_agora": "saiu em 30/11/2026 e tem 154.151 views em 7 dias, com 2.710 inscritos.",
    "formato": "Short 2 a 3 min",
    "concorrencia": "nenhum vídeo em português sobre este feito (busca de 07/12 \"subnautica zona morta mapa inteiro\": só vídeos em inglês de outros assuntos).",
-   "status": "na fila do roteiro (posição 2 das de Subnautica, atrás da P138; não sai colada com ela, porque as duas são desafio dentro do jogo com mod; vai pro Arpão quando abrir vaga)",
+   "status": "na fila do roteiro (posição 3 das de Subnautica, atrás da P138 e da P158 de 08/12, que fica no meio pra P138 e a P154 não saírem coladas, porque as duas são desafio dentro do jogo com mod; vai pro Arpão quando abrir vaga)",
    "frente": "1 (feito no Subnautica).",
    "pendente": ""
   },
@@ -4883,5 +4895,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T14:38-03:00"
+ "gerado_em": "2026-12-08T14:41-03:00"
 }
