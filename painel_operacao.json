@@ -4830,8 +4830,10 @@
    "video": "Short: Eco Leviatã (qui 10/12, principal)",
    "o_que": "escolher: (1) refazer o Eco em desenho 2D animado em camadas, a partir das imagens do conceito (mesmo roteiro e som; o único jeito que passou no teste de 17/11; dá pra tentar manter qui 10/12, senão sex 11), ou (2) parar o vídeo e a qui 10/12 fica com o Mister Peeps se você gravar a voz dele. O 3D reprovou 2 vezes no Crivo: a concha parece almofada e a boca, tampa. A Lente sugere o 2D se você ainda quer o Eco.",
    "onde": "Decidir",
-   "status": "aberta",
-   "chave": "eco55:3d-reprovado:caminho"
+   "status": "feita",
+   "chave": "eco55:3d-reprovado:caminho",
+   "fechada_em": "2026-12-08T19:38-03:00",
+   "nota": "08/12 19h50 Murilo viu o conceito e o 3D: 'ficou muito bem feito, mas não dá medo esse bicho'. Escolheu REDESENHAR mais assustador antes de animar (escuro, caverna, boca vindo em você), SEM prazo: 'é um projeto que leva mais tempo'. Eco sai de qui 10/sex 11."
   },
   {
    "id": "p315",
@@ -4935,5 +4937,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T19:26-03:00"
+ "gerado_em": "2026-12-08T19:39-03:00"
 }
