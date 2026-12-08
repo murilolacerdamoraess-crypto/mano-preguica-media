@@ -951,7 +951,7 @@
    "onde": "",
    "confianca": "1 caso (Eco), mas o custo de errar é alto (semanas de 3D e 2D jogadas fora).",
    "status": "aguardando",
-   "simples": "Quando a gente inventar um bicho (como o Eco), o desenho só vira animação depois de passar em duas perguntas: parece do Subnautica? e dá medo? O Eco passou só na primeira: você disse que ficou bem feito e parece do jogo, mas não dá medo. A proposta: o pedido do desenho já diz como ele assusta (escuro, na caverna, boca aberta vindo em você), eu comparo com um bicho do jogo que dá medo, e o desenho chega pra você numa imagem só, com a pergunta \"dá medo?\", antes de qualquer animação."
+   "simples": "Quando a gente inventar um bicho (como o Eco), o desenho só vira animação depois de passar em duas perguntas: parece do Subnautica? e dá medo? O Eco passou só na primeira: você disse que ficou bem feito e parece do jogo, mas não dá medo. A proposta: o pedido do desenho já diz como ele assusta (escuro, na caverna, boca aberta vindo em você), eu comparo com um bicho do jogo que dá medo, e só se passar ele chega pra você numa imagem só, com a pergunta \"dá medo?\", antes de qualquer animação. Essa imagem fica no lugar das telas que você viu desta vez (desenho, prova 2D e 3D), então não é uma aprovação a mais."
   }
  ],
  "equipe": [
@@ -3166,7 +3166,7 @@
   {
    "tipo": "Short",
    "titulo": "Inventamos um monstro do Subnautica que ataca do lado contrário ao som",
-   "etapa": "edição (você aprovou no Decidir em 24/11; animação 3D low-poly com a voz do PDA e do rádio por IA, já gerada; o submarino, o cenário e o esqueleto estão prontos em 3D; com o login de volta em 01/12, o desenho do bicho foi pro navegador e depois vira 3D, passa pela régua de acabamento do Crivo e só então anima o resto; mira a qui 10/12 18h)",
+   "etapa": "edição parada pra redesenho (você viu o desenho, a prova 2D e o 3D e disse que ficou bem feito mas não dá medo; o bicho vai ser redesenhado mais assustador, escuro, dentro da caverna, boca aberta vindo em você, antes de qualquer animação; sem data, saiu da qui 10 e da sex 11)",
    "responsavel": "Lente",
    "falta_murilo": "",
    "prazo": ""
@@ -4953,5 +4953,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T19:40-03:00"
+ "gerado_em": "2026-12-08T19:41-03:00"
 }
