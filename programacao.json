@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T08:04:10.155892-03:00",
+ "gerado_em": "2026-12-08T19:40:51.273628-03:00",
  "mes": {
   "postados": 0,
   "teto": 93,
@@ -10,17 +10,11 @@
    "ativo": false,
    "manual": true,
    "cadencia": "manual (Metricool)",
-   "na_fila": 40,
-   "ultimo_post": "2026-12-07",
-   "dias_parado": 1,
+   "na_fila": 41,
+   "ultimo_post": "2026-12-08",
+   "dias_parado": 0,
    "parado": false,
    "agendados": [
-    {
-     "video_id": "_mLnMJzU2B4",
-     "titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais difícil que já fez",
-     "quando": "2026-12-08T18:00:00-03:00",
-     "fonte": "metricool"
-    },
     {
      "video_id": "crFXsVL0ayU",
      "titulo": "ele atravessou o subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade",
@@ -60,7 +54,7 @@
    "ativo": true,
    "manual": false,
    "cadencia": "todo dia 21h30",
-   "na_fila": 34,
+   "na_fila": 36,
    "ultimo_post": "2026-11-18",
    "dias_parado": 20,
    "parado": true,
@@ -87,53 +81,53 @@
      "quando": "2026-12-11T21:30:00-03:00"
     },
     {
+     "video_id": "RovL8tHz9vw",
+     "titulo": "Disseram por 24 anos que o Luigi estava escondido no Mario 64, e acharam ele em 2020",
+     "quando": "2026-12-12T21:30:00-03:00"
+    },
+    {
      "video_id": "XwpnJaFxWSk",
      "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores burlam um deles",
-     "quando": "2026-12-12T21:30:00-03:00"
+     "quando": "2026-12-13T21:30:00-03:00"
     },
     {
      "video_id": "ov_w_YyWk90",
      "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
-     "quando": "2026-12-13T21:30:00-03:00"
+     "quando": "2026-12-14T21:30:00-03:00"
     },
     {
      "video_id": "iBX2dFYIcJk",
      "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
-     "quando": "2026-12-14T21:30:00-03:00"
+     "quando": "2026-12-15T21:30:00-03:00"
     },
     {
      "video_id": "aiHu__LRO7U",
      "titulo": "Esse cara construiu o Wakemaker do Subnautica 2 de verdade",
-     "quando": "2026-12-15T21:30:00-03:00"
+     "quando": "2026-12-16T21:30:00-03:00"
     },
     {
      "video_id": "cYnwSHC7Bok",
      "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
-     "quando": "2026-12-16T21:30:00-03:00"
+     "quando": "2026-12-17T21:30:00-03:00"
     },
     {
      "video_id": "HeZzTS8mOhE",
      "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo quase impossível",
-     "quando": "2026-12-17T21:30:00-03:00"
+     "quando": "2026-12-18T21:30:00-03:00"
     },
     {
      "video_id": "6mmAweQoCAo",
      "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extintor",
-     "quando": "2026-12-18T21:30:00-03:00"
+     "quando": "2026-12-19T21:30:00-03:00"
     },
     {
      "video_id": "5VryqAW8h-4",
      "titulo": "Esses caras estão construindo o Batmóvel na vida real",
-     "quando": "2026-12-19T21:30:00-03:00"
+     "quando": "2026-12-20T21:30:00-03:00"
     },
     {
      "video_id": "_YCpqe5Uxuc",
      "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
-     "quando": "2026-12-20T21:30:00-03:00"
-    },
-    {
-     "video_id": "F7HiSnCGUi0",
-     "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
      "quando": "2026-12-21T21:30:00-03:00"
     }
    ],
@@ -156,7 +150,7 @@
    "ativo": true,
    "manual": false,
    "cadencia": "toda quinta 20h",
-   "na_fila": 72,
+   "na_fila": 74,
    "ultimo_post": "2026-11-18",
    "dias_parado": 20,
    "parado": true,
