@@ -936,6 +936,14 @@
    "confianca": "forte no problema (7 pendências, 3 leituras logadas em 25 dias); a troca depende do e-mail chegar no mesmo dia em que a quest abre, conferir na 1ª quest.",
    "status": "aguardando",
    "simples": "Hoje o sistema pede que você entre no noiz todo dia, porque o site te desloga 24 h depois do login, e quase nunca dá tempo: desde 09/11 o noiz ficou deslogado na maioria dos dias e, quando estava logado, não tinha quest nenhuma. A proposta é parar de pedir o login diário: o Periscópio continua lendo os e-mails do noiz todo dia (o aviso de quest paga chega por e-mail), e só quando chegar uma quest paga de Short, TikTok ou Reels ele abre uma tarefa pedindo que você entre naquele dia pra ele se inscrever."
+  },
+  {
+   "id": "R119",
+   "titulo": "As quests pagas deixam de abrir uma tarefa nova por dia: ficam numa tarefa só, \"Quests pagas abertas\", que o Periscópio atualiza.",
+   "onde": "",
+   "confianca": "forte no problema (4 de 4 sem resposta, 1 quest já vencida dentro da lista); a mudança é só de forma, não muda o que você vê.",
+   "status": "aguardando",
+   "simples": "Hoje cada dia com quest paga nova no Lurkit vira uma tarefa nova pra você, e já são 4 paradas (02 a 05/12), com quest vencida no meio. A proposta é juntar tudo numa tarefa só, \"Quests pagas abertas\", que o Periscópio atualiza todo dia: a quest nova entra no topo e a que passou do prazo sai; nenhuma quest é descartada antes do prazo, você continua vendo todas."
   }
  ],
  "equipe": [
@@ -4906,5 +4914,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T09:30-03:00"
+ "gerado_em": "2026-12-08T09:32-03:00"
 }
