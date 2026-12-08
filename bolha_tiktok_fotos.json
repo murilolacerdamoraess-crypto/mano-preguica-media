@@ -1045,7 +1045,7 @@
 "v": 37800
 }
 ],
-"views": 59300
+"views": 59400
 },
 "7695518494489627925": {
 "titulo": "o jogo que o alien deveria ter copiado #alien #aliens #games #curiosi...",
@@ -1191,7 +1191,7 @@
 "v": 431
 }
 ],
-"views": 5441
+"views": 5444
 },
 "7693291794297015604": {
 "titulo": "o alien muda de forma dependendo de quem ele usou #alien #xenomorfo #...",
@@ -1203,7 +1203,7 @@
 "titulo": "esse monstro de subnautica 2 esconde os filhotes no meio de cópias fa...",
 "ts": 1790974903,
 "fotos": [],
-"views": 15400
+"views": 15500
 },
 "7691436416273829121": {
 "titulo": "o sangue desse monstro derruba a nave inteira #alien #aliens #games #...",
@@ -2033,7 +2033,7 @@
 "v": 44800
 }
 ],
-"views": 53000
+"views": 53100
 },
 "7698487251658968340": {
 "titulo": "esse cara tá tentando ser o homem-aranha com tecnologia de lagartixa ...",
@@ -4030,7 +4030,7 @@
 "v": 5996
 }
 ],
-"views": 8904
+"views": 8964
 },
 "7705167284339264786": {
 "titulo": "O REAPER SEMPRE TE OLHOU 😨 #subnautica #games #jogos #curiosidades",
@@ -4357,7 +4357,7 @@
 "v": 3567
 }
 ],
-"views": 5258
+"views": 5295
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -4528,7 +4528,7 @@
 "v": 298
 }
 ],
-"views": 478
+"views": 480
 },
 "7705908946741120274": {
 "titulo": "Esse cara tinha um cartucho do Mario que valia mais de 10 mil dólares...",
@@ -4723,7 +4723,7 @@
 "v": 2232
 }
 ],
-"views": 2297
+"views": 2298
 },
 "7706280079789214997": {
 "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #...",
@@ -4878,7 +4878,7 @@
 "v": 221
 }
 ],
-"views": 249
+"views": 250
 },
 "7706651226393300242": {
 "titulo": "Esses caras estão construindo o Batmóvel na vida real #games #jogos #...",
@@ -5252,7 +5252,7 @@
 "v": 1049
 }
 ],
-"views": 1185
+"views": 1186
 },
 "7707393570642201877": {
 "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #games...",
@@ -6478,7 +6478,7 @@
 "v": 157
 }
 ],
-"views": 205
+"views": 206
 },
 "7709619778574355732": {
 "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99 #gta6 #games #jogos",
@@ -6903,7 +6903,7 @@
 "v": 1182
 }
 ],
-"views": 1418
+"views": 1421
 },
 "7710603106383449351": {
 "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores b...",
@@ -7098,7 +7098,7 @@
 "v": 355
 }
 ],
-"views": 406
+"views": 407
 },
 "7711344520188661010": {
 "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não c...",
@@ -7277,7 +7277,7 @@
 "v": 14900
 }
 ],
-"views": 19000
+"views": 19100
 },
 "7711443743949229330": {
 "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar ...",
@@ -7592,7 +7592,7 @@
 "v": 340
 }
 ],
-"views": 408
+"views": 411
 },
 "7714815154189307142": {
 "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda ...",
@@ -7801,9 +7801,13 @@
 {
 "t": 1796755597,
 "v": 3391
+},
+{
+"t": 1796769245,
+"v": 3399
 }
 ],
-"views": 3391
+"views": 3399
 },
 "7715186409165917448": {
 "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tento...",
@@ -7960,9 +7964,13 @@
 {
 "t": 1796755597,
 "v": 776
+},
+{
+"t": 1796769245,
+"v": 784
 }
 ],
-"views": 776
+"views": 784
 },
 "7715928171966778644": {
 "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica...",
@@ -8035,9 +8043,13 @@
 {
 "t": 1796755597,
 "v": 626
+},
+{
+"t": 1796769245,
+"v": 629
 }
 ],
-"views": 626
+"views": 629
 },
 "7716670439052922132": {
 "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé ...",
@@ -8058,9 +8070,24 @@
 {
 "t": 1796755597,
 "v": 617
+},
+{
+"t": 1796769245,
+"v": 639
 }
 ],
-"views": 617
+"views": 639
+},
+"7717041717995769108": {
+"titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais d...",
+"ts": 1796763788,
+"fotos": [
+{
+"t": 1796769245,
+"v": 179
+}
+],
+"views": 179
 }
 }
 }
