@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T01:58:49.689915Z",
+ "gerado_em": "2026-12-09T01:59:20.984479Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1000,13 +1000,13 @@
    "name": "SHORT - O grito do Ghast do Minecraft é um gato de verdade",
    "titulo_roteiro": "SHORT: o grito do Ghast",
    "description": "Short do canal 2 no molde 2 do estudo de hits de fora (fato absurdo e concreto de marca gigante), pauta P37 do Sonar. O grito do Ghast, o fantasma gigante que flutua no Nether e cospe bola de fogo, foi feito pelo C418, o",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 3)",
+   "status": "roteiro (em conferência (Crivo), versão 4)",
    "gate": "portão de fontes, de fluidez (com R17 e C53) e de pauta APROVADOS 2026-10-18 (v1) (conferir_fontes.py, checar_fluidez.py e portao_pauta.py ficha)",
    "video_id": null,
    "publicado_em": null,
    "formato": "short canal 2 (voz real do Murilo)",
    "motor": null,
-   "versao": "3",
+   "versao": "4",
    "fonte_yt": null
   },
   {
