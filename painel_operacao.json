@@ -956,24 +956,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5020,7 +5060,17 @@
    "o_que": "Ver se o login novo no TikTok @manopreguica de hoje 09h31 (Chrome, Paraná) foi você; se foi, ignorar; se não, trocar a senha no app",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p337",
+   "aberta_em": "2026-12-09T12:04-03:00",
+   "agente": "Periscópio",
+   "video": "Flow na conta nova",
+   "o_que": "Entrar no Google Flow com a conta murilo.lacerda.moraess na janela do navegador do Periscópio (perfil mano): hoje só a manopreguicacontato está logada lá, e o agente não loga Google sozinho. Sem isso as 6 imagens do gato pro Short do Ghast (canal 2) ficam paradas. Sem pressa.",
+   "onde": "Outro",
+   "status": "aberta",
+   "chave": "flow-conta-lacerda"
   }
  ],
- "gerado_em": "2026-12-09T12:03-03:00"
+ "gerado_em": "2026-12-09T12:04-03:00"
 }
