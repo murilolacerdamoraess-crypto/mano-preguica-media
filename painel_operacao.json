@@ -2914,7 +2914,7 @@
   {
    "tipo": "Short",
    "titulo": "Esse cara tá fazendo um sabre de luz de verdade, e um erro de madrugada salvou o projeto (canal 2)",
-   "etapa": "PROGRAMADO no Studio do canal 2 para ter 08/12 às 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado provisório no Batman, troco quando o Fallout estiver público)",
+   "etapa": "PUBLICADO ter 08/12 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado provisório no Batman, troco quando o Fallout estiver público)",
    "responsavel": "Leme",
    "falta_murilo": "",
    "prazo": "ter 08/12 18h"
@@ -2970,7 +2970,7 @@
   {
    "tipo": "Short",
    "titulo": "Esse cara fez a luva do One Punch Man e saiu socando tudo até uma coisa não explodir (canal 2)",
-   "etapa": "PROGRAMADO no Studio do canal 2 para sex 11/12 às 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado provisório no Batman, troco quando o Sabre estiver público)",
+   "etapa": "PROGRAMADO no Studio do canal 2 para sex 11/12 às 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado no Sabre, trocado em 09/12)",
    "responsavel": "Leme",
    "falta_murilo": "",
    "prazo": "sex 11/12 18h"
@@ -5005,5 +5005,5 @@
    "chave": "narracao:short_traje_fnaf_anda"
   }
  ],
- "gerado_em": "2026-12-09T10:02-03:00"
+ "gerado_em": "2026-12-09T10:03-03:00"
 }
