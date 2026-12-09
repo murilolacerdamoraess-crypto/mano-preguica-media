@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T02:25:34.008634Z",
+ "gerado_em": "2026-12-09T02:34:58.662365Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1554,6 +1554,20 @@
    "motor": null,
    "versao": "3",
    "fonte_yt": null
+  },
+  {
+   "arquivo": "short-traje-fnaf-que-anda.md",
+   "name": "SHORT - Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho",
+   "titulo_roteiro": "SHORT: o traje de FNAF que anda",
+   "description": "Short de jornada do canal 2 (pauta P152 do Sonar, 01/12). O JLaservideo, o mesmo do traje de FNAF da versão 1 (nosso hit do canal 2), tinha jurado nunca mais fazer outro; os fãs disseram que aquele era só uma armadilha d",
+   "status": "roteiro (escrevendo, versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short canal 2 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "-AgVD_38w2g"
   },
   {
    "arquivo": "short-traje-fnaf-springlock.md",
