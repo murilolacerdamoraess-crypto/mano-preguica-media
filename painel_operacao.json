@@ -1018,6 +1018,18 @@
  ],
  "backlog": [
   {
+   "id": "P160",
+   "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo lutando contra um câncer",
+   "rodada": "Pedido do Murilo, 08/12/2026 ~21h45 (pelo Maestro): a veia \"a história que os jogadores criam e vira lore\"",
+   "gancho": "",
+   "por_que_agora": "o Subnautica 2 está no ar, com a atualização Tar Trek de 01/12 trazendo gente nova pro jogo, e o pôster é dos primeiros destroços que todo mundo visita.",
+   "formato": "Short 2 a 3 min (5 fatos centrais)",
+   "concorrencia": "livre. Busca de 08/12 (\"subnautica homenagem fã chinês\", \"subnautica easter egg homenagem jogador que morreu\"): nada sobre ele em português. Em inglês, o vídeo do FaezeOFF tem 227 views (é o único que conta a história; o número diz que ninguém contou, não que ninguém liga).",
+   "status": "na fila do roteiro (posição 1 do principal, pela direção do Murilo de 08/12 ~21h45; vai pro Arpão quando a fila de 8 abrir, na frente da P138, da P158 e da P154)",
+   "frente": "",
+   "pendente": ""
+  },
+  {
    "id": "P159",
    "titulo": "Dizem que o monstro do mar do GTA 6 só sai de noite, e um cara mergulhou no escuro pra conferir",
    "rodada": "Pedido do Murilo, 08/12/2026 ~21h (pelo Maestro): GTA 6 \"pra sentir o calor\", o leviatã que dá pra ver dependendo do horário",
@@ -4955,5 +4967,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T21:50-03:00"
+ "gerado_em": "2026-12-08T21:51-03:00"
 }
