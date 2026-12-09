@@ -2966,9 +2966,9 @@
   {
    "tipo": "Short",
    "titulo": "Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
-   "etapa": "roteiro (em conferência (Crivo), versão 4: molde de jornada com 385 palavras, todos os portões aprovados e ensaio com 0 paradas; ele começa preso numa base no fundo do Lost River, leva 37 bladderfish no lugar de tanque, quase morre de sede porque cada peixe tira água e sobe com a base até a superfície)",
+   "etapa": "gravação (texto no Gravar com 23 frases; roteiro aprovado pelo Crivo, versão 4, topo de 5 quadros)",
    "responsavel": "Tarrafa",
-   "falta_murilo": "",
+   "falta_murilo": "gravar a voz",
    "prazo": ""
   },
   {
@@ -4975,7 +4975,17 @@
    "onde": "Gravar",
    "status": "aberta",
    "chave": "roteiro:short-gta6-monstro-do-mar-de-noite.md@v2"
+  },
+  {
+   "id": "p331",
+   "aberta_em": "2026-12-08T22:33-03:00",
+   "agente": "Tarrafa",
+   "video": "Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
+   "o_que": "37 peixes no fundo do Subnautica: gravar a voz (23 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "roteiro:short-subnautica-37-peixes-lost-river.md@v4"
   }
  ],
- "gerado_em": "2026-12-08T22:29-03:00"
+ "gerado_em": "2026-12-08T22:35-03:00"
 }
