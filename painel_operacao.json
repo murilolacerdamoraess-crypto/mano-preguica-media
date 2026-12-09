@@ -2958,9 +2958,9 @@
   {
    "tipo": "Short",
    "titulo": "Ele zerou o Subnautica com dias de 1 segundo, e a comida apodrecia antes de chegar na boca",
-   "etapa": "gravação (texto no Gravar com 19 frases; versão 4 aprovada pelo Crivo em 18/11: o dia de 20 minutos vira 1 segundo no mod dele, os peixes que explodem voltam a cada 3 segundos, o peixe e a fruta apodrecem na hora, e no fim o peixe salgado, o foguete com mais de 24 mil dias e o que ele deixou na cápsula do tempo; uns 2 min 30)",
+   "etapa": "roteiro (em conferência (Crivo), versão 5: fala inteira revista pelo pedido do Murilo de 08/12, o efeito do jeito que se conta; 21 frases, portões e ensaio aprovados; a v4 segue no Gravar até o Crivo aprovar)",
    "responsavel": "Tarrafa",
-   "falta_murilo": "gravar a voz",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -4987,5 +4987,5 @@
    "chave": "roteiro:short-subnautica-37-peixes-lost-river.md@v4"
   }
  ],
- "gerado_em": "2026-12-08T22:35-03:00"
+ "gerado_em": "2026-12-08T22:41-03:00"
 }
