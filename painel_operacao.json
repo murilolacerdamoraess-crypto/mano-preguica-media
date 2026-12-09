@@ -3029,10 +3029,10 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Alguém deixou um peixinho numa cápsula do tempo do Subnautica, e ele já foi achado 44 mil vezes",
-   "etapa": "gravação (texto no Gravar com 16 frases, aprovado pelo Crivo; versão 6 de 08/12: a história anda pelo jogador e pelo companheiro na mochila, o que ele é só aparece no fim, e a frase da entrega é a sua: não é um peixe qualquer, é o que passou a campanha inteira na mochila do dono)",
+   "titulo": "Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
+   "etapa": "gravação (texto no Gravar com 15 frases, aprovado pelo Crivo; versão 7 de 08/12, com o corte que você pediu: saiu a frase \"quem acha esse segredo recebe uma coisa que esteve com um desconhecido a aventura inteira\", e o gancho fica só no segredo e no contador)",
    "responsavel": "Arpão",
-   "falta_murilo": "gravar",
+   "falta_murilo": "gravar a voz",
    "prazo": ""
   },
   {
@@ -5007,5 +5007,5 @@
    "chave": "narracao:short_subnautica_dias_1_segundo"
   }
  ],
- "gerado_em": "2026-12-08T22:58-03:00"
+ "gerado_em": "2026-12-08T23:00-03:00"
 }
