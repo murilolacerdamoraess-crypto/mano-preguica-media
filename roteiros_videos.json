@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T01:53:15.972929Z",
+ "gerado_em": "2026-12-09T01:58:49.689915Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -860,13 +860,13 @@
    "name": "SHORT - Um submarino de 1960 foi mais fundo que o Cyclops do Subnautica",
    "titulo_roteiro": "SHORT: o Cyclops contra a Fossa das Marianas",
    "description": "Short \"e se\" com regra dos dois mundos (pauta P71 do Sonar, 19/10). O Cyclops, o maior submarino do Subnautica, desce 500 m de fábrica e 1.700 m com o melhor módulo (eles não somam); passou disso, a vida cai até ele expl",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 4)",
+   "status": "roteiro (em conferência (Crivo), versão 5)",
    "gate": "portão de fontes, de fluidez (com R17 e C53) e de pauta APROVADOS 2026-10-19 (v1) (conferir_fontes.py, checar_fluidez.py e portao_pauta.py ficha)",
    "video_id": null,
    "publicado_em": null,
    "formato": "short (principal, Subnautica)",
    "motor": null,
-   "versao": "4",
+   "versao": "5",
    "fonte_yt": null
   },
   {
@@ -1151,16 +1151,16 @@
   },
   {
    "arquivo": "short-mister-peeps-peixinho-capsula.md",
-   "name": "SHORT - Alguém deixou um peixinho numa cápsula do Subnautica, e ele já foi achado 44 mil vezes",
-   "titulo_roteiro": "SHORT - Alguém deixou um peixinho numa cápsula do Subnautica, e ele já foi achado 44 mil vezes",
+   "name": "SHORT - Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
+   "titulo_roteiro": "SHORT - Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
    "description": "Short do canal principal (pauta P68, escrita pelo Farol a partir do longo das cápsulas; pedido de roteiro de 19/10). Um jogador carregou um peeper, o peixinho mascote do Subnautica, no inventário a partida inteira, chamo",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 6)",
+   "status": "roteiro (em conferência (Crivo), versão 7)",
    "gate": "",
    "video_id": null,
    "publicado_em": null,
    "formato": "short MP1 (voz real do Murilo)",
    "motor": null,
-   "versao": "6",
+   "versao": "7",
    "fonte_yt": null
   },
   {
