@@ -3093,14 +3093,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Disseram por 24 anos que o Luigi estava escondido no Mario 64, e acharam ele em 2020",
-   "etapa": "agendado (sai ter 08/12 às 18h no principal, na playlist VIDEOS CURTOS; youtube.com/shorts/RovL8tHz9vw)",
-   "responsavel": "Periscópio",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez (canal 2)",
    "etapa": "edição (voz gravada por você em 12/11; numa frase sai o \"nada, nem\" de \"não consegue ver nada, nem as próprias mãos\", porque o visor dele enxerga, o que ele não vê são os botões nas mãos; se a emenda ficar estranha, você regrava só essa frase; canal 2)",
    "responsavel": "Tesoura",
@@ -5031,5 +5023,5 @@
    "chave": "narracao:short_grito_ghast_gato"
   }
  ],
- "gerado_em": "2026-12-08T23:35-03:00"
+ "gerado_em": "2026-12-09T00:00-03:00"
 }
