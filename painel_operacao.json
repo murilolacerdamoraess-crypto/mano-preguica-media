@@ -2934,7 +2934,7 @@
   {
    "tipo": "Short",
    "titulo": "O grito do Ghast do Minecraft é um gato de verdade (canal 2)",
-   "etapa": "roteiro (em conferência (Crivo), versão 4, refeita pelas lições de 08/12; no Gravar segue a versão 3 com 11 frases até o Crivo aprovar; versão 3 aprovada pelo Crivo em 18/11, teste do canal 2 pedido pelo Sextante: o grito tocando, o Ghast, quem fez o som, a pergunta no Reddit e o gato acordado do lado do microfone; uns 85 s)",
+   "etapa": "gravação (texto no Gravar com 13 frases; versão 4 aprovada pelo Crivo em 08/12, refeita pelas lições de 08/12, teste do canal 2 pedido pelo Sextante: o grito tocando, o Ghast, quem fez o som, a pergunta no Reddit e o gato acordado do lado do microfone; uns 85 s)",
    "responsavel": "Tarrafa",
    "falta_murilo": "gravar a voz",
    "prazo": ""
@@ -4770,8 +4770,10 @@
    "video": "O grito do Ghast do Minecraft é o gato do compositor (canal 2)",
    "o_que": "gravar a voz (11 frases, aprovado pelo Crivo)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:short-ghast-grito-gato-c418.md@v3"
+   "status": "cancelada",
+   "chave": "roteiro:short-ghast-grito-gato-c418.md@v3",
+   "fechada_em": "2026-12-08T23:25-03:00",
+   "nota": "versão 4 refeita pelas lições de 08/12 entrou no Gravar; a pendência nova substitui"
   },
   {
    "id": "p267",
@@ -5017,7 +5019,17 @@
    "onde": "Gravar",
    "status": "aberta",
    "chave": "narracao:short_submarino_1960_cyclops"
+  },
+  {
+   "id": "p334",
+   "aberta_em": "2026-12-08T23:25-03:00",
+   "agente": "Tarrafa",
+   "video": "O grito do Ghast do Minecraft é um gato de verdade (canal 2)",
+   "o_que": "gravar a voz (13 frases, versão 4 refeita pelas lições de hoje, aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_grito_ghast_gato"
   }
  ],
- "gerado_em": "2026-12-08T23:20-03:00"
+ "gerado_em": "2026-12-08T23:25-03:00"
 }
