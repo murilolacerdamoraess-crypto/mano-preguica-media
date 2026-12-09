@@ -3021,8 +3021,8 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Ela trouxe de volta o maior monstro do Subnautica e tentou zerar com dezenas deles soltos",
-   "etapa": "gravação (texto no Gravar com 18 frases desde 23/11, versão 7 aprovada pelo Crivo, que explica a doença e a arma do fim do jogo em 385 palavras; antes, versão 5 versão 5 aprovada pelo Crivo, reescrita no molde de jornada: ela usou um mod pra soltar dezenas de Gargantuans, foi tudo nadando porque veículo destruído some de vez, morreu e voltou pra buscar a chave, chegou na cura com 5 de vida, e no fim construiu o Cyclops no meio deles pra fazer a última peça e decolou; sai qui 03/12 às 18h no principal se a voz chegar até sáb 28/11)",
+   "titulo": "Ela soltou dezenas de Gargantuans vivos no Subnautica e foi atrás da cura nadando no meio deles",
+   "etapa": "gravação (texto no Gravar com 18 frases, aprovado pelo Crivo; versão 8 de 08/12, revista pelas lições de hoje: \"motorzinho\" virou \"motor\", a morte dela não contradiz mais a frase da base, e a peça do foguete agora tem nome, o gerador de escudo)",
    "responsavel": "Arpão",
    "falta_murilo": "gravar a voz",
    "prazo": ""
@@ -5007,5 +5007,5 @@
    "chave": "narracao:short_subnautica_dias_1_segundo"
   }
  ],
- "gerado_em": "2026-12-08T23:08-03:00"
+ "gerado_em": "2026-12-08T23:14-03:00"
 }
