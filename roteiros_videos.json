@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T01:59:31.243492Z",
+ "gerado_em": "2026-12-09T02:01:43.472568Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -986,13 +986,13 @@
    "name": "SHORT - Ela trouxe de volta o maior monstro do Subnautica e tentou zerar com dezenas deles soltos",
    "titulo_roteiro": "SHORT: o Gargantuan vivo, e nenhum canto seguro",
    "description": "Short do canal principal (pauta P63 do Sonar, Subnautica como base dos Shorts). No Subnautica o Gargantuan é um bicho extinto, que só aparece como esqueleto; a Viscerface (ELA) pôs dezenas de filhotes e alguns adultos vi",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 7); APROVADO PELO CRIVO em 23/11 (d786bf92c); republicado no Gravar em 23/11 com 18 frases pelo painel local (localhost:3000, mesmo banco; a Vercel deu 402 até 19/12)",
+   "status": "roteiro (em conferência (Crivo), versão 8)",
    "gate": "v4 (18/11) passa de novo por fontes, fluidez, roteiro_frases, erros repetidos, teste do leigo e ensaio antes do Crivo",
    "video_id": null,
    "publicado_em": null,
    "formato": "short MP1 (voz real do Murilo, narrado em cima da gameplay da Viscerface)",
    "motor": null,
-   "versao": "7",
+   "versao": "8",
    "fonte_yt": "J72eFRewxss"
   },
   {
