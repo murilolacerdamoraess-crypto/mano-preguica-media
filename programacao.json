@@ -1,18 +1,18 @@
 {
- "gerado_em": "2026-12-08T19:40:51.273628-03:00",
+ "gerado_em": "2026-12-09T08:45:47.097933-03:00",
  "mes": {
-  "postados": 0,
+  "postados": 1,
   "teto": 93,
-  "folga": 93
+  "folga": 92
  },
  "redes": {
   "tiktok": {
    "ativo": false,
    "manual": true,
    "cadencia": "manual (Metricool)",
-   "na_fila": 41,
+   "na_fila": 42,
    "ultimo_post": "2026-12-08",
-   "dias_parado": 0,
+   "dias_parado": 1,
    "parado": false,
    "agendados": [
     {
@@ -41,12 +41,12 @@
      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #shorts"
     },
     {
-     "video_id": "gRnOqCtgnA0",
-     "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts"
+     "video_id": "RovL8tHz9vw",
+     "titulo": "Disseram por 24 anos que o Luigi estava escondido no Mario 64, e acharam ele em 2020"
     },
     {
-     "video_id": "s_TWIGeMQWc",
-     "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #shorts"
+     "video_id": "gRnOqCtgnA0",
+     "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts"
     }
    ]
   },
@@ -54,17 +54,12 @@
    "ativo": true,
    "manual": false,
    "cadencia": "todo dia 21h30",
-   "na_fila": 36,
-   "ultimo_post": "2026-11-18",
-   "dias_parado": 20,
-   "parado": true,
+   "na_fila": 35,
+   "ultimo_post": "2026-12-08",
+   "dias_parado": 1,
+   "parado": false,
    "agendados": [],
    "previstos": [
-    {
-     "video_id": "H9afjwf8wIc",
-     "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante",
-     "quando": "2026-12-08T21:30:00-03:00"
-    },
     {
      "video_id": "hBKPf5T3vDs",
      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #shorts",
@@ -129,13 +124,14 @@
      "video_id": "_YCpqe5Uxuc",
      "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil",
      "quando": "2026-12-21T21:30:00-03:00"
+    },
+    {
+     "video_id": "F7HiSnCGUi0",
+     "titulo": "Fizeram o traje do Homem-Aranha com os 4 braços do Doutor Octopus, e eles são de papelão",
+     "quando": "2026-12-22T21:30:00-03:00"
     }
    ],
    "proximos_da_fila": [
-    {
-     "video_id": "H9afjwf8wIc",
-     "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não cabe nem na estante"
-    },
     {
      "video_id": "hBKPf5T3vDs",
      "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #shorts"
@@ -143,6 +139,10 @@
     {
      "video_id": "crFXsVL0ayU",
      "titulo": "Ele atravessou o Subnautica nadando por baixo do mapa, a quase 2 mil metros de profundidade"
+    },
+    {
+     "video_id": "1fd8I1HEeAA",
+     "titulo": "Ela começou o Subnautica a 700 metros no meio do Void e tentou zerar o jogo saindo de lá"
     }
    ]
   },
@@ -152,7 +152,7 @@
    "cadencia": "toda quinta 20h",
    "na_fila": 74,
    "ultimo_post": "2026-11-18",
-   "dias_parado": 20,
+   "dias_parado": 21,
    "parado": true,
    "agendados": [],
    "previstos": [
