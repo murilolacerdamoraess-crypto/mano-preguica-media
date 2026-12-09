@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T01:30:13.018508Z",
+ "gerado_em": "2026-12-09T01:35:43.123994Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1014,7 +1014,7 @@
    "name": "SHORT - Dizem que o monstro do mar do GTA 6 só sai de noite, e um cara mergulhou no escuro pra conferir",
    "titulo_roteiro": "SHORT: o monstro do mar do GTA 6 de noite",
    "description": "Short do canal principal com reserva no canal 2 (pauta P159 do Sonar, aposta do Murilo de 08/12). O GTA 6 espalha pistas de um monstro do mar (a pichação no porto, a cabana de quem acredita nele, o celular do casal que s",
-   "status": "roteiro (em conferência (Crivo), versão 3)",
+   "status": "roteiro (escrevendo, versão 3 em estilo investigação)",
    "gate": "",
    "video_id": null,
    "publicado_em": null,
@@ -1504,13 +1504,13 @@
    "name": "SHORT - Ele zerou o Subnautica com dias de 1 segundo, e a comida apodrecia antes de chegar na boca",
    "titulo_roteiro": "SHORT: zerar o Subnautica com dias de 1 segundo",
    "description": "Short de feito no Subnautica (pauta P60 do Sonar, 18/10). O Brad is Brad mexe no código do jogo ao vivo e, com um mod dele, faz o dia de 20 minutos durar 1 segundo e resolve zerar assim; os Crashfish do mod voltam a cada",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 4)",
+   "status": "roteiro (em conferência (Crivo), versão 5)",
    "gate": "portão de fontes, de fluidez (com R17 e C53) e de pauta APROVADOS 2026-10-18 (v1) (conferir_fontes.py, checar_fluidez.py e portao_pauta.py ficha)",
    "video_id": null,
    "publicado_em": null,
    "formato": "short (principal, Subnautica)",
    "motor": null,
-   "versao": "4",
+   "versao": "5",
    "fonte_yt": "iTxJUOfsT6c"
   },
   {
