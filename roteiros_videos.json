@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T00:20:46.358289Z",
+ "gerado_em": "2026-12-09T00:35:45.077742Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1008,6 +1008,20 @@
    "motor": null,
    "versao": "3",
    "fonte_yt": null
+  },
+  {
+   "arquivo": "short-gta6-monstro-do-mar-de-noite.md",
+   "name": "SHORT - Dizem que o monstro do mar do GTA 6 só sai de noite, e um cara mergulhou no escuro pra conferir",
+   "titulo_roteiro": "SHORT: o monstro do mar do GTA 6 de noite",
+   "description": "Short do canal principal com reserva no canal 2 (pauta P159 do Sonar, aposta do Murilo de 08/12). O GTA 6 espalha pistas de um monstro do mar (a pichação no porto, a cabana de quem acredita nele, o celular do casal que s",
+   "status": "roteiro (escrevendo, versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo, b-roll do jogo com legenda, em cima da gameplay do MoreSamJam e do Vault City); reserva no canal 2",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "2WsMtAqqFdU"
   },
   {
    "arquivo": "short-heroi-subnautica-1-13-minutos-no-2.md",
