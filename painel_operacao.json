@@ -2808,22 +2808,6 @@
  ],
  "producao": [
   {
-   "tipo": "Short",
-   "titulo": "O Short não se decide nos 2 primeiros segundos, e os números do meu canal mostram onde ele se decide (Guia do Criador)",
-   "etapa": "gravação (texto no Gravar com 6 frases, aprovado pelo Crivo; 1º do teste A x B do Guia, formato A, só YouTube)",
-   "responsavel": "Maré",
-   "falta_murilo": "gravar a voz no Gravar",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
-   "titulo": "Meu Short tinha uma primeira frase ótima, e mesmo assim foi mal (Guia do Criador)",
-   "etapa": "gravação (texto no Gravar com 6 frases, aprovado pelo Crivo; 2º do teste A x B do Guia, formato B, só YouTube)",
-   "responsavel": "Maré",
-   "falta_murilo": "gravar a voz no Gravar",
-   "prazo": ""
-  },
-  {
    "tipo": "Longo",
    "titulo": "Esses mods do Subnautica dão ansiedade de verdade",
    "etapa": "pauta pronta (aprovada por você em 04/11; o plano da sessão tem a ordem dos 4 mods do medo que cresce, a água turva ligada o tempo todo, depois a pedra que solta bicho, o Starworm e o Voidmaw de 65 a 78 m, e o que gravar de cada um; 10 a 12 min no principal, e um Short por mod com o Arpão, o da pedra primeiro; 3 dos 4 marcados como feitos com IA no Nexus)",
@@ -4963,5 +4947,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T21:27-03:00"
+ "gerado_em": "2026-12-08T21:28-03:00"
 }
