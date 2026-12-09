@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T01:04:39.973287Z",
+ "gerado_em": "2026-12-09T01:13:08.719550Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1154,13 +1154,13 @@
    "name": "SHORT - Alguém deixou um peixinho numa cápsula do Subnautica, e ele já foi achado 44 mil vezes",
    "titulo_roteiro": "SHORT - Alguém deixou um peixinho numa cápsula do Subnautica, e ele já foi achado 44 mil vezes",
    "description": "Short do canal principal (pauta P68, escrita pelo Farol a partir do longo das cápsulas; pedido de roteiro de 19/10). Um jogador carregou um peeper, o peixinho mascote do Subnautica, no inventário a partida inteira, chamo",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 5)",
+   "status": "roteiro (em conferência (Crivo), versão 6)",
    "gate": "",
    "video_id": null,
    "publicado_em": null,
    "formato": "short MP1 (voz real do Murilo)",
    "motor": null,
-   "versao": "5",
+   "versao": "6",
    "fonte_yt": null
   },
   {
@@ -1476,7 +1476,7 @@
    "name": "SHORT - Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
    "titulo_roteiro": "SHORT: os 37 peixes de oxigênio no fundo do Lost River",
    "description": "Short de feito no Subnautica (pauta P62 do Sonar, 18/10). O SpeedyMouse começa preso numa base no fundo do Lost River; pra subir com a base ele precisa do construtor de habitat, que só sai com um cogumelo de um lugar lon",
-   "status": "roteiro (em conferência (Crivo), versão 4)",
+   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 4)",
    "gate": "portão de fontes, de fluidez (com R17 e C53) e de pauta APROVADOS 2026-10-18 (v1) (conferir_fontes.py, checar_fluidez.py e portao_pauta.py ficha)",
    "video_id": null,
    "publicado_em": null,
