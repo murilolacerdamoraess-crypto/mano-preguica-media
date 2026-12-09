@@ -5033,7 +5033,17 @@
    "onde": "Gravar",
    "status": "aberta",
    "chave": "narracao:short_grito_ghast_gato"
+  },
+  {
+   "id": "p335",
+   "aberta_em": "2026-12-09T00:37-03:00",
+   "agente": "Tarrafa",
+   "video": "Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho (canal 2)",
+   "o_que": "gravar a voz (24 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_traje_fnaf_anda"
   }
  ],
- "gerado_em": "2026-12-09T00:34-03:00"
+ "gerado_em": "2026-12-09T00:38-03:00"
 }
