@@ -3013,8 +3013,8 @@
   },
   {
    "tipo": "Short",
-   "titulo": "O maior predador do Subnautica 2 não morre, então três amigos prenderam ele onde ele nasce",
-   "etapa": "gravação (texto no Gravar com 23 frases; aprovado pelo Crivo em 26/11, versão 5)",
+   "titulo": "O maior monstro do Subnautica 2 não pode ser morto, então três amigos tentaram prender ele",
+   "etapa": "gravação (texto no Gravar com 23 frases, aprovado pelo Crivo; versão 6 de 08/12, revista pelas lições de hoje: só a frase em que o polvo volta pra dentro da prisão mudou, pra dizer onde ele entalou)",
    "responsavel": "Arpão",
    "falta_murilo": "gravar a voz",
    "prazo": ""
@@ -5007,5 +5007,5 @@
    "chave": "narracao:short_subnautica_dias_1_segundo"
   }
  ],
- "gerado_em": "2026-12-08T23:00-03:00"
+ "gerado_em": "2026-12-08T23:08-03:00"
 }
