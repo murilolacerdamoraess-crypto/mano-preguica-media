@@ -4682,8 +4682,10 @@
    "video": "O Short não se decide nos 2 primeiros segundos (Guia)",
    "o_que": "gravar a voz (6 frases, aprovado pelo Crivo)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:guia-criador/01-a-dois-segundos.md@v2"
+   "status": "cancelada",
+   "chave": "roteiro:guia-criador/01-a-dois-segundos.md@v2",
+   "fechada_em": "2026-12-08T21:27-03:00",
+   "nota": "08/12 21h30 Murilo: 'tira os roteiros do guia por enquanto, nossa missão é fazer os dois canais sobreviverem'. Guia guardado até depois das festas (modo fim de ano); roteiro fica salvo."
   },
   {
    "id": "p262",
@@ -4692,8 +4694,10 @@
    "video": "Meu Short tinha uma primeira frase ótima (Guia)",
    "o_que": "gravar a voz (6 frases, aprovado pelo Crivo)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:guia-criador/02-b-primeira-frase.md@v2"
+   "status": "cancelada",
+   "chave": "roteiro:guia-criador/02-b-primeira-frase.md@v2",
+   "fechada_em": "2026-12-08T21:27-03:00",
+   "nota": "08/12 21h30 Murilo: 'tira os roteiros do guia por enquanto, nossa missão é fazer os dois canais sobreviverem'. Guia guardado até depois das festas (modo fim de ano); roteiro fica salvo."
   },
   {
    "id": "p265",
@@ -4919,5 +4923,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-08T21:25-03:00"
+ "gerado_em": "2026-12-08T21:27-03:00"
 }
