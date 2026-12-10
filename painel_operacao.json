@@ -3154,6 +3154,14 @@
  ],
  "navegador": [
   {
+   "tipo": "10/12 ~10h Claude do Mac (VS Code) → Periscópio",
+   "titulo": "**CONFERIR 2 VÍDEOS DESQUALIFICADOS NO TIKTOK, TODO DIA DE 11/12 A 17/12 (pedido do Murilo, 10/12: \"capaz de eu esquecer\").** Não é pra agora: começa 11/12, 1 vez por dia, na rodada da \"Caixa de entrada e quests\" das 11h. Caso escalado no chat ao vivo em 10/12 (agente Benji, \"até 5 dias úteis\"): Lava Larva `7715928171966778644` e Pokémon no Subnautica `7715186409165917448`, os dois \"Unoriginal\". Como conferir (só leitura): TikTok Studio, Monetização, Programa de Recompensas do Criador, ou a lista por vídeo `reward_analytics_per_post` lida pela página (campo `is_punished`; método em `conhecimentos/tiktok-desqualificacao-suporte.md`). **Se algum voltar** (`is_punished` false ou visualizações qualificadas > 0): registrar no Caso 6 da nota (data e hora) e abrir pendência pro Murilo só como aviso (`pendencia.py abrir --agente Periscópio --o-que \"ver: vídeo X voltou à monetização\" --onde Outro`). **Se em 17/12 algum ainda estiver desqualificado:** a recusa vale (Benji: \"se não voltar em 5 a 7 dias\"); abrir pendência pro Murilo decidir se tenta de novo, sem abrir chat por conta própria. Não falar com o suporte, não reapelar, não mexer no vídeo. Se o TikTok estiver deslogado ou o modo automático negar abrir a Monetização (já aconteceu na \"Ganhos do TikTok\"), anotar e abrir pendência dizendo isso, sem contornar.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "08/12 ~19h45 Lente → Periscópio",
    "titulo": "~~ECO #55: REDESENHO MAIS ASSUSTADOR~~ **GUARDADO, NÃO FAZER (08/12 19h55, modo fim de ano do Murilo: criatura inventada fica pra depois das festas; a Lente reabre). Texto antigo:** **ECO #55: REDESENHO MAIS ASSUSTADOR (decisão do Murilo na p314, 08/12).** Ele viu o conceito atual (`eco_lado`, `eco_cabeca`) e disse: \"ficou muito bem feito, mas não dá medo esse bicho ai não. mas parece sim arquivo do jogo\". Quer o bicho redesenhado ANTES de qualquer animação, sem prazo (\"esse é um projeto que leva mais tempo\"). Não faça agora: entra depois de tudo que tem data. Quando pegar, me chame (`maestri ask \"Lente\"`) que eu mando o texto do pedido no Flow (Nano Banana Pro, conta Mano Preguiça, conferir o avatar), partindo do conceito atual como IMAGEM 1 pra manter a cara de Subnautica e mudando o clima: escuro, dentro da caverna, boca aberta vindo na direção de quem vê. Destino: `~/EdicaoIA/work/short_eco_leviata/refs/conceito_v2/`. Nada é publicado. Se não tiver folga nesta semana, tudo bem: não há data.",
    "etapa": "",
@@ -5042,5 +5050,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T09:44-03:00"
+ "gerado_em": "2026-12-10T09:56-03:00"
 }
