@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T22:49:32.533854-03:00",
+ "gerado_em": "2026-12-10T11:39:44.561278-03:00",
  "mes": {
   "postados": 3,
   "teto": 93,
@@ -12,7 +12,7 @@
    "cadencia": "manual (Metricool)",
    "na_fila": 42,
    "ultimo_post": "2026-12-08",
-   "dias_parado": 1,
+   "dias_parado": 2,
    "parado": false,
    "agendados": [
     {
@@ -56,7 +56,7 @@
    "cadencia": "todo dia 21h30",
    "na_fila": 33,
    "ultimo_post": "2026-12-09",
-   "dias_parado": 0,
+   "dias_parado": 1,
    "parado": false,
    "agendados": [],
    "previstos": [
@@ -124,6 +124,11 @@
      "video_id": "gRnOqCtgnA0",
      "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #shorts",
      "quando": "2026-12-22T21:30:00-03:00"
+    },
+    {
+     "video_id": "s_TWIGeMQWc",
+     "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #shorts",
+     "quando": "2026-12-23T21:30:00-03:00"
     }
    ],
    "proximos_da_fila": [
@@ -147,7 +152,7 @@
    "cadencia": "toda quinta 20h",
    "na_fila": 73,
    "ultimo_post": "2026-12-09",
-   "dias_parado": 0,
+   "dias_parado": 1,
    "parado": false,
    "agendados": [],
    "previstos": [
