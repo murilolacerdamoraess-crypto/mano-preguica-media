@@ -4682,6 +4682,14 @@
    "prazo": ""
   },
   {
+   "tipo": "",
+   "titulo": "✅ FEITO 10/12 (Periscópio): 6 imagens do gato geradas no Flow, conta murilo.lacerda.moraess (PRO, 908 créditos antes), Nano Banana 3 (substituiu o Pro), 9:16 x2, G1 como imagem 1 nas outras. Em `Mano Preguica/_imagens edicao/Ghast grito gato/` (G1_gato_rosto, G2_gato_dormindo, G3_gato_acordado, G4_gato_microfone, G5_gato_grito, G6_microfone_gravando, cada uma com `_b`). Saíram em JPG 2K (1530x2720 aprox.), convertidas pra PNG sem tratar. Gato consistente nas 6.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "09/12 Tesoura → Periscópio",
    "titulo": "**pedido SEM PRESSA (o Ghast #51 do canal 2 ainda não tem voz nem data; fazer só depois de tudo que tem data): 6 IMAGENS DO GATO DO C418 pro Short \"grito do Ghast\" (`roteiros/short-ghast-grito-gato-c418.md`).** Flow (Nano Banana Pro), conta Mano Preguiça (conferir o avatar), vertical 9:16, um chat só pra manter o MESMO gato nas 6. Estilo: ilustração digital pintada, semi-realista, luz quente de quarto à noite (NÃO foto realista; sem texto, sem marca d'água, sem logo do Minecraft). O gato: doméstico comum de pelo curto cinza rajado, olhos verdes, adulto. Ordem: gere a G1 primeiro e use a G1 como IMAGEM 1 nas outras 5. (G1) close do rosto do gato acordado olhando pra câmera, fundo escuro desfocado. (G2) o gato dormindo enrolado em cima de uma mesa de quarto com computador e um microfone de estúdio do lado. (G3) o mesmo gato acordado de repente, irritado, boca aberta reclamando, na mesma mesa. (G4) o gato reclamando bem na frente do microfone, que está apontado pra ele. (G5) close do gato de boca bem aberta, miando alto, dente e língua aparecendo (o \"grito\"). (G6) close do microfone com a luz vermelha de gravando acesa e o gato desfocado atrás. 1 geração x2 cada; salvar PNG sem tratar em `Mano Preguica/_imagens edicao/Ghast grito gato/` como `G1_gato_rosto.png`, `G2_gato_dormindo.png`, `G3_gato_acordado.png`, `G4_gato_microfone.png`, `G5_gato_grito.png`, `G6_microfone_gravando.png` (a 2ª opção com sufixo `_b`). Descartar a que trocar a cor ou a cara do gato. Avisar `maestri ask \"Tesoura\"` com os nomes.",
    "etapa": "",
@@ -5074,5 +5082,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T08:46-03:00"
+ "gerado_em": "2026-12-10T09:06-03:00"
 }
