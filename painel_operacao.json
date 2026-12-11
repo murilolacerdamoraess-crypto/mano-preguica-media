@@ -4678,19 +4678,6 @@
    "jogando": true
   },
   {
-   "id": "p142",
-   "aberta_em": "2026-11-07T01:25-03:00",
-   "agente": "Farol",
-   "video": "Tentei chegar no fim do mundo do Subnautica",
-   "o_que": "gravar a sessão de 1h a 1h30 jogando e comentando ao vivo, e depois um áudio de 5 a 15 min contando como foi. Num save novo de Sobrevivência, sem mod: sair reto pro leste e tentar chegar aos 4.000 m, onde os Ghosts desistem, a nado, de Seamoth, de Prawn Suit e de Cyclops (veículos pelo console, F1 ligado pra ver a posição, salvar na borda antes de cada tentativa). O passo a passo está na nota do desafio. Gravar de seg 16 a qua 18/11, pra sair seg 30/11 às 18h",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "gravar:desafio-fim-do-void",
-   "jogando": true,
-   "fechada_em": "2026-12-08T19:44-03:00",
-   "nota": "Modo fim de ano (decisão do Murilo 08/12 19h50): ele não está em casa; gravação guardada pra depois das festas, sem cobrar. Reabrir em janeiro."
-  },
-  {
    "id": "p146",
    "aberta_em": "2026-11-07T01:25-03:00",
    "agente": "Arpão",
@@ -4854,18 +4841,6 @@
    "onde": "Decidir",
    "status": "aberta",
    "chave": "decisao:longo-contado-volta"
-  },
-  {
-   "id": "p314",
-   "aberta_em": "2026-12-02T02:47-03:00",
-   "agente": "Lente",
-   "video": "Short: Eco Leviatã (qui 10/12, principal)",
-   "o_que": "escolher: (1) refazer o Eco em desenho 2D animado em camadas, a partir das imagens do conceito (mesmo roteiro e som; o único jeito que passou no teste de 17/11; dá pra tentar manter qui 10/12, senão sex 11), ou (2) parar o vídeo e a qui 10/12 fica com o Mister Peeps se você gravar a voz dele. O 3D reprovou 2 vezes no Crivo: a concha parece almofada e a boca, tampa. A Lente sugere o 2D se você ainda quer o Eco.",
-   "onde": "Decidir",
-   "status": "feita",
-   "chave": "eco55:3d-reprovado:caminho",
-   "fechada_em": "2026-12-08T19:38-03:00",
-   "nota": "08/12 19h50 Murilo viu o conceito e o 3D: 'ficou muito bem feito, mas não dá medo esse bicho'. Escolheu REDESENHAR mais assustador antes de animar (escuro, caverna, boca vindo em você), SEM prazo: 'é um projeto que leva mais tempo'. Eco sai de qui 10/sex 11."
   },
   {
    "id": "p315",
@@ -5050,5 +5025,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T17:45-03:00"
+ "gerado_em": "2026-12-10T21:16-03:00"
 }
