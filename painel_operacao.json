@@ -956,24 +956,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4703,30 +4743,6 @@
    ]
   },
   {
-   "id": "p261",
-   "aberta_em": "2026-11-18T12:57-03:00",
-   "agente": "Maré",
-   "video": "O Short não se decide nos 2 primeiros segundos (Guia)",
-   "o_que": "gravar a voz (6 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "roteiro:guia-criador/01-a-dois-segundos.md@v2",
-   "fechada_em": "2026-12-08T21:27-03:00",
-   "nota": "08/12 21h30 Murilo: 'tira os roteiros do guia por enquanto, nossa missão é fazer os dois canais sobreviverem'. Guia guardado até depois das festas (modo fim de ano); roteiro fica salvo."
-  },
-  {
-   "id": "p262",
-   "aberta_em": "2026-11-18T12:57-03:00",
-   "agente": "Maré",
-   "video": "Meu Short tinha uma primeira frase ótima (Guia)",
-   "o_que": "gravar a voz (6 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "roteiro:guia-criador/02-b-primeira-frase.md@v2",
-   "fechada_em": "2026-12-08T21:27-03:00",
-   "nota": "08/12 21h30 Murilo: 'tira os roteiros do guia por enquanto, nossa missão é fazer os dois canais sobreviverem'. Guia guardado até depois das festas (modo fim de ano); roteiro fica salvo."
-  },
-  {
    "id": "p265",
    "aberta_em": "2026-11-18T16:14-03:00",
    "agente": "Tarrafa",
@@ -5025,5 +5041,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T21:16-03:00"
+ "gerado_em": "2026-12-10T21:28-03:00"
 }
