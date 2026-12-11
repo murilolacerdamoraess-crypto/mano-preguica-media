@@ -956,24 +956,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -4703,18 +4743,6 @@
    ]
   },
   {
-   "id": "p266",
-   "aberta_em": "2026-11-18T16:32-03:00",
-   "agente": "Tarrafa",
-   "video": "O grito do Ghast do Minecraft é o gato do compositor (canal 2)",
-   "o_que": "gravar a voz (11 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "roteiro:short-ghast-grito-gato-c418.md@v3",
-   "fechada_em": "2026-12-08T23:25-03:00",
-   "nota": "versão 4 refeita pelas lições de 08/12 entrou no Gravar; a pendência nova substitui"
-  },
-  {
    "id": "p268",
    "aberta_em": "2026-11-18T16:43-03:00",
    "agente": "Arpão",
@@ -4977,5 +5005,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T23:19-03:00"
+ "gerado_em": "2026-12-10T23:28-03:00"
 }
