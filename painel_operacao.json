@@ -4703,18 +4703,6 @@
    ]
   },
   {
-   "id": "p265",
-   "aberta_em": "2026-11-18T16:14-03:00",
-   "agente": "Tarrafa",
-   "video": "Ele zerou o Subnautica com dias de 1 segundo, e a comida apodrecia antes de chegar na boca",
-   "o_que": "gravar a voz (19 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "roteiro:short-subnautica-dias-de-1-segundo.md@v4",
-   "fechada_em": "2026-12-08T22:48-03:00",
-   "nota": "a v5 (21 frases, pedido dele de 08/12) substituiu a v4 no Gravar; nova pendência com a chave da narração"
-  },
-  {
    "id": "p266",
    "aberta_em": "2026-11-18T16:32-03:00",
    "agente": "Tarrafa",
@@ -5001,5 +4989,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T22:46-03:00"
+ "gerado_em": "2026-12-10T22:54-03:00"
 }
