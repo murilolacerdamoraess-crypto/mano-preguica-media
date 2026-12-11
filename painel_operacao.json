@@ -4715,18 +4715,6 @@
    "nota": "versão 4 refeita pelas lições de 08/12 entrou no Gravar; a pendência nova substitui"
   },
   {
-   "id": "p267",
-   "aberta_em": "2026-11-18T16:41-03:00",
-   "agente": "Tarrafa",
-   "video": "Um submarino de 1960 foi mais fundo que o Cyclops do Subnautica",
-   "o_que": "gravar a voz (19 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "cancelada",
-   "chave": "roteiro:short-cyclops-fossa-das-marianas.md@v4",
-   "fechada_em": "2026-12-08T23:15-03:00",
-   "nota": "versão 5 refeita pelas lições de 08/12 entrou no Gravar; a pendência nova substitui"
-  },
-  {
    "id": "p268",
    "aberta_em": "2026-11-18T16:43-03:00",
    "agente": "Arpão",
@@ -4989,5 +4977,5 @@
    "nota": "Murilo logou a murilo.lacerda.moraess no Flow (10/12)"
   }
  ],
- "gerado_em": "2026-12-10T22:54-03:00"
+ "gerado_em": "2026-12-10T23:19-03:00"
 }
