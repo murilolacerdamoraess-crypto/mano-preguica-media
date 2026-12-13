@@ -3298,6 +3298,14 @@
    "prazo": ""
   },
   {
+   "tipo": "12/12 04h30 rotina do banco, automático",
+   "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (psql: error: could not translate host name \"aws-1-sa-east-1.pooler.supabase.com\" to address: nodename nor servname provided, or not known).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "28/11 04h31 rotina do banco, automático",
    "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (pg_dump: detail: Query was: SELECT oid, lomowner, lomacl, acldefault('L', lomowner) AS acldefault FROM pg_largeobject_metadata ORDER BY lomowner, lomacl::pg_cat).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
    "etapa": "",
@@ -4993,5 +5001,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-12T13:06-03:00"
+ "gerado_em": "2026-12-13T19:23-03:00"
 }
