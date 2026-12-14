@@ -471,6 +471,30 @@
       "metricool_id": 457705124,
       "status": "agendado",
       "agendado_por": "metricool"
+    },
+    {
+      "video_id": "RovL8tHz9vw",
+      "quando": "2026-12-15T18:00:00-03:00",
+      "titulo": "Disseram por 24 anos que o Luigi estava escondido no Mario 64, e acharam ele em 2020",
+      "metricool_id": null,
+      "status": "planejado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "q7k1RgkWo7s",
+      "quando": "2026-12-16T18:00:00-03:00",
+      "titulo": "Esse cara tá fazendo um sabre de luz de verdade, e um erro de madrugada salvou o projeto",
+      "metricool_id": null,
+      "status": "planejado",
+      "agendado_por": "metricool"
+    },
+    {
+      "video_id": "YSE5TMHkb64",
+      "quando": "2026-12-17T18:00:00-03:00",
+      "titulo": "Esse cara fez a luva do One Punch Man e saiu socando tudo até uma coisa não explodir",
+      "metricool_id": null,
+      "status": "planejado",
+      "agendado_por": "metricool"
     }
   ]
 }
