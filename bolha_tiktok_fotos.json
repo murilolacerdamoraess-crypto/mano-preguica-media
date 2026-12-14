@@ -904,6 +904,10 @@
 {
 "t": 1797266624,
 "v": 273
+},
+{
+"t": 1797289099,
+"v": 273
 }
 ],
 "views": 273
@@ -1097,7 +1101,7 @@
 "v": 37800
 }
 ],
-"views": 60800
+"views": 60900
 },
 "7695518494489627925": {
 "titulo": "o jogo que o alien deveria ter copiado #alien #aliens #games #curiosi...",
@@ -4409,7 +4413,7 @@
 "v": 3567
 }
 ],
-"views": 5843
+"views": 5858
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -5304,7 +5308,7 @@
 "v": 1049
 }
 ],
-"views": 1212
+"views": 1213
 },
 "7707393570642201877": {
 "titulo": "Construíram uma ferramenta pra fugir de tubarão debaixo d'água #games...",
@@ -5969,7 +5973,7 @@
 "v": 10100
 }
 ],
-"views": 12400
+"views": 12500
 },
 "7708506553292164373": {
 "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil #games...",
@@ -6530,7 +6534,7 @@
 "v": 157
 }
 ],
-"views": 253
+"views": 254
 },
 "7709619778574355732": {
 "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99 #gta6 #games #jogos",
@@ -6955,7 +6959,7 @@
 "v": 1182
 }
 ],
-"views": 1442
+"views": 1443
 },
 "7710603106383449351": {
 "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores b...",
@@ -7150,7 +7154,7 @@
 "v": 355
 }
 ],
-"views": 424
+"views": 425
 },
 "7711344520188661010": {
 "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não c...",
@@ -7919,7 +7923,7 @@
 "v": 3432
 }
 ],
-"views": 3511
+"views": 3512
 },
 "7715186409165917448": {
 "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tento...",
@@ -8462,9 +8466,13 @@
 {
 "t": 1797281523,
 "v": 716
+},
+{
+"t": 1797289099,
+"v": 717
 }
 ],
-"views": 716
+"views": 717
 },
 "7717041717995769108": {
 "titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais d...",
@@ -8573,9 +8581,13 @@
 {
 "t": 1797281523,
 "v": 646
+},
+{
+"t": 1797289099,
+"v": 648
 }
 ],
-"views": 646
+"views": 648
 },
 "7717784212870302983": {
 "titulo": "Ele atravessou o Subnautica nadando por baixo do mapa, a quase 2 mil ...",
@@ -8648,9 +8660,13 @@
 {
 "t": 1797281523,
 "v": 3924
+},
+{
+"t": 1797289099,
+"v": 3938
 }
 ],
-"views": 3924
+"views": 3938
 },
 "7718526147167866113": {
 "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extin...",
@@ -8691,9 +8707,24 @@
 {
 "t": 1797281523,
 "v": 2904
+},
+{
+"t": 1797289099,
+"v": 2919
 }
 ],
-"views": 2904
+"views": 2919
+},
+"7719267995062750470": {
+"titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo qu...",
+"ts": 1797282143,
+"fotos": [
+{
+"t": 1797289099,
+"v": 173
+}
+],
+"views": 173
 }
 }
 }
