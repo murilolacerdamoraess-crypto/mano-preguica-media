@@ -4908,7 +4908,9 @@
    "video": "Lurkit: 14: Overmind (quest nova, 03/12)",
    "o_que": "Ver a quest paga nova do Lurkit 14: Overmind e dizer se vale propor um preço: survival espacial em gravidade zero, demo na Steam, cita Subnautica e Planet Crafter, aceita vídeo ou Short ('dedicated content'), publicar em até 10 dias. Você escolhe o valor (lance); o perfil do Lurkit precisa ser completado pra enviar. Ângulo possível: o público de Subnautica reage a um jogo que se diz mais duro e sombrio que ele. Link: https://www.lurkit.com/campaigns/quests/14-overmind. Nada foi pedido ainda.",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-14T11:51-03:00",
+   "nota": "vigia 14/12: prazo da quest (publicar em até 10 dias a partir de 03/12) passou; regra 14/12 das pendências que vencem"
   },
   {
    "id": "p321",
@@ -5072,5 +5074,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T11:45-03:00"
+ "gerado_em": "2026-12-14T11:52-03:00"
 }
