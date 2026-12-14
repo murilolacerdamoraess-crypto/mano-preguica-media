@@ -3258,6 +3258,14 @@
    "prazo": ""
   },
   {
+   "tipo": "14/12 04h30 rotina do banco, automático",
+   "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (ValueError: dictionary update sequence element #46 has length 1; 2 is required).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "12/12 04h30 rotina do banco, automático",
    "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (psql: error: could not translate host name \"aws-1-sa-east-1.pooler.supabase.com\" to address: nodename nor servname provided, or not known).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
    "etapa": "",
@@ -4961,5 +4969,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-13T20:53-03:00"
+ "gerado_em": "2026-12-14T05:31-03:00"
 }
