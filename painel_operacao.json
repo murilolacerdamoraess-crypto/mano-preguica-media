@@ -956,28 +956,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5045,7 +5081,21 @@
    "o_que": "Entrar no TikTok @manopreguica na aba que deixei aberta e marcada (QR code pelo celular). Sem isso não dá pra ver até 17/12 se os 2 vídeos desqualificados (bateria na lava e Pokémon no Subnautica) voltaram a ganhar dinheiro",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p340",
+   "aberta_em": "2026-12-14T12:48-03:00",
+   "agente": "Sextante",
+   "video": "Shorts de fora do Subnautica no principal",
+   "o_que": "Escolher se Short de fora do Subnautica no molde do Luigi (segredo antigo de jogo famoso) continua no principal. O Luigi fez 2.651 views em 5,8 dias e parou (uns 0,13x da régua de 21.438). Detalhe na seção 'Decisão da semana' de 14/12 do placar-de-formatos.",
+   "onde": "Decidir",
+   "status": "aberta",
+   "opcoes": [
+    "a) Fora do Subnautica só no molde Switch e Speed; segredo de jogo famoso vai pro canal 2 (sugestão do Sextante)",
+    "b) Mais 1 chance no principal",
+    "c) Até as festas, nenhum de fora no principal: vagas só pra Subnautica"
+   ]
   }
  ],
- "gerado_em": "2026-12-14T12:44-03:00"
+ "gerado_em": "2026-12-14T12:48-03:00"
 }
