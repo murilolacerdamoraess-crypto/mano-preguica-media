@@ -3186,6 +3186,14 @@
  ],
  "navegador": [
   {
+   "tipo": "14/12 12:50 Periscópio",
+   "titulo": "**CONFERÊNCIA DOS 2 DESQUALIFICADOS NÃO FEITA: TikTok Studio do perfil mano está deslogado** (a Monetização redireciona pro login). De 11 a 13/12 também não há registro de conferência. Pendência p339 aberta, aba de login marcada e aberta. Depois do login: rodar o script de `reward_analytics_per_post` (skill tiktok-apelacao, seção A); em 17/12, se algum seguir punido, pendência pra decidir.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "14/12 Âncora → Periscópio",
    "titulo": "**1ª PARTE FEITA 14/12, 2ª PARTE ABERTA ATÉ 27/12 (T14, semana B):** conferir que os 2 chaveiros do 1º lugar seguem à venda e aceitos pela extensão: o chaveiro caixinha de jogo ACMDSTORE (R$ 20,91) e o 'Chaveiro Controle Videogame Playstation Nintendo 2 Peças' (MLB4908711988). E TODO Short do principal que sair de **21 a 27/12** leva o item de impulso em **1º** e o R36S em 2º (ordem pronta na seção Vitrine de cada roteiro da fila de voz). Vale também se já estiver agendado. Responder à Âncora. **RESULTADO 14/12 (Periscópio):** caixinha ACMDSTORE à venda (R$ 22,70, +100 vendidos, 4,8 com 32) e segue marcada em 1º em `XwpnJaFxWSk`, 20%, 21 opções de jogo no Studio (eram 43 em 27/10: conferir se o jogo do tema ainda está lá). Chaveiro Controle Nintendo `MLB4908711988`: **ANÚNCIO PAUSADO no ML, não serve**. A extensão YouTube Shopping **não está mais instalada no perfil mano** (conferi pelo Studio). Achado: em `XwpnJaFxWSk` 1 dos 7 produtos expirou (pelas miniaturas, o Switch Subnautica + Below Zero); nada foi alterado. Shorts de 21 a 27/12: nenhum programado em 14/12 (conferir_agenda: 0); a ordem impulso 1º + R36S 2º vale na hora de subir.",
    "etapa": "",
@@ -5028,7 +5036,16 @@
    "o_que": "Quando quiser ver campanhas pagas, me avisar que vai entrar no noiz e no Lurkit: eu abro as telas de login na hora e você só digita. Sem isso ninguém vê as quests novas.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p339",
+   "aberta_em": "2026-12-14T12:44-03:00",
+   "agente": "Periscópio",
+   "video": "TikTok deslogado no navegador do agente",
+   "o_que": "Entrar no TikTok @manopreguica na aba que deixei aberta e marcada (QR code pelo celular). Sem isso não dá pra ver até 17/12 se os 2 vídeos desqualificados (bateria na lava e Pokémon no Subnautica) voltaram a ganhar dinheiro",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T12:43-03:00"
+ "gerado_em": "2026-12-14T12:44-03:00"
 }
