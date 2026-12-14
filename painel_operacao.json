@@ -956,27 +956,79 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
+  },
+  {
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
+  },
+  {
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
+  {
+   "id": "P162",
+   "titulo": "O Homem de Ferro derrubou a live desse streamer com meio milhão de pessoas assistindo",
+   "rodada": "Rotina de segunda, 14/12/2026 (Sonar): P162 a P166",
+   "gancho": "",
+   "por_que_agora": "aconteceu em 12/12/2026; o clipe da Entertainment Tonight tem 358.987 views em 2 dias, o do Christian Cockayne 797.778 e o do Shadxw 267.415; pré-estreia do filme em 14/12 e cinema em 18/12. Vence rápido: o estudo pede publicar até 15/12; depois do dia 18 ainda vive com o filme no cinema, mais fraco.",
+   "formato": "Short 40 a 60 s",
+   "concorrencia": "nenhum vídeo em português no topo da busca de 14/12 (\"downey derrubou live kai cenat\", \"homem de ferro kai cenat\"): só clipes em inglês.",
+   "status": "na fila do roteiro (posição 1, FAST-TRACK: vence em 15/12; a fila está em 10 de 8 e quem decide furar o limite é o Maestro com o Murilo)",
+   "frente": "2 (outro assunto com hype).",
+   "pendente": ""
+  },
   {
    "id": "P160",
    "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo lutando contra um câncer",
@@ -4969,5 +5021,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T05:31-03:00"
+ "gerado_em": "2026-12-14T09:07-03:00"
 }
