@@ -4917,8 +4917,10 @@
    "video": "noiz deslogado",
    "o_que": "Entrar de novo no noiz (o login venceu 02/12 17h30): o Periscópio deixa a página de login aberta no navegador dele; é só digitar o login. Sem isso ninguém vê as campanhas pagas novas.",
    "onde": "Decidir",
-   "status": "aberta",
-   "chave": "periscopio:noiz-login"
+   "status": "cancelada",
+   "chave": "periscopio:noiz-login",
+   "fechada_em": "2026-12-14T11:45-03:00",
+   "nota": "Refeita: a tela de login não fica mais aberta (regra das abas, 14/12)"
   },
   {
    "id": "p322",
@@ -4936,7 +4938,9 @@
    "video": "Por baixo do mapa (crFXsVL0ayU)",
    "o_que": "Pôr o Short 'Por baixo do mapa' como vídeo relacionado em 3 Shorts: o do extintor (youtube.com/shorts/6mmAweQoCAo), o do Void (youtube.com/shorts/1fd8I1HEeAA) e o 'quase impossível' de hoje (youtube.com/shorts/HeZzTS8mOhE). Motivo: o mapa fechou 24 h com 35.555 views (10,5x a régua) e ainda sobe 4.238/h; os 3 passam a mandar gente pra ele. Também conta como 2º caso do teste T3 (Short ligado a Short).",
    "onde": "Studio",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-14T11:45-03:00",
+   "nota": "Cancelada pelo Sextante em 14/12 pela regra comum de 14/12 (pendência com motivo que vence): o motivo era o pico do mapa de 04/12 (4.238 views/h); hoje está na cauda, uns 70/h no 11º dia (123.112), e os 3 Shorts que mandariam gente pra ele já fecharam 7 dias. Não reabrir."
   },
   {
    "id": "p325",
@@ -4945,7 +4949,9 @@
    "video": "Por baixo do mapa (crFXsVL0ayU)",
    "o_que": "Fixar um comentário no Short 'Por baixo do mapa' (youtube.com/shorts/crFXsVL0ayU) puxando pro Short do extintor. Sugestão de texto: 'Se atravessar por baixo do mapa já é loucura, esse cara zerou o Subnautica sem andar, só com um extintor: youtube.com/shorts/6mmAweQoCAo'. Pode mudar o texto como quiser.",
    "onde": "Studio",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-14T11:45-03:00",
+   "nota": "Cancelada pelo Sextante em 14/12 pela regra comum de 14/12 (pendência com motivo que vence): o motivo era o pico do mapa de 04/12 (4.238 views/h); hoje está na cauda, uns 70/h no 11º dia (123.112), e os 3 Shorts que mandariam gente pra ele já fecharam 7 dias. Não reabrir."
   },
   {
    "id": "p326",
@@ -4954,7 +4960,9 @@
    "video": "Quests pagas novas no Lurkit (05/12)",
    "o_que": "Ver 2 quests pagas novas do Lurkit (Spawn) e dizer se algum serve; as duas pedem LIVE, por lance, e o perfil não atende todos os requisitos. 1) Spellwreck Wizard Brawl (briga de magos no navegador): live de 120 min mais clipe de 30 a 90 s, até 11/12, pede média de 20 pessoas ao vivo; ângulo: não dá pra dizer sem ver o jogo. https://www.lurkit.com/campaigns/quests/spellwreck-wizard-brawl-on-spawn-co 2) Chaos Build (todos construindo juntos com IA): live de 90 min em inglês HOJE, sáb 05/12, 21h de Brasília, pede 10 pessoas ao vivo; sem ângulo pro canal (live em inglês). https://www.lurkit.com/campaigns/quests/chaos-build-everyone-builds-at-once-on-spawn-co Nada foi pedido.",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-14T11:45-03:00",
+   "nota": "Prazo passou: Spellwreck fechou 11/12 e a live do Chaos Build era 05/12 (regra 14/12)"
   },
   {
    "id": "p327",
@@ -4963,7 +4971,9 @@
    "video": "Lurkit deslogado",
    "o_que": "Entrar de novo no Lurkit (caiu em 06/12; o login é pela conta Google/Twitch, o agente não entra sozinho). A página de login fica aberta no navegador do Periscópio. Sem isso ninguém vê as quests pagas novas. Junto com o noiz (p321).",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-14T11:45-03:00",
+   "nota": "Juntada na nova do noiz e Lurkit (regra das abas, 14/12)"
   },
   {
    "id": "p328",
@@ -5051,7 +5061,16 @@
    "o_que": "Ver se o login novo no TikTok @manopreguica de hoje 09h31 (Chrome, Paraná) foi você; se foi, ignorar; se não, trocar a senha no app",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p338",
+   "aberta_em": "2026-12-14T11:45-03:00",
+   "agente": "Periscópio",
+   "video": "noiz e Lurkit deslogados",
+   "o_que": "Quando quiser ver campanhas pagas, me avisar que vai entrar no noiz e no Lurkit: eu abro as telas de login na hora e você só digita. Sem isso ninguém vê as quests novas.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T11:42-03:00"
+ "gerado_em": "2026-12-14T11:45-03:00"
 }
