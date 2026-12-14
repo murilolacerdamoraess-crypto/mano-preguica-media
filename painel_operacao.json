@@ -956,64 +956,28 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
-  },
-  {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -3230,6 +3194,14 @@
  ],
  "navegador": [
   {
+   "tipo": "14/12 Âncora → Periscópio",
+   "titulo": "**PENDENTE, até sáb 19/12 (T14, semana B):** conferir que os 2 chaveiros do 1º lugar seguem à venda e aceitos pela extensão: o chaveiro caixinha de jogo ACMDSTORE (R$ 20,91) e o 'Chaveiro Controle Videogame Playstation Nintendo 2 Peças' (MLB4908711988). E TODO Short do principal que sair de **21 a 27/12** leva o item de impulso em **1º** e o R36S em 2º (ordem pronta na seção Vitrine de cada roteiro da fila de voz). Vale também se já estiver agendado. Responder à Âncora.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "10/12 ~10h Claude do Mac (VS Code) → Periscópio",
    "titulo": "**CONFERIR 2 VÍDEOS DESQUALIFICADOS NO TIKTOK, TODO DIA DE 11/12 A 17/12 (pedido do Murilo, 10/12: \"capaz de eu esquecer\").** Não é pra agora: começa 11/12, 1 vez por dia, na rodada da \"Caixa de entrada e quests\" das 11h. Caso escalado no chat ao vivo em 10/12 (agente Benji, \"até 5 dias úteis\"): Lava Larva `7715928171966778644` e Pokémon no Subnautica `7715186409165917448`, os dois \"Unoriginal\". Como conferir (só leitura): TikTok Studio, Monetização, Programa de Recompensas do Criador, ou a lista por vídeo `reward_analytics_per_post` lida pela página (campo `is_punished`; método em `conhecimentos/tiktok-desqualificacao-suporte.md`). **Se algum voltar** (`is_punished` false ou visualizações qualificadas > 0): registrar no Caso 6 da nota (data e hora) e abrir pendência pro Murilo só como aviso (`pendencia.py abrir --agente Periscópio --o-que \"ver: vídeo X voltou à monetização\" --onde Outro`). **Se em 17/12 algum ainda estiver desqualificado:** a recusa vale (Benji: \"se não voltar em 5 a 7 dias\"); abrir pendência pro Murilo decidir se tenta de novo, sem abrir chat por conta própria. Não falar com o suporte, não reapelar, não mexer no vídeo. Se o TikTok estiver deslogado ou o modo automático negar abrir a Monetização (já aconteceu na \"Ganhos do TikTok\"), anotar e abrir pendência dizendo isso, sem contornar.",
    "etapa": "",
@@ -5045,5 +5017,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T11:32-03:00"
+ "gerado_em": "2026-12-14T11:33-03:00"
 }
