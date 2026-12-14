@@ -964,6 +964,10 @@
    "funcao": "Nazus UX e UI"
   },
   {
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
+  },
+  {
    "nome": "Dev pedir-e-barra",
    "funcao": "Nazus Dev"
   },
@@ -5005,5 +5009,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-14T10:19-03:00"
+ "gerado_em": "2026-12-14T10:24-03:00"
 }
