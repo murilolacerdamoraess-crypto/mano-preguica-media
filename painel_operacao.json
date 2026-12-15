@@ -5030,7 +5030,9 @@
    "video": "TikTok: login novo na conta",
    "o_que": "Ver se o login novo no TikTok @manopreguica de hoje 09h31 (Chrome, Paraná) foi você; se foi, ignorar; se não, trocar a senha no app",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-15T11:07-03:00",
+   "nota": "juntado na p343 com o login de 14/12"
   },
   {
    "id": "p338",
@@ -5086,7 +5088,16 @@
    "o_que": "Ver 2 campanhas pagas do Lurkit e dizer se vale propor preço (lido sem login, a página não mostra valor nem prazo; aceitam Short de YouTube ou TikTok, pagamento por lance seu). 1) ForMind (survival com monstros inteligentes numa base de pesquisa debaixo d'água, você acorda amnésico numa cápsula): ângulo, é o nosso tema de mar, sobrevivência e criatura; link https://www.lurkit.com/activations/formind. 2) Lustration, A Detective Story (noir de detetive, um assassinato vira conspiração sobre a morte): ângulo, mistério com história; link https://www.lurkit.com/activations/lustration-a-detective-story. Se quiser uma delas, me avise e eu abro a tela de login do Lurkit pra você digitar (p338). Shelf Heroes (roguelite de brinquedos), Whatever It Takes e Cute & Dead eu deixei de fora: sem ângulo de narrativa.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p343",
+   "aberta_em": "2026-12-15T11:07-03:00",
+   "agente": "Periscópio",
+   "video": "TikTok: 2 logins novos",
+   "o_que": "Ver se os 2 logins novos no TikTok @manopreguica foram você: 09/12 às 09h31 (Chrome, Paraná) e 14/12 às 15h44 (com código de verificação). Se foram, ignorar; se algum não foi, trocar a senha no app.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T11:05-03:00"
+ "gerado_em": "2026-12-15T11:07-03:00"
 }
