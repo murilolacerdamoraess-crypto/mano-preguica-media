@@ -5063,7 +5063,21 @@
     "b) Mais 1 chance no principal",
     "c) Até as festas, nenhum de fora no principal: vagas só pra Subnautica"
    ]
+  },
+  {
+   "id": "p341",
+   "aberta_em": "2026-12-15T10:01-03:00",
+   "agente": "Sonar",
+   "video": "Homem de Ferro derrubou a live (P162)",
+   "o_que": "Short do Homem de Ferro derrubando a live: escolher se ele passa na frente da fila do Gravar (que está cheia, 10 de 8) pra sair antes do Vingadores estrear no cinema (18/12). Se passar, o roteiro é escrito hoje e você grava ele primeiro; se não, a pauta espera vaga e provavelmente perde a onda do filme.",
+   "onde": "Decidir",
+   "status": "aberta",
+   "opcoes": [
+    "Passa na frente, escreve hoje",
+    "Espera a vaga na fila",
+    "Deixa pra lá"
+   ]
   }
  ],
- "gerado_em": "2026-12-15T09:47-03:00"
+ "gerado_em": "2026-12-15T10:01-03:00"
 }
