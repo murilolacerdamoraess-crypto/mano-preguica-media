@@ -1085,7 +1085,7 @@
    "por_que_agora": "o Subnautica 2 está no ar, com a atualização Tar Trek de 01/12 trazendo gente nova pro jogo, e o pôster é dos primeiros destroços que todo mundo visita.",
    "formato": "Short 2 a 3 min (5 fatos centrais)",
    "concorrencia": "livre. Busca de 08/12 (\"subnautica homenagem fã chinês\", \"subnautica easter egg homenagem jogador que morreu\"): nada sobre ele em português. Em inglês, o vídeo do FaezeOFF tem 227 views (é o único que conta a história; o número diz que ninguém contou, não que ninguém liga).",
-   "status": "pego por Arpão (pedido de 16/12, com a fila em 0 de 8)",
+   "status": "pego por Arpão, roteiro no Gravar desde 16/12 1h10 (short-poster-tradutor-subnautica-2.md, 19 frases, 2:35, APROVADO PELO CRIVO 2467a47ec, p347)",
    "frente": "",
    "pendente": ""
   },
@@ -1217,7 +1217,7 @@
    "por_que_agora": "o vídeo fez 335.726 views com 21,4 mil inscritos (15,7 vezes o canal), e ninguém contou em português.",
    "formato": "Short 2 a 3 min",
    "concorrencia": "LIVRE (busca \"subnautica pior cápsula\": só \"O QUE ACONTECEU COM OS LIFEPODS EM SUBNAUTICA?\", Kaballionly, 69 mil, que é lore, sem desafio)",
-   "status": "na fila do roteiro (posição 2 da tabela de 16/12, a próxima depois da P160)",
+   "status": "pego por Arpão (pedido de 16/12, com a fila em 1 de 8)",
    "frente": "1 (Subnautica), crônica de feito.",
    "pendente": ""
   },
@@ -5331,5 +5331,5 @@
    "chave": "narracao:short_poster_tradutor_subnautica"
   }
  ],
- "gerado_em": "2026-12-16T01:10-03:00"
+ "gerado_em": "2026-12-16T01:11-03:00"
 }
