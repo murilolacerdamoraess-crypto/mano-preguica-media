@@ -3094,9 +3094,9 @@
   {
    "tipo": "Short",
    "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
-   "etapa": "pronto pro clique no canal 2 (aprovado por você em 16/12; Programar já preenchido com 17/12 18:00; https://studio.youtube.com/video/avERnXoLWSQ/edit)",
+   "etapa": "programado no canal 2 para 17/12 18h (conferido pela API; https://studio.youtube.com/video/avERnXoLWSQ/edit)",
    "responsavel": "Leme",
-   "falta_murilo": "apertar Programar",
+   "falta_murilo": "",
    "prazo": "qui 17/12 18h (canal 2)"
   },
   {
@@ -5581,5 +5581,5 @@
    "chave": "capa:short-52-submarino-1960"
   }
  ],
- "gerado_em": "2026-12-16T11:54-03:00"
+ "gerado_em": "2026-12-16T11:55-03:00"
 }
