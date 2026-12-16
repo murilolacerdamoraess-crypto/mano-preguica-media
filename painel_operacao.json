@@ -956,32 +956,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5018,8 +5050,10 @@
    "video": "Um submarino de 1960 foi mais fundo que o Cyclops do Subnautica",
    "o_que": "gravar a voz (24 frases, versão 5 refeita pelas lições de hoje, aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_submarino_1960_cyclops"
+   "status": "feita",
+   "chave": "narracao:short_submarino_1960_cyclops",
+   "fechada_em": "2026-12-15T23:18-03:00",
+   "nota": "voz completa no Gravar, 24 de 24, 15/12"
   },
   {
    "id": "p334",
@@ -5135,5 +5169,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:15-03:00"
+ "gerado_em": "2026-12-15T23:18-03:00"
 }
