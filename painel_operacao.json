@@ -1010,6 +1010,18 @@
  ],
  "backlog": [
   {
+   "id": "P165",
+   "titulo": "Um pulo quebrou o Zelda novo, e o Link criança virou um adulto todo torto",
+   "rodada": "Candidata pra segunda, 21/12 (do que o público assiste; Murilo, 16/12/2026)",
+   "gancho": "",
+   "por_que_agora": "o remake saiu em 05/11/2026 e ainda aparece no que o nosso público assiste. Sem data que vence.",
+   "formato": "Short 1,5 a 2 min",
+   "concorrencia": "existe pelo menos o Short de referência; nas buscas de 16/12, nenhum vídeo em português sobre a criança no templo do adulto.",
+   "status": "em espera (na tela Ideias desde 16/12; só vai pro roteirista se o Murilo escolher)",
+   "frente": "2 (outro jogo com público grande). Canal sugerido: canal 2.",
+   "pendente": ""
+  },
+  {
    "id": "P162",
    "titulo": "O Homem de Ferro derrubou a live desse streamer com meio milhão de pessoas assistindo",
    "rodada": "Rotina de segunda, 14/12/2026 (Sonar): P162 a P166",
@@ -5536,5 +5548,5 @@
    "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   }
  ],
- "gerado_em": "2026-12-16T09:17-03:00"
+ "gerado_em": "2026-12-16T09:20-03:00"
 }
