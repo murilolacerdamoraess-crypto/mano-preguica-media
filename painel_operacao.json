@@ -5496,8 +5496,10 @@
    "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor (canal 2)",
    "o_que": "Clicar em Programar pro Short da mão do Hulk sair quinta 17/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, com 17 de dez. 18:00 preenchido. Se a janela tiver fechado, abra https://studio.youtube.com/video/avERnXoLWSQ/edit, Editar rascunho, Visibilidade, Programar, 17/12 às 18:00 (o rascunho não guarda a data).",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "programar:mao-hulk"
+   "status": "feita",
+   "chave": "programar:mao-hulk",
+   "fechada_em": "2026-12-16T08:37-03:00",
+   "nota": "programado pelo Murilo em 16/12; conferido no YouTube: 17/12 às 18h"
   },
   {
    "id": "p357",
@@ -5506,8 +5508,10 @@
    "video": "Short: O Reaper do Subnautica contra o megalodon: quem ganha essa briga?",
    "o_que": "Programar o Short do Reaper contra o megalodon pra sair quinta 17/12 às 18h no canal principal (clique antes desse horário). A janela do navegador do canal principal já está aberta nesse Short, na etapa Adequação para publicidade (título, descrição, capa, produtos, jogo e vídeo relacionado já conferidos). Faça assim: (1) marque Nenhuma das opções e clique em Enviar classificação; (2) Avançar até a Visibilidade; (3) escolha Do privado ao público, ponha a data 17 de dez. de 2026 e a hora 18:00 e clique em Programar. Se a janela tiver fechado, abra https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=b84arSe6u-A e, se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha (o rascunho não guarda a data).",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "clique:megalodon-short-principal-17-12"
+   "status": "feita",
+   "chave": "clique:megalodon-short-principal-17-12",
+   "fechada_em": "2026-12-16T08:37-03:00",
+   "nota": "programado pelo Murilo em 16/12; conferido no YouTube: 17/12 às 18h"
   },
   {
    "id": "p358",
@@ -5524,5 +5528,5 @@
    ]
   }
  ],
- "gerado_em": "2026-12-16T08:35-03:00"
+ "gerado_em": "2026-12-16T08:37-03:00"
 }
