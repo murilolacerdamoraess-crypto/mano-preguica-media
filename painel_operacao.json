@@ -4863,8 +4863,10 @@
    "video": "O maior predador do Subnautica 2 não morre, então três amigos prenderam ele onde ele nasce",
    "o_que": "gravar a voz (23 frases, aprovado pelo Crivo)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:short-collector-preso-onde-nasce-subnautica-2.md@v5"
+   "status": "feita",
+   "chave": "roteiro:short-collector-preso-onde-nasce-subnautica-2.md@v5",
+   "fechada_em": "2026-12-15T23:28-03:00",
+   "nota": "voz completa no Gravar, 21 de 21, 15/12"
   },
   {
    "id": "p307",
@@ -5169,5 +5171,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:24-03:00"
+ "gerado_em": "2026-12-15T23:28-03:00"
 }
