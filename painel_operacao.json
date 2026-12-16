@@ -3078,7 +3078,7 @@
   {
    "tipo": "Short",
    "titulo": "Esse cara tá fazendo um sabre de luz de verdade, e um erro de madrugada salvou o projeto (canal 2)",
-   "etapa": "PUBLICADO ter 08/12 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado provisório no Batman, troco quando o Fallout estiver público)",
+   "etapa": "PUBLICADO ter 08/12 18h (conferido no popup de Visibilidade em 02/12; título, descrição, capa, produtos e jogo prontos; relacionado trocado para o Fallout em 16/12)",
    "responsavel": "Leme",
    "falta_murilo": "",
    "prazo": "ter 08/12 18h"
@@ -3222,7 +3222,7 @@
   {
    "tipo": "Short",
    "titulo": "Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
-   "etapa": "programado no canal 2 para 16/12 18h (conferido pela API; título \"Esses caras estão construindo a armadura do Fallout na vida real\")",
+   "etapa": "PUBLICADO no canal 2 em 16/12 18h (conferido pela API; título \"Esses caras estão construindo a armadura do Fallout na vida real\")",
    "responsavel": "Leme",
    "falta_murilo": "",
    "prazo": "qua 16/12 18h (canal 2)"
@@ -5612,5 +5612,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-16T18:08-03:00"
+ "gerado_em": "2026-12-16T18:09-03:00"
 }
