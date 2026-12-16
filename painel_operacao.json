@@ -980,64 +980,32 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Estrategista Aliê",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -3006,9 +2974,9 @@
   {
    "tipo": "Short",
    "titulo": "O grito do Ghast do Minecraft é um gato de verdade (canal 2)",
-   "etapa": "gravação (texto no Gravar com 13 frases; versão 5 aprovada pelo Crivo em 15/12, recontada do seu jeito de falar, refeita pelas lições de 08/12, teste do canal 2 pedido pelo Sextante: o grito tocando, o Ghast, quem fez o som, a pergunta no Reddit e o gato acordado do lado do microfone; uns 85 s)",
+   "etapa": "roteiro aprovado (você gravou as 13 frases em 15/12; o texto já está igual à sua fala, versão 6; falta o Crivo conferir os fatos na fala)",
    "responsavel": "Tarrafa",
-   "falta_murilo": "gravar a voz",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5225,5 +5193,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:54-03:00"
+ "gerado_em": "2026-12-15T23:55-03:00"
 }
