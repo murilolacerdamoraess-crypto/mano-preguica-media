@@ -3246,6 +3246,14 @@
  ],
  "navegador": [
   {
+   "tipo": "16/12 00h02 Anzol → Periscópio",
+   "titulo": "**ABERTA: CAPA 37 PEIXES, 2ª RODADA (#59, sai qui 24/12 18h; até sex 18/12).** Texto em uma linha só, pra não cair embaixo do título. Flow (Nano Banana Pro), conta Mano Preguiça (conferir o avatar), 9:16, 1 geração x2, anexos na ordem, sem tratar a imagem. Pasta `Mano Preguica/_refs capa - Shorts 26-10/37 peixes/`; IMAGEM 1 = `CAPA 37 PEIXES - Flow 1.png`; IMAGEM 2 = `REF 1 o bladderfish de perto, na mao.png`. Saída `CAPA 37 PEIXES - Flow 3.png`/`Flow 4.png`. Texto (literal): \"Capa vertical 9:16, 1080x1920, fotorrealista. Refaça a IMAGEM 1 com a mesma mão de luva preta, o mesmo peixe virado pro mesmo lado, o mesmo cardume atrás e a mesma água verde, mudando só três coisas. (1) Enquadramento: a câmera chega mais perto e a cena sobe; a mão e o peixe enchem a metade de cima do quadro, de um lado ao outro. (2) O peixe: as partes lilases transparentes dele ficam lisas e largas, exatamente como na IMAGEM 2, sem parecer bolha. (3) O texto em 3D 'ISSO DÁ AR' fica em uma linha só, da largura do quadro, encostado embaixo do peixe, com as mesmas letras de metal claro. O texto fica na metade exata da altura do quadro e termina antes de dois terços da altura. O terço de baixo do quadro é só água verde, clara e vazia, sem nenhuma letra. Na IMAGEM 2, ignore os textos e os medidores da tela. Sem outro texto, sem logo, sem moldura, sem faixa preta.\"",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "15/12 23h59 Anzol → Periscópio",
    "titulo": "**ABERTA: CAPA MISTER PEEPS NA CÁPSULA, ÚLTIMO AJUSTE (#56, sai ter 22/12 18h; até qua 16/12 à noite).** Só subir a cena no quadro. Flow (Nano Banana Pro), conta Mano Preguiça (conferir o avatar), 9:16, 1 geração x2, sem tratar a imagem. Pasta `Mano Preguica/_refs capa - Shorts 26-10/Mister Peeps capsula/`; IMAGEM 1 = `CAPA PEEPS - Flow 3.png`. Saída `CAPA PEEPS - Flow 5.png`/`Flow 6.png`. Se não melhorar, fica a Flow 3: não gerar mais. Texto (literal): \"Capa vertical 9:16, 1080x1920, fotorrealista. Mantenha a IMAGEM 1 igual em tudo (a mesma cápsula, a mesma janela dourada embaçada, o mesmo texto 'AMIGO DENTRO' em duas linhas com as mesmas letras de metal claro, a mesma água e a mesma areia) e mude só o enquadramento: a câmera desce, e a cena inteira sobe no quadro. A alça e a parte de cima da tampa saem pela borda de cima. A janela acesa fica inteira e encosta no alto do quadro. O texto fica no meio exato do quadro, e a palavra 'DENTRO' termina antes de dois terços da altura. O terço de baixo do quadro é só a base da cápsula e muita areia clara, sem nenhuma letra. Nada aparece dentro da janela. Sem peixe, sem criatura, sem outro texto, sem logo, sem moldura, sem faixa preta.\"",
    "etapa": "",
@@ -5249,5 +5257,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:59-03:00"
+ "gerado_em": "2026-12-16T00:02-03:00"
 }
