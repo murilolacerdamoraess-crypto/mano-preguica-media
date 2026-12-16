@@ -2925,6 +2925,14 @@
   },
   {
    "tipo": "Short",
+   "titulo": "Dá pra zerar o Subnautica com uma máquina que erra 2 de cada 3 coisas?",
+   "etapa": "roteiro (escrevendo, versão 1; a jornada de quem começou lá no fundo do mar com a máquina principal quebrada)",
+   "responsavel": "Arpão",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
    "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo",
    "etapa": "gravação (texto no Gravar com 19 frases; versão 1 aprovada pelo Crivo em 16/12; mira o primeiro dia vazio, ter 05/01/2027)",
    "responsavel": "Arpão",
@@ -5339,5 +5347,5 @@
    "chave": "narracao:short_poster_tradutor_subnautica"
   }
  ],
- "gerado_em": "2026-12-16T01:12-03:00"
+ "gerado_em": "2026-12-16T01:16-03:00"
 }
