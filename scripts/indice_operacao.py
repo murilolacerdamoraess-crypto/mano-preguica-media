@@ -205,10 +205,23 @@ def main():
 def copiar_decisoes():
     """Copia o registro único de decisões (painel + Telegram) pro cérebro, onde os agentes leem.
     Fonte: GET /api/decidir/lista do painel. Só reescreve se mudou."""
-    import urllib.request
+    import urllib.request, urllib.parse, time
+    # 16/12/2026: isto roda no fim de cada turno de cada agente e baixava a lista inteira (90 KB) toda vez, o maior gasto do
+    # banco. Agora pergunta só "tem decisão nova?" e baixa a lista quando tem, ou a cada 6 h (pega edição e remoção).
+    visto = os.path.join(HOME, ".canal-agente", "decisoes-copia.json")
+    arq = os.path.join(CEREBRO, "operacao-maestri", "decisoes.md")
+    url = f"{PAINEL}/api/decidir/lista?t={TOKEN_DECIDIR}"
     try:
-        bruto = urllib.request.urlopen(f"https://canal-agente-geer.vercel.app/api/decidir/lista?t={TOKEN_DECIDIR}", timeout=20).read()
-        dec = json.loads(bruto).get("decisoes") or []
+        m = json.load(open(visto, encoding="utf-8"))
+    except (OSError, ValueError):
+        m = {}
+    try:
+        if m.get("ultima") and os.path.exists(arq) and time.time() - m.get("lida", 0) < 6 * 3600:
+            novas = json.loads(urllib.request.urlopen(url + "&desde=" + urllib.parse.quote(m["ultima"]), timeout=20).read())
+            # o painel corta os microssegundos e devolve de novo a última: só conta o que é mais novo que ela
+            if not novas.get("erro") and not [d for d in novas.get("decisoes") or [] if d["criado_em"] > m["ultima"]]:
+                return
+        dec = json.loads(urllib.request.urlopen(url, timeout=20).read()).get("decisoes") or []
     except Exception:
         return
     if not dec:
@@ -225,12 +238,21 @@ def copiar_decisoes():
         linha += f" · `{d['chave']}`"
         linhas.append(linha)
     texto = "\n".join(linhas) + "\n"
-    arq = os.path.join(CEREBRO, "operacao-maestri", "decisoes.md")
     if not os.path.exists(arq) or open(arq, encoding="utf-8").read() != texto:
         open(arq, "w", encoding="utf-8").write(texto)
+    try:
+        json.dump({"ultima": max(d["criado_em"] for d in dec), "lida": time.time()}, open(visto, "w", encoding="utf-8"))
+    except OSError:
+        pass   # fora do Mac a pasta não existe: segue lendo a lista inteira
 
 
 PAINEL = "https://canal-agente-geer.vercel.app"
+# 02/12/2026 (Maestro): a Vercel está pausada (402) até 19/12 e o painel roda local (localhost:3000). Se existir
+# ~/.canal-agente/painel-url (só no Mac), usa ele; no GitHub Actions o arquivo não existe e segue a Vercel.
+try:
+    PAINEL = open(os.path.expanduser("~/.canal-agente/painel-url")).read().strip().rstrip("/") or PAINEL
+except OSError:
+    pass
 # A chave dos robôs NUNCA fica neste repositório (ele é público): mora em ~/.canal-agente/painel-token
 # no Mac e no secret PAINEL_TOKEN do GitHub. Trocada em 05/10/2026 depois que a antiga ficou exposta aqui.
 def _token():
