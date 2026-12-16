@@ -980,32 +980,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5365,8 +5397,10 @@
    "video": "Short: Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
    "o_que": "Ver o Short do Fallout com a legenda menor (canal 2, 2:12) e aprovar ou apontar o que muda. Com o seu OK até umas 15h de hoje, ele sai às 18h. Link: https://drive.google.com/file/d/1bha7xGQhwIVonRspocQE9OIXHA5b7N_4/view",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1bha7xGQhwIVonRspocQE9OIXHA5b7N_4"
+   "status": "feita",
+   "chave": "video:1bha7xGQhwIVonRspocQE9OIXHA5b7N_4",
+   "fechada_em": "2026-12-16T08:05-03:00",
+   "nota": "aprovado pelo Murilo no chat em 16/12, 8h04: 'fallout aprovado'"
   },
   {
    "id": "p349",
@@ -5428,5 +5462,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-16T07:53-03:00"
+ "gerado_em": "2026-12-16T08:05-03:00"
 }
