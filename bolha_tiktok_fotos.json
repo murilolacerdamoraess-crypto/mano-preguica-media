@@ -3062,7 +3062,7 @@
 "v": 10900
 }
 ],
-"views": 24000
+"views": 24100
 },
 "7701455478399732998": {
 "titulo": "Esse cara tá tentando imprimir em 3D o maior Pokémon da primeira gera...",
@@ -4433,7 +4433,7 @@
 "v": 3567
 }
 ],
-"views": 5926
+"views": 5927
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -6720,7 +6720,7 @@
 "v": 126
 }
 ],
-"views": 166
+"views": 168
 },
 "7710235401088224530": {
 "titulo": "Ela tinha só 1 hora pra zerar o Subnautica, e inundou a própria base ...",
@@ -8514,6 +8514,10 @@
 {
 "t": 1797385875,
 "v": 728
+},
+{
+"t": 1797408560,
+"v": 728
 }
 ],
 "views": 728
@@ -8792,9 +8796,13 @@
 {
 "t": 1797401201,
 "v": 4063
+},
+{
+"t": 1797408560,
+"v": 4067
 }
 ],
-"views": 4063
+"views": 4067
 },
 "7718526147167866113": {
 "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extin...",
@@ -8899,9 +8907,13 @@
 {
 "t": 1797401201,
 "v": 3021
+},
+{
+"t": 1797408560,
+"v": 3022
 }
 ],
-"views": 3021
+"views": 3022
 },
 "7719267995062750470": {
 "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo qu...",
@@ -8970,9 +8982,13 @@
 {
 "t": 1797401201,
 "v": 1178
+},
+{
+"t": 1797408560,
+"v": 1181
 }
 ],
-"views": 1178
+"views": 1181
 }
 }
 }
