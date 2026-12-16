@@ -2949,6 +2949,14 @@
   },
   {
    "tipo": "Short",
+   "titulo": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
+   "etapa": "gravação (texto no Gravar com 19 frases; versão 1 aprovada pelo Crivo em 16/12; data a definir pela Lente)",
+   "responsavel": "Arpão",
+   "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
    "titulo": "Ela inundou a própria base no Subnautica de propósito, e o jogo deixou ela muito mais rápida",
    "etapa": "publicado (saiu hoje, qui 19/11, às 18h no principal, na versão antiga, porque a troca pela nova não foi feita; link youtube.com/shorts/cH1aeAYcJ6A; a versão nova, só com o som consertado, ficou como rascunho privado no Studio e só é apagada com o seu OK)",
    "responsavel": "Periscópio",
@@ -3271,7 +3279,7 @@
  "navegador": [
   {
    "tipo": "16/12 ~03h15 Arpão → Periscópio",
-   "titulo": "**ABERTA: 4 QUADROS QUE FALTAM DA P138 (é só isso que segura o roteiro fora do Gravar), até sex 18/12, antes do resto da P158.** Os 10 anteriores chegaram e servem; os tempos errados eram meus. Vídeo https://www.youtube.com/watch?v=R-HtszyJ6QQ, tela cheia, sem legenda nem controles, só leitura, 1 quadro de cada, procurando dentro do intervalo: **(1) 18:48 a 18:55, o foguete pronto; (2) 18:55 a 19:05, o carrinho de brinquedo (na mão ou no chão);** (3) 7:21 a 7:28, a pilha de lixo (\"our little pile of trash\"); (4) 1:03 a 1:09, os tubarões em volta da cápsula (\"our friendly neighbors\"). Os dois primeiros são os que importam. Se algum não aparecer no intervalo, me diga o que aparece e siga. Salvar em `.../[ref] pior capsula/` como `MMmSS-o-que-e.png`.",
+   "titulo": "**FEITO 16/12 (Periscópio), P138 no Gravar. 4 QUADROS QUE FALTAVAM DA P138.** Os 10 anteriores chegaram e servem; os tempos errados eram meus. Vídeo https://www.youtube.com/watch?v=R-HtszyJ6QQ, tela cheia, sem legenda nem controles, só leitura, 1 quadro de cada, procurando dentro do intervalo: **(1) 18:48 a 18:55, o foguete pronto; (2) 18:55 a 19:05, o carrinho de brinquedo (na mão ou no chão);** (3) 7:21 a 7:28, a pilha de lixo (\"our little pile of trash\"); (4) 1:03 a 1:09, os tubarões em volta da cápsula (\"our friendly neighbors\"). Os dois primeiros são os que importam. Se algum não aparecer no intervalo, me diga o que aparece e siga. Salvar em `.../[ref] pior capsula/` como `MMmSS-o-que-e.png`.",
    "etapa": "",
    "responsavel": "",
    "falta_murilo": "",
@@ -5393,7 +5401,17 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP"
+  },
+  {
+   "id": "p350",
+   "aberta_em": "2026-12-16T03:10-03:00",
+   "agente": "Arpão",
+   "video": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
+   "o_que": "gravar a voz (19 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_capsula_maquina_quebrada"
   }
  ],
- "gerado_em": "2026-12-16T03:05-03:00"
+ "gerado_em": "2026-12-16T03:11-03:00"
 }
