@@ -5558,9 +5558,11 @@
    "video": "Short: Ela encheu o mar do Subnautica de Gargantuans e tentou zerar o jogo nadando",
    "o_que": "Programar o Short dos Gargantuans para sexta, 18/12, às 18h (canal principal). Já está pronto até a Adequação, a aba está aberta no navegador do agente. 1) Abra o link https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=mh472hPMQYY (se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha). 2) Na Adequação, marque Nenhuma das opções e clique em Enviar classificação. 3) Avance até a Visibilidade, escolha Programar, 18 de dez. de 2026, 18:00, e clique em Programar.",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "clique:gargantuans-short-principal-18-12"
+   "status": "feita",
+   "chave": "clique:gargantuans-short-principal-18-12",
+   "fechada_em": "2026-12-16T08:55-03:00",
+   "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   }
  ],
- "gerado_em": "2026-12-16T08:54-03:00"
+ "gerado_em": "2026-12-16T08:56-03:00"
 }
