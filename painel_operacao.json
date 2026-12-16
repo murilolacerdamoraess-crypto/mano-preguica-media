@@ -3286,6 +3286,14 @@
    "prazo": ""
   },
   {
+   "tipo": "16/12 ~09h Periscópio, pedido do Maestro (gargantuans aprovado, p353)",
+   "titulo": "**FEITO ATÉ O LIMITE: GARGANTUANS (principal) É RASCUNHO PRIVADO `mh472hPMQYY`, ABA ABERTA NA ADEQUAÇÃO, FALTA O CLIQUE DO MURILO (p359: Adequação, Programar sex 18/12 18h).** Arquivo Drive md5 8a22a5bd, áudio -14,0 LUFS APROVADO; título opção 1 (75 car.), descrição, 12 tags, jogo Subnautica (relido), Uso de IA Não, 3 toggles desligados, playlist VIDEOS CURTOS, 6 produtos na forma A (Gargantuan 85cm, R36S, Reaper, Ghost, Sea Emperor, Quest 3S), relacionado = longo Gargantuan Leviathan: O Monstro MAIS PERIGOSO de Subnautica! (lYXT1si2c7U), capa VOLTARAM conferida na miniatura do Studio, Verificações sem problema. Link: https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=mh472hPMQYY",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "16/12 ~08h30 Periscópio, pedido do Maestro (megalodon aprovado, p352)",
    "titulo": "**FEITO ATÉ O LIMITE: REAPER x MEGALODON (principal) É RASCUNHO PRIVADO `b84arSe6u-A`, ABA ABERTA NA ADEQUAÇÃO, FALTA O CLIQUE DO MURILO (p357: Adequação + Programar qui 17/12 18:00).** https://youtube.com/shorts/b84arSe6u-A. Não havia rascunho anterior (lista de Shorts conferida). Arquivo do Drive md5 aac72542 (portão de áudio -14,0 LUFS APROVADO). Título do Anzol `O Reaper do Subnautica contra o megalodon: quem ganha essa briga?`, descrição da Embalagem com a linha de imagens (CC BY obriga), 12 tags, Categoria Jogos, jogo Subnautica, voz real = Uso de IA Não, 3 toggles off, Não é para crianças, playlist VIDEOS CURTOS (rascunho privado, não vaza). **6 produtos marcados** (Reaper, R36S, Ghost, Gargantuan, Sea Emperor, Quest 3S: forma A do T14; Reaper a R$ 39,90 e R36S a partir de R$ 177,45 até 31,5% nesta data). **Relacionado = longo 'Ele fez uma arma pra enfrentar todos os leviatãs do Subnautica sem veículo'** (o mesmo dos outros Shorts de Subnautica; a Lente pode trocar). **CAPA OK** (Flow 1, prévia sddefault, diferença 0,7). Data não entra antes da Adequação (é do Murilo): depois dela o Programar é dele. Usei o Chrome do perfil mano (pid 12097); o do Leme (perfil mp2) não foi tocado. **Gargantuans (sex 18/12 18h, aprovado p353) só abre depois do clique do megalodon** (o assistente não guarda a data e só há uma aba minha).",
    "etapa": "",
@@ -5534,7 +5542,17 @@
     "Pode testar a cena",
     "Agora não"
    ]
+  },
+  {
+   "id": "p359",
+   "aberta_em": "2026-12-16T08:44-03:00",
+   "agente": "Periscópio",
+   "video": "Short: Ela encheu o mar do Subnautica de Gargantuans e tentou zerar o jogo nadando",
+   "o_que": "Programar o Short dos Gargantuans para sexta, 18/12, às 18h (canal principal). Já está pronto até a Adequação, a aba está aberta no navegador do agente. 1) Abra o link https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=mh472hPMQYY (se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha). 2) Na Adequação, marque Nenhuma das opções e clique em Enviar classificação. 3) Avance até a Visibilidade, escolha Programar, 18 de dez. de 2026, 18:00, e clique em Programar.",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "clique:gargantuans-short-principal-18-12"
   }
  ],
- "gerado_em": "2026-12-16T08:43-03:00"
+ "gerado_em": "2026-12-16T08:44-03:00"
 }
