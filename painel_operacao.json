@@ -3222,6 +3222,14 @@
  ],
  "navegador": [
   {
+   "tipo": "15/12 ~22h30 Anzol → Periscópio, pedido da Lente",
+   "titulo": "**PENDENTE, PRIORIDADE: 2 CAPAS DE SHORT DO PRINCIPAL NO FLOW, NESTA ORDEM.** Flow (Nano Banana Pro), conta Mano Preguiça (conferir o avatar), 9:16, 1 geração x2 por capa, anexos na ordem, sem tratar a imagem. Me avise a cada capa, que eu confiro antes de ir pra Tesoura.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "14/12 12:50 Periscópio",
    "titulo": "**CONFERÊNCIA DOS 2 DESQUALIFICADOS NÃO FEITA: TikTok Studio do perfil mano está deslogado** (a Monetização redireciona pro login). De 11 a 13/12 também não há registro de conferência. Pendência p339 aberta, aba de login marcada e aberta. Depois do login: rodar o script de `reward_analytics_per_post` (skill tiktok-apelacao, seção A); em 17/12, se algum seguir punido, pendência pra decidir.",
    "etapa": "",
@@ -5144,5 +5152,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T22:14-03:00"
+ "gerado_em": "2026-12-15T22:18-03:00"
 }
