@@ -5074,8 +5074,10 @@
    "video": "O grito do Ghast do Minecraft é um gato de verdade (canal 2)",
    "o_que": "gravar a voz (13 frases, versão 4 refeita pelas lições de hoje, aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_grito_ghast_gato"
+   "status": "feita",
+   "chave": "narracao:short_grito_ghast_gato",
+   "fechada_em": "2026-12-15T23:45-03:00",
+   "nota": "voz completa, 13 de 13, 15/12"
   },
   {
    "id": "p335",
@@ -5183,5 +5185,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:44-03:00"
+ "gerado_em": "2026-12-15T23:45-03:00"
 }
