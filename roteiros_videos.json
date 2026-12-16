@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T04:10:13.411990Z",
+ "gerado_em": "2026-12-16T04:15:40.037731Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -798,6 +798,20 @@
    "motor": null,
    "versao": "5",
    "fonte_yt": null
+  },
+  {
+   "arquivo": "short-capsula-7-maquina-quebrada.md",
+   "name": "SHORT - Dá pra zerar o Subnautica com uma máquina que erra 2 de cada 3 coisas?",
+   "titulo_roteiro": "SHORT - Dá pra zerar o Subnautica com uma máquina que erra 2 de cada 3 coisas?",
+   "description": "Short do canal principal (P138, do Sonar, 16/12), a partir do desafio do canal Ninjaspazboy com o mod da cápsula 7. O pronome de quem fez não foi confirmado, então a fala e o título não usam \"ele\" nem \"ela\".",
+   "status": "roteiro (escrevendo, versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "R-HtszyJ6QQ"
   },
   {
    "arquivo": "short-capsulas-500-repetidas.md",
