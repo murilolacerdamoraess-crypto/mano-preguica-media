@@ -3190,9 +3190,9 @@
   {
    "tipo": "Short",
    "titulo": "Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
-   "etapa": "rascunho pronto no canal 2 (título que você aprovou: \"Esses caras estão construindo a armadura do Fallout na vida real\"; legenda nova, capa, 6 produtos e vídeo relacionado; sem data; https://studio.youtube.com/video/bDBsRZrMyUw/edit)",
+   "etapa": "pronto pro clique no canal 2 (aprovado por você às 8h04 de 16/12; Programar já preenchido com 16/12 18:00; título \"Esses caras estão construindo a armadura do Fallout na vida real\"; https://studio.youtube.com/video/bDBsRZrMyUw/edit)",
    "responsavel": "Leme",
-   "falta_murilo": "ver o vídeo no Assistir e aprovar; depois é 1 clique em Programar",
+   "falta_murilo": "apertar Programar antes das 18h de hoje",
    "prazo": "qua 16/12 18h (canal 2)"
   },
   {
@@ -5460,7 +5460,17 @@
    "o_que": "liberar disco: só 47.0 GB livres depois da faxina (mínimo 40 GB); ver o log ~/.canal-agente/faxina-mac.log",
    "onde": "Decidir",
    "status": "aberta"
+  },
+  {
+   "id": "p355",
+   "aberta_em": "2026-12-16T08:07-03:00",
+   "agente": "Leme",
+   "video": "Short: Esses caras estão construindo a armadura do Fallout na vida real (canal 2)",
+   "o_que": "Clicar em Programar ANTES DAS 18h de hoje (16/12) pro Short do Fallout sair às 18h no canal 2. A tela já está aberta na janela do navegador do canal 2, na Visibilidade, com 16 de dez. 18:00 preenchido: é só apertar Programar. Se a janela tiver fechado, abra https://studio.youtube.com/video/bDBsRZrMyUw/edit, Editar rascunho, Visibilidade, Programar, 16/12 às 18:00 (o rascunho não guarda a data).",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "programar:fallout-armadura"
   }
  ],
- "gerado_em": "2026-12-16T08:05-03:00"
+ "gerado_em": "2026-12-16T08:09-03:00"
 }
