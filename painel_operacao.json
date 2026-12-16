@@ -4819,8 +4819,10 @@
    "video": "Alguém deixou um peixinho numa cápsula do tempo do Subnautica, e ele já foi achado 44 mil vezes",
    "o_que": "Peixinho na cápsula do tempo (Subnautica): gravar a voz (17 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:short-mister-peeps-peixinho-capsula.md@v4"
+   "status": "feita",
+   "chave": "roteiro:short-mister-peeps-peixinho-capsula.md@v4",
+   "fechada_em": "2026-12-15T22:54-03:00",
+   "nota": "voz completa no Gravar, 15 de 15, 15/12 22h53"
   },
   {
    "id": "p304",
@@ -5129,5 +5131,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T22:53-03:00"
+ "gerado_em": "2026-12-15T22:54-03:00"
 }
