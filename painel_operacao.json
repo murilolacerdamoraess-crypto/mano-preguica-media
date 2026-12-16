@@ -5026,8 +5026,10 @@
    "video": "Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
    "o_que": "37 peixes no fundo do Subnautica: gravar a voz (23 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "roteiro:short-subnautica-37-peixes-lost-river.md@v4"
+   "status": "feita",
+   "chave": "roteiro:short-subnautica-37-peixes-lost-river.md@v4",
+   "fechada_em": "2026-12-15T23:03-03:00",
+   "nota": "voz completa no Gravar, 23 de 23, 15/12 22h58"
   },
   {
    "id": "p332",
@@ -5163,5 +5165,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T22:57-03:00"
+ "gerado_em": "2026-12-15T23:03-03:00"
 }
