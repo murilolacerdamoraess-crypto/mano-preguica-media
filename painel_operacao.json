@@ -5377,8 +5377,10 @@
    "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
    "o_que": "Ver o Short do Hulk com a legenda menor (canal 2, 1:59) e aprovar ou apontar o que muda. Link: https://drive.google.com/file/d/1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP/view",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP"
+   "status": "feita",
+   "chave": "video:1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP",
+   "fechada_em": "2026-12-16T08:13-03:00",
+   "nota": "aprovado pelo Murilo no chat em 16/12: 'hulk aprovado tbm'"
   },
   {
    "id": "p350",
@@ -5444,5 +5446,5 @@
    "chave": "programar:fallout-armadura"
   }
  ],
- "gerado_em": "2026-12-16T08:11-03:00"
+ "gerado_em": "2026-12-16T08:13-03:00"
 }
