@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5581,6 +5613,15 @@
    "agente": "Periscópio",
    "video": "Duas ofertas de afiliado no e-mail",
    "o_que": "Decidir duas ofertas, só por comissão, sem valor fixo nem prazo: (1) YouTube: ligar no Studio o 'affiliate partnerships boost', que deixa a marca usar o seu vídeo com produto marcado como anúncio e você segue ganhando comissão (dá pra desligar depois); (2) Premio.gg (desconhecido, escreveu de joinpremio.com): quer você no grupo de Subnautica 2 com link ou cupom; responder só se quiser ver os detalhes, sem baixar nada.",
+   "onde": "Outro",
+   "status": "aberta"
+  },
+  {
+   "id": "p361",
+   "aberta_em": "2026-12-16T11:03-03:00",
+   "agente": "Periscópio",
+   "video": "Quests pagas novas no Lurkit (16/12)",
+   "o_que": "Ver 2 quests pagas novas e dizer se alguma vale proposta sua (o valor você sugere na oferta; entrar até 22/12, 19h no horário da plataforma; um vídeo curto no TikTok ou YouTube basta, divulgando o playtest na Steam com link rastreável e pesquisa): (1) Vegelypse, ação, https://www.lurkit.com/activations/vegelypse-playtest-promo , postar em até 10 dias depois do contrato; (2) Monolith: Rogue TD, defesa de torres, https://www.lurkit.com/activations/monolith-playtest-promo , prazo de postagem não aparece sem login. Ângulo: não dá pra dizer sem ver os jogos.",
    "onde": "Outro",
    "status": "aberta"
   }
