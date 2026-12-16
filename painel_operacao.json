@@ -980,64 +980,32 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Estrategista Aliê",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -2921,6 +2889,14 @@
    "etapa": "gravação (desafio aprovado por você em 05/11; antes de você gravar, o mod passa por um teste no PC: se abre, que número deixa o mar 10 mil metros mais fundo, se a base alaga e se não trava; o Sonar faz a lista de instalação; grava depois do fim do mundo do Void; sessão de 1h30 a 2h, vídeo de 15 a 20 min; o teste está no mesmo pacote de gravação do fim do mundo, e a saída fica pra depois dele, sem data)",
    "responsavel": "Farol",
    "falta_murilo": "nada até depois das festas (modo fim de ano, 08/12: teste novo fica guardado)",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
+   "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo",
+   "etapa": "roteiro (escrevendo, versão 1; mira o primeiro dia vazio, ter 05/01/2027)",
+   "responsavel": "Arpão",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5313,5 +5289,5 @@
    ]
   }
  ],
- "gerado_em": "2026-12-16T00:59-03:00"
+ "gerado_em": "2026-12-16T01:02-03:00"
 }
