@@ -5330,7 +5330,9 @@
    "video": "TikTok deslogado no navegador do agente",
    "o_que": "Entrar no TikTok @manopreguica na aba que deixei aberta e marcada (QR code pelo celular). Sem isso não dá pra ver até 17/12 se os 2 vídeos desqualificados (bateria na lava e Pokémon no Subnautica) voltaram a ganhar dinheiro",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "feita",
+   "fechada_em": "2026-12-16T09:15-03:00",
+   "nota": "16/12: o Periscópio viu a conta já logada no navegador do agente; Murilo disse que os 2 vídeos voltaram a ganhar"
   },
   {
    "id": "p340",
@@ -5566,5 +5568,5 @@
    "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   }
  ],
- "gerado_em": "2026-12-16T09:14-03:00"
+ "gerado_em": "2026-12-16T09:15-03:00"
 }
