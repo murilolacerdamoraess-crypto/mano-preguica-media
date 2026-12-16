@@ -5453,8 +5453,10 @@
    "video": "Short: Ela encheu o mar do Subnautica de Gargantuans e tentou zerar o jogo nadando",
    "o_que": "assistir a v1 (2 min 19 s) e aprovar ou pedir ajuste; sai sexta, 18/12, às 18h. Link: https://drive.google.com/file/d/1itbTfFFovM4TBM9MJAA39q04rDZYmRF6/view",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1itbTfFFovM4TBM9MJAA39q04rDZYmRF6"
+   "status": "feita",
+   "chave": "video:1itbTfFFovM4TBM9MJAA39q04rDZYmRF6",
+   "fechada_em": "2026-12-16T08:17-03:00",
+   "nota": "aprovado pelo Murilo no chat em 16/12: 'gargantuans aprovado tbm com uma ressalva, ali nos 2:07 que eu to dizendo até a peça ficar pronta aparece o mar [...] não precisa refazer'"
   },
   {
    "id": "p354",
@@ -5480,5 +5482,5 @@
    "nota": "Murilo programou o Fallout; API confirma privado com publishAt 2026-12-16T21:00Z (16/12 18h)"
   }
  ],
- "gerado_em": "2026-12-16T08:14-03:00"
+ "gerado_em": "2026-12-16T08:17-03:00"
 }
