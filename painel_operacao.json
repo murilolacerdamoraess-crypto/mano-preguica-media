@@ -5118,7 +5118,16 @@
    "o_que": "Colar uma chave da API da Anthropic no painel do Mac (arquivo .env.local do painel, campo ANTHROPIC_API_KEY, hoje vazio): sem ela o botão 'o que ficou estranho' do Gravar e as outras funções de IA do painel dão erro 401. Até lá, reclamação de frase vai pelo chat do Maestro.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p345",
+   "aberta_em": "2026-12-15T22:53-03:00",
+   "agente": "Anzol",
+   "video": "Extensão do YouTube Shopping",
+   "o_que": "reinstalar a extensão do YouTube Shopping no navegador que os agentes usam (perfil mano): ela sumiu, e sem ela ninguém acha produto novo pra marcar nos vídeos. Me avise quando puder, eu abro a página na hora",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T22:49-03:00"
+ "gerado_em": "2026-12-15T22:53-03:00"
 }
