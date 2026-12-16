@@ -5449,7 +5449,16 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:1itbTfFFovM4TBM9MJAA39q04rDZYmRF6"
+  },
+  {
+   "id": "p354",
+   "aberta_em": "2026-12-16T07:30-03:00",
+   "agente": "Faxina",
+   "video": "Mac",
+   "o_que": "liberar disco: só 47.0 GB livres depois da faxina (mínimo 40 GB); ver o log ~/.canal-agente/faxina-mac.log",
+   "onde": "Decidir",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-16T07:12-03:00"
+ "gerado_em": "2026-12-16T07:30-03:00"
 }
