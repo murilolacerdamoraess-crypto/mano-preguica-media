@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T00:51:30.592552Z",
+ "gerado_em": "2026-12-16T00:52:13.189835Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -860,13 +860,13 @@
    "name": "SHORT - Um submarino de 1960 foi mais fundo que o Cyclops do Subnautica",
    "titulo_roteiro": "SHORT: o Cyclops contra a Fossa das Marianas",
    "description": "Short \"e se\" com regra dos dois mundos (pauta P71 do Sonar, 19/10). O Cyclops, o maior submarino do Subnautica, desce 500 m de fábrica e 1.700 m com o melhor módulo (eles não somam); passou disso, a vida cai até ele expl",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 5)",
+   "status": "roteiro (em conferência (Crivo), versão 6)",
    "gate": "portão de fontes, de fluidez (com R17 e C53) e de pauta APROVADOS 2026-10-19 (v1) (conferir_fontes.py, checar_fluidez.py e portao_pauta.py ficha)",
    "video_id": null,
    "publicado_em": null,
    "formato": "short (principal, Subnautica)",
    "motor": null,
-   "versao": "5",
+   "versao": "6",
    "fonte_yt": null
   },
   {
