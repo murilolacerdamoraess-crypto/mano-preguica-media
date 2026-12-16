@@ -3270,6 +3270,14 @@
  ],
  "navegador": [
   {
+   "tipo": "16/12 ~03h15 Arpão → Periscópio",
+   "titulo": "**ABERTA: 4 QUADROS QUE FALTAM DA P138 (é só isso que segura o roteiro fora do Gravar), até sex 18/12, antes do resto da P158.** Os 10 anteriores chegaram e servem; os tempos errados eram meus. Vídeo https://www.youtube.com/watch?v=R-HtszyJ6QQ, tela cheia, sem legenda nem controles, só leitura, 1 quadro de cada, procurando dentro do intervalo: **(1) 18:48 a 18:55, o foguete pronto; (2) 18:55 a 19:05, o carrinho de brinquedo (na mão ou no chão);** (3) 7:21 a 7:28, a pilha de lixo (\"our little pile of trash\"); (4) 1:03 a 1:09, os tubarões em volta da cápsula (\"our friendly neighbors\"). Os dois primeiros são os que importam. Se algum não aparecer no intervalo, me diga o que aparece e siga. Salvar em `.../[ref] pior capsula/` como `MMmSS-o-que-e.png`.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "16/12 ~01h30 Arpão → Periscópio",
    "titulo": "**ABERTA: QUADROS DO GARGANTUAN DE LEGO (P158, roteiro do principal), até sex 18/12, junto com os da P138.** Vídeo https://www.youtube.com/watch?v=WcZeGXEq2Bs, tela cheia, sem legenda nem controles, só leitura: 0:05 (o bicho inteiro com o boneco do lado), 1:05 (a boca por dentro, com a engrenagem), 2:45 (a boca fechando no boneco), 3:08 (a fita métrica), 3:15 (do lado das naves), 4:30 (as 5 juntas), 5:45 (a cabeça oca), 6:00 (as engrenagens de perto), 6:55 (os dentes), 7:38 (o bicho sendo segurado). **O Crivo pediu pra conferir, e estes são os mais importantes: 1:00 (o bicho no suporte), de 1:05 a 1:40 e de 2:38 a 3:00 (a boca fechando, com 3 ou 4 quadros em sequência e o que faz ela fechar, se der pra ver), e de 7:20 a 7:40 (o bicho na mão: ele fica inteiro?).** Se o momento estiver uns segundos antes ou depois, pegue o certo e anote o tempo. Salvar em `Meu Drive/Mano Preguica/ROTEIROS - APOIO EDITOR/[ref] gargantuan de lego/` como `MMmSS-o-que-e.png`. Se passar por uma resposta do próprio canal (@Atreat14) dizendo o pronome, me mande a frase e o link; não precisa procurar mais que isso.",
    "etapa": "",
@@ -5387,5 +5395,5 @@
    "chave": "video:1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP"
   }
  ],
- "gerado_em": "2026-12-16T03:01-03:00"
+ "gerado_em": "2026-12-16T03:05-03:00"
 }
