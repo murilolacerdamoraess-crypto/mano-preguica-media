@@ -958,7 +958,7 @@
    "titulo": "Se quem joga, ou todo mundo, já tem uma palavra pra coisa, o roteiro usa essa palavra e não uma explicação no lugar dela.",
    "onde": "regra 3 da página da skill `shorts-roteirista` (\"O nome que o fã conhece\"), só depois do sim do Murilo e com a página descongelada.",
    "confianca": "forte.",
-   "status": "em conferência",
+   "status": "aguardando",
    "simples": "A gente estava trocando palavra normal por explicação, achando que ficava mais fácil. Você desfez isso em 4 dos 10 vídeos de 15/12: \"ponto de partida\" virou \"spawn\", \"a água aperta\" virou \"pressão da água\", \"contou de 20 pra trás\" virou \"contagem regressiva\". A proposta: se já existe a palavra que todo mundo usa, o roteiro usa ela. Nome que só quem joga conhece continua explicado uma vez, na primeira vez que aparece."
   },
   {
@@ -966,16 +966,16 @@
    "titulo": "Nada fica subentendido: a frase diz quem faz, em quem e de quem é.",
    "onde": "regra 1 da página da skill (\"Frase inteira, com quem faz e o que faz\"), nas mesmas condições da R121.",
    "confianca": "forte. São palavras pequenas, por isso não entram na conta das frases muito mudadas.",
-   "status": "em conferência",
-   "simples": "A gente corta o \"ele\", o \"dele\" e o \"do jogo\" achando que já dá pra entender, e você põe de volta falando. Foi em 6 dos 10 vídeos de 15/12: \"quando foi ver\" virou \"quando ele foi ver\", \"era só segurar\" virou \"era só segurar ele\". A proposta: o roteiro já vem com essas palavrinhas."
+   "status": "aguardando",
+   "simples": "A gente corta o \"ele\", o \"dele\" e o \"do jogo\" achando que já dá pra entender, e você põe de volta falando. Foi em 6 dos 10 vídeos de 15/12: \"quando foi ver\" virou \"quando ele foi ver\", \"era só segurar\" virou \"era só segurar ele\". A proposta: o roteiro já vem com essas palavrinhas, sempre que só existir uma pessoa ou coisa que o \"ele\" possa ser."
   },
   {
    "id": "R123",
-   "titulo": "Quem apresenta uma pessoa ou dá um número grande termina a frase ali; o que aconteceu depois começa frase nova.",
+   "titulo": "Três acontecimentos não vão na mesma frase: um deles começa frase nova, ligada à de trás.",
    "onde": "regra 1 da página da skill, nas mesmas condições da R121.",
-   "confianca": "média. São só 2 vídeos, e em outros ele leu frase de 28 a 31 palavras sem quebrar. O problema é a frase com vários acontecimentos, não o tamanho.",
-   "status": "em conferência",
-   "simples": "Quando a gente põe três coisas na mesma frase, você quebra em duas ou três falando. No vídeo dos dias de 1 segundo, \"esse cara é o Brad, que vive mexendo no código, e numa dessas...\" virou \"Esse cara é o Brad. Ele vive mexendo no código. E numa dessas...\". A proposta: apresentou alguém ou deu um número grande, a frase acaba ali e a próxima começa com \"ele\" ou \"isso dá\". Frase comprida com um acontecimento só continua podendo."
+   "confianca": "média. São só 2 vídeos, e em outros ele leu frase de 28 a 31 palavras sem quebrar. O problema é a frase com vários acontecimentos, não o tamanho. Cuidado: picar demais volta ao texto telegráfico que ele reprovou (C14, 05/10).",
+   "status": "aguardando",
+   "simples": "Quando a gente põe três coisas na mesma frase, você quebra em duas ou três falando. No vídeo dos dias de 1 segundo, \"esse cara é o Brad, que vive mexendo no código, e numa dessas...\" virou \"Esse cara é o Brad. Ele vive mexendo no código. E numa dessas...\". A proposta: com três acontecimentos, a frase vira duas, e a segunda começa ligada na de trás (\"ele\", \"isso dá\", \"não só isso\"). Não é pra picar o texto: frase comprida com um ou dois acontecimentos continua como está."
   }
  ],
  "equipe": [
@@ -5217,5 +5217,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:46-03:00"
+ "gerado_em": "2026-12-15T23:47-03:00"
 }
