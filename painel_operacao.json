@@ -3054,9 +3054,9 @@
   {
    "tipo": "Short",
    "titulo": "O maior monstro do Subnautica 2 não pode ser morto, então três amigos tentaram prender ele",
-   "etapa": "gravação (texto no Gravar com 21 frases, aprovado pelo Crivo; versão 8 de 15/12, recontada do jeito que você fala e sem o passo da isca)",
+   "etapa": "roteiro aprovado (você gravou as 21 frases em 15/12; o texto já está igual à sua fala, versão 9, e nada precisa ser regravado; falta o Crivo conferir os fatos na fala)",
    "responsavel": "Arpão",
-   "falta_murilo": "gravar a voz",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5171,5 +5171,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:28-03:00"
+ "gerado_em": "2026-12-15T23:30-03:00"
 }
