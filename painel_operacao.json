@@ -3053,11 +3053,11 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor (canal 2)",
-   "etapa": "edição (você gravou as 12 frases em 11 e 12/11, uns 2:23 de takes; o roteiro virou a sua fala; está na fila de edição depois dos vídeos do principal; versão 9; a data nova sai com o Leme)",
-   "responsavel": "Tesoura",
-   "falta_murilo": "",
-   "prazo": ""
+   "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
+   "etapa": "pronto pro clique no canal 2 (aprovado por você em 16/12; Programar já preenchido com 17/12 18:00; https://studio.youtube.com/video/avERnXoLWSQ/edit)",
+   "responsavel": "Leme",
+   "falta_murilo": "apertar Programar",
+   "prazo": "qui 17/12 18h (canal 2)"
   },
   {
    "tipo": "Short",
@@ -3190,9 +3190,9 @@
   {
    "tipo": "Short",
    "titulo": "Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
-   "etapa": "pronto pro clique no canal 2 (aprovado por você às 8h04 de 16/12; Programar já preenchido com 16/12 18:00; título \"Esses caras estão construindo a armadura do Fallout na vida real\"; https://studio.youtube.com/video/bDBsRZrMyUw/edit)",
+   "etapa": "programado no canal 2 para 16/12 18h (conferido pela API; título \"Esses caras estão construindo a armadura do Fallout na vida real\")",
    "responsavel": "Leme",
-   "falta_murilo": "apertar Programar antes das 18h de hoje",
+   "falta_murilo": "",
    "prazo": "qua 16/12 18h (canal 2)"
   },
   {
@@ -5480,7 +5480,17 @@
    "chave": "programar:fallout-armadura",
    "fechada_em": "2026-12-16T08:14-03:00",
    "nota": "Murilo programou o Fallout; API confirma privado com publishAt 2026-12-16T21:00Z (16/12 18h)"
+  },
+  {
+   "id": "p356",
+   "aberta_em": "2026-12-16T08:22-03:00",
+   "agente": "Leme",
+   "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor (canal 2)",
+   "o_que": "Clicar em Programar pro Short da mão do Hulk sair quinta 17/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, com 17 de dez. 18:00 preenchido. Se a janela tiver fechado, abra https://studio.youtube.com/video/avERnXoLWSQ/edit, Editar rascunho, Visibilidade, Programar, 17/12 às 18:00 (o rascunho não guarda a data).",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "programar:mao-hulk"
   }
  ],
- "gerado_em": "2026-12-16T08:17-03:00"
+ "gerado_em": "2026-12-16T08:22-03:00"
 }
