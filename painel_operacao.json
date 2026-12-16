@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -2933,14 +2965,6 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
-   "etapa": "roteiro (versão 1 aprovada pelo Crivo em 16/12; entra no Gravar quando chegarem as imagens do vídeo, até sex 18/12)",
-   "responsavel": "Arpão",
-   "falta_murilo": "",
-   "prazo": ""
-  },
-  {
-   "tipo": "Short",
    "titulo": "Levaram 5 meses montando o Gargantuan de LEGO, e a boca dele morde",
    "etapa": "gravação (texto no Gravar com 17 frases; versão 1 aprovada pelo Crivo em 16/12; data a definir pela Lente)",
    "responsavel": "Arpão",
@@ -2997,9 +3021,9 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Gigantes de Aço está cada vez mais perto de virar realidade",
-   "etapa": "roteiro (guardado até depois das festas (modo fim de ano de 08/12: formato fora dos que já funcionam); versão 5 na fila, espera a fila do Gravar baixar de 8 roteiros, no jeito de notícia que você aprovou hoje: a luta contada na ordem em cima do vídeo, ele derruba o Exterminador, o robô sai de maca, e na última luta é ele que vai pro chão; a dúvida \"esses robôs lutam sozinhos?\" traz o piloto, e o fim responde: saiu inteiro e ganhou duas das três; uns 80 segundos)",
-   "responsavel": "Arpão",
+   "titulo": "Fizeram o Gigantes de Aço na vida real, e colocaram um cara pra lutar contra o robô",
+   "etapa": "gravação (texto no Gravar com 17 frases; versão 6, refeita em 16/12 a pedido do Maestro e aprovada pelo Crivo; canal 2, uns 2 min 24; agora o vídeo mostra quem decidia os golpes do robô: um piloto escondido fora da jaula; sem data ainda)",
+   "responsavel": "Tarrafa",
    "falta_murilo": "gravar a voz",
    "prazo": ""
   },
@@ -5557,7 +5581,17 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:1qCDpzAKxZhD-BBrPmcti149PYFMGApqN"
+  },
+  {
+   "id": "p364",
+   "aberta_em": "2026-12-16T12:16-03:00",
+   "agente": "Tarrafa",
+   "video": "Fizeram o Gigantes de Aço na vida real, e colocaram um cara pra lutar contra o robô",
+   "o_que": "gravar a voz (17 frases, versão 6 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_robo_piloto_gigantes_de_aco"
   }
  ],
- "gerado_em": "2026-12-16T12:13-03:00"
+ "gerado_em": "2026-12-16T12:16-03:00"
 }
