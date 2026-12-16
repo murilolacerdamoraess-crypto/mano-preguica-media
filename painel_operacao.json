@@ -5439,8 +5439,10 @@
    "video": "Short: O Reaper do Subnautica contra o megalodon: quem ganha essa briga?",
    "o_que": "Assistir e aprovar o Short do Reaper contra o megalodon (#54). Sai amanhã, qui 17/12, às 18h. Link: https://drive.google.com/file/d/1pXk3ZpWDDnjWTkVm3krHLY9CPJ-zA8E0/view",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1pXk3ZpWDDnjWTkVm3krHLY9CPJ-zA8E0"
+   "status": "feita",
+   "chave": "video:1pXk3ZpWDDnjWTkVm3krHLY9CPJ-zA8E0",
+   "fechada_em": "2026-12-16T08:09-03:00",
+   "nota": "aprovado pelo Murilo no chat em 16/12: 'megalodon aprovado [...] na verdade ele está muito bom'"
   },
   {
    "id": "p353",
@@ -5459,7 +5461,9 @@
    "video": "Mac",
    "o_que": "liberar disco: só 47.0 GB livres depois da faxina (mínimo 40 GB); ver o log ~/.canal-agente/faxina-mac.log",
    "onde": "Decidir",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-16T08:09-03:00",
+   "nota": "o disco está acima do mínimo de 40 GB; não há nada pro Murilo decidir"
   },
   {
    "id": "p355",
@@ -5472,5 +5476,5 @@
    "chave": "programar:fallout-armadura"
   }
  ],
- "gerado_em": "2026-12-16T08:09-03:00"
+ "gerado_em": "2026-12-16T08:10-03:00"
 }
