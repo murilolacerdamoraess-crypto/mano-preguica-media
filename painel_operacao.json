@@ -976,6 +976,22 @@
    "confianca": "média. São só 2 vídeos, e em outros ele leu frase de 28 a 31 palavras sem quebrar. O problema é a frase com vários acontecimentos, não o tamanho. Cuidado: picar demais volta ao texto telegráfico que ele reprovou (C14, 05/10).",
    "status": "em espera de mais gravações (o Murilo aceitou esperar, 15/12/2026, pelo Maestro); fora da página",
    "simples": "Quando a gente põe três coisas na mesma frase, você quebra em duas ou três falando. No vídeo dos dias de 1 segundo, \"esse cara é o Brad, que vive mexendo no código, e numa dessas...\" virou \"Esse cara é o Brad. Ele vive mexendo no código. E numa dessas...\". A proposta: com três acontecimentos, a frase vira duas, e a segunda começa ligada na de trás (\"ele\", \"isso dá\", \"não só isso\"). Não é pra picar o texto: frase comprida com um ou dois acontecimentos continua como está."
+  },
+  {
+   "id": "R124",
+   "titulo": "Vídeo aprovado no Assistir já pode ser programado pelo agente, na data e hora escritas na tarefa, sem outro clique do Murilo.",
+   "onde": "roles `publicacao.md` e `publicacao-mp2.md` e skill `youtube-publicar` (hoje: \"quem aperta o botão final é o Murilo\", por receio de o YouTube estranhar o robô).",
+   "confianca": "forte no problema (30 tarefas); o risco de o YouTube estranhar não foi medido.",
+   "status": "aguardando",
+   "simples": "Hoje você aprova o vídeo e depois ainda precisa ir ao YouTube apertar Programar; foram 4 vezes só hoje de manhã. A proposta é a sua aprovação já valer pra programar na data e hora escritas na tarefa; se você pedir ajuste, só programa depois do ajuste, e o questionário de anúncios do canal principal continua com você."
+  },
+  {
+   "id": "R125",
+   "titulo": "A conferência \"a imagem mostra o que a frase diz\" acontece também quando as imagens são escolhidas, antes de a edição montar o vídeo.",
+   "onde": "ordem de produção da Lente (`producao/_MODELO-ordem-de-producao.md`, 8.1) e a checagem V69 do Crivo, que hoje só trava o vídeo final.",
+   "confianca": "média. O defeito é antigo e repetido, mas a leitura às cegas começou hoje e só foi feita em 2 vídeos.",
+   "status": "aguardando",
+   "simples": "Um agente que não conhece o vídeo olha cada imagem junto com a frase e diz se uma mostra o que a outra fala, como no Gargantuans, em que você falava da peça e aparecia o mar. Hoje isso só é visto com o vídeo já montado; a proposta é ver também antes de montar, pra trocar a imagem sem refazer o vídeo."
   }
  ],
  "equipe": [
@@ -5580,5 +5596,5 @@
    "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   }
  ],
- "gerado_em": "2026-12-16T09:31-03:00"
+ "gerado_em": "2026-12-16T09:33-03:00"
 }
