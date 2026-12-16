@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T06:27:06.221108Z",
+ "gerado_em": "2026-12-16T15:03:55.312253Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1417,17 +1417,17 @@
   },
   {
    "arquivo": "short-robo-luta-piloto-realidade-virtual.md",
-   "name": "SHORT - Gigantes de Aço está cada vez mais perto de virar realidade",
-   "titulo_roteiro": "SHORT: Gigantes de Aço está cada vez mais perto de virar realidade",
-   "description": "Short do canal principal (pauta aprovada do Backlog), no MODO NOTÍCIA desde a v5 (R29, 24/10/2026). O influenciador Frankie LaPenna entrou numa jaula em San Francisco pra lutar contra os robôs da REK. Contado na ordem em",
-   "status": "roteiro (na fila do Arpão, fora do Decidir até abrir vaga no teto de 5 roteiros esperando o Murilo, 29/10)",
-   "gate": "versão 5 (24/10, MODO NOTÍCIA): portão de fontes e de fluidez (com a R17) APROVADOS 2026-10-24; conferente separado rodou. Antes: versão 4 aprovada nos portões em 2026-10-20",
+   "name": "SHORT - Fizeram o Gigantes de Aço na vida real, e colocaram um cara pra lutar contra o robô",
+   "titulo_roteiro": "SHORT: a luta contra o robô e o piloto escondido",
+   "description": "Short do canal 2, refeito em 16/12/2026 a pedido do Maestro com o piloto como ângulo (pauta P25, aprovada pelo Murilo em 10/10/2026). O Frankie LaPenna entrou numa jaula em San Francisco contra três robôs da REK. Ganhou ",
+   "status": "roteiro (em conferência (Crivo), versão 6)",
+   "gate": "",
    "video_id": null,
    "publicado_em": null,
-   "formato": "short MP1",
+   "formato": "short MP2 (jornada, voz real do Murilo)",
    "motor": null,
-   "versao": "5",
-   "fonte_yt": "4rg2sB6ELtk"
+   "versao": "6",
+   "fonte_yt": null
   },
   {
    "arquivo": "short-sea-dragon-imune-faca-quente.md",
