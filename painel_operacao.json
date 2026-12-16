@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5073,8 +5105,10 @@
    "video": "Meta 3: Short em 4 h com 1 ajuste",
    "o_que": "decidir se o prazo da Meta 3 (3 Shorts seguidos feitos em 4 h com no máximo 1 ajuste) passa de 30/11 pra 15/12. Não fecha até 30/11 porque não tem voz nova sua desde 12/11 (você viajou); hoje está 0 de 3.",
    "onde": "Decidir",
-   "status": "aberta",
-   "chave": "bussola:meta3-prazo"
+   "status": "cancelada",
+   "chave": "bussola:meta3-prazo",
+   "fechada_em": "2026-12-16T11:54-03:00",
+   "nota": "O prazo perguntado (15/12) já passou; o ritmo da edição agora se mede no m45 e no m49"
   },
   {
    "id": "p302",
@@ -5139,7 +5173,9 @@
    "video": "Quests pagas novas no Lurkit (02/12)",
    "o_que": "Ver 3 quests pagas do Lurkit e dizer se algum serve: EverRail (sobrevivência num trem, YouTube 12+ min ou live de 2 h, lance seu, ângulo: sobrevivência no gelo combina, mas pede longo); MOGA TD (tower defense co-op, aceita Short, lance seu, até 09/12, ângulo: não dá pra dizer sem ver o jogo); DiscPods (corrida em arena, só YouTube longo 10+ min, lance seu, sem ângulo claro). Nenhuma mostra valor fixo, você propõe o preço. Nada foi pedido.",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "cancelada",
+   "fechada_em": "2026-12-16T11:54-03:00",
+   "nota": "MOGA TD venceu em 09/12; as outras duas pedem vídeo longo e não têm ângulo nosso"
   },
   {
    "id": "p319",
@@ -5545,5 +5581,5 @@
    "chave": "capa:short-52-submarino-1960"
   }
  ],
- "gerado_em": "2026-12-16T11:52-03:00"
+ "gerado_em": "2026-12-16T11:54-03:00"
 }
