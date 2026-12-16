@@ -3278,6 +3278,14 @@
  ],
  "navegador": [
   {
+   "tipo": "16/12 ~08h30 Periscópio, pedido do Maestro (megalodon aprovado, p352)",
+   "titulo": "**FEITO ATÉ O LIMITE: REAPER x MEGALODON (principal) É RASCUNHO PRIVADO `b84arSe6u-A`, ABA ABERTA NA ADEQUAÇÃO, FALTA O CLIQUE DO MURILO (p357: Adequação + Programar qui 17/12 18:00).** https://youtube.com/shorts/b84arSe6u-A. Não havia rascunho anterior (lista de Shorts conferida). Arquivo do Drive md5 aac72542 (portão de áudio -14,0 LUFS APROVADO). Título do Anzol `O Reaper do Subnautica contra o megalodon: quem ganha essa briga?`, descrição da Embalagem com a linha de imagens (CC BY obriga), 12 tags, Categoria Jogos, jogo Subnautica, voz real = Uso de IA Não, 3 toggles off, Não é para crianças, playlist VIDEOS CURTOS (rascunho privado, não vaza). **6 produtos marcados** (Reaper, R36S, Ghost, Gargantuan, Sea Emperor, Quest 3S: forma A do T14; Reaper a R$ 39,90 e R36S a partir de R$ 177,45 até 31,5% nesta data). **Relacionado = longo 'Ele fez uma arma pra enfrentar todos os leviatãs do Subnautica sem veículo'** (o mesmo dos outros Shorts de Subnautica; a Lente pode trocar). **CAPA OK** (Flow 1, prévia sddefault, diferença 0,7). Data não entra antes da Adequação (é do Murilo): depois dela o Programar é dele. Usei o Chrome do perfil mano (pid 12097); o do Leme (perfil mp2) não foi tocado. **Gargantuans (sex 18/12 18h, aprovado p353) só abre depois do clique do megalodon** (o assistente não guarda a data e só há uma aba minha).",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "16/12 03h20 Arpão → Periscópio",
    "titulo": "**FEITO 16/12 (Periscópio), P158 no Gravar. OS 6 QUADROS FINAIS DA P158 (Gargantuan de LEGO), até sex 18/12. Esta lista substitui a da linha de baixo; com ela o roteiro entra no Gravar.** Vídeo https://www.youtube.com/watch?v=WcZeGXEq2Bs, só leitura, 1 quadro de cada, dentro do intervalo: (1) 3:02 a 3:12, a fita métrica do lado do monstro; (2) 4:33 a 4:40, as 5 juntas (se não der, 5:00 a 5:04); (3) 5:43 a 5:52, a cabeça oca por dentro; (4) 5:55 a 6:10, as engrenagens; (5) 6:50 a 6:58, os dentes de perto; (6) em outro vídeo do mesmo canal (https://www.youtube.com/@Atreat14), o do Reaper Leviathan de LEGO: o Reaper inteiro, com o link do vídeo. Se o Reaper não for achado fácil, pare e me diga. Salvar em `.../[ref] gargantuan de lego/` como `MMmSS-o-que-e.png`.",
    "etapa": "",
@@ -5490,7 +5498,17 @@
    "onde": "Studio",
    "status": "aberta",
    "chave": "programar:mao-hulk"
+  },
+  {
+   "id": "p357",
+   "aberta_em": "2026-12-16T08:26-03:00",
+   "agente": "Periscópio",
+   "video": "Short: O Reaper do Subnautica contra o megalodon: quem ganha essa briga?",
+   "o_que": "Programar o Short do Reaper contra o megalodon pra sair quinta 17/12 às 18h no canal principal (clique antes desse horário). A janela do navegador do canal principal já está aberta nesse Short, na etapa Adequação para publicidade (título, descrição, capa, produtos, jogo e vídeo relacionado já conferidos). Faça assim: (1) marque Nenhuma das opções e clique em Enviar classificação; (2) Avançar até a Visibilidade; (3) escolha Do privado ao público, ponha a data 17 de dez. de 2026 e a hora 18:00 e clique em Programar. Se a janela tiver fechado, abra https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=b84arSe6u-A e, se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha (o rascunho não guarda a data).",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "clique:megalodon-short-principal-17-12"
   }
  ],
- "gerado_em": "2026-12-16T08:22-03:00"
+ "gerado_em": "2026-12-16T08:27-03:00"
 }
