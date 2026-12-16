@@ -980,64 +980,32 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Estrategista Aliê",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -5508,7 +5476,21 @@
    "onde": "Studio",
    "status": "aberta",
    "chave": "clique:megalodon-short-principal-17-12"
+  },
+  {
+   "id": "p358",
+   "aberta_em": "2026-12-16T08:35-03:00",
+   "agente": "Lente",
+   "video": "Short: O Gargantuan do Subnautica seria do tamanho de 36 baleias-azuis em fila",
+   "o_que": "Testar a sua ideia de cena feita por IA. Seriam duas cenas curtas de baleias-azuis: uma passando com um mergulhador do lado e a fila delas sumindo no fundo do mar. É o vídeo do Gargantuan medido em baleias, que tem roteiro pronto e ainda falta a sua voz. Usa no máximo 144 dos 1.000 créditos do mês do plano que você já paga no Google Flow, sem gasto a mais. O vídeo precisa ser marcado no YouTube como feito com IA. Uma dúvida que ficou: não achamos proibição de uso em vídeo que ganha dinheiro, mas também nenhuma linha que confirme.",
+   "onde": "Decidir",
+   "status": "aberta",
+   "chave": "decidir:cena-ia-baleias",
+   "opcoes": [
+    "Pode testar a cena",
+    "Agora não"
+   ]
   }
  ],
- "gerado_em": "2026-12-16T08:27-03:00"
+ "gerado_em": "2026-12-16T08:35-03:00"
 }
