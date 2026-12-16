@@ -3070,9 +3070,9 @@
   {
    "tipo": "Short",
    "titulo": "Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
-   "etapa": "gravação (texto no Gravar com 15 frases, aprovado pelo Crivo; versão 9 de 15/12, recontada do jeito que você fala)",
+   "etapa": "roteiro aprovado (você gravou as 15 frases em 15/12; o texto já está igual à sua fala, versão 10, e nada precisa ser regravado; falta o Crivo conferir os fatos na fala)",
    "responsavel": "Arpão",
-   "falta_murilo": "gravar a voz",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -3206,9 +3206,9 @@
   {
    "tipo": "Short",
    "titulo": "GTA 6 tem um monstro escondido no fundo do mar, e dizem que ele só aparece de madrugada",
-   "etapa": "gravação (texto no Gravar com 23 frases, aprovado pelo Crivo; versão 4 de 15/12, recontada do jeito que você fala)",
+   "etapa": "roteiro aprovado (você gravou as 23 frases em 15/12; o texto já está igual à sua fala, versão 5, e nada precisa ser regravado; falta o Crivo conferir os fatos na fala)",
    "responsavel": "Arpão",
-   "falta_murilo": "gravar a voz",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5181,5 +5181,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-15T23:39-03:00"
+ "gerado_em": "2026-12-15T23:40-03:00"
 }
