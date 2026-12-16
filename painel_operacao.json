@@ -5569,7 +5569,16 @@
    "onde": "Assistir",
    "status": "aberta",
    "chave": "video:1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6"
+  },
+  {
+   "id": "p366",
+   "aberta_em": "2026-12-16T14:45-03:00",
+   "agente": "Maestro",
+   "video": "Login do Claude no Mac vence antes do Natal",
+   "o_que": "abrir um terminal, rodar claude auth login e entrar com a sua conta (uns 2 min), até seg 21/12. O próprio Claude Code avisou hoje que o login atual acaba entre 22 e 25/12; se vencer, os agentes param",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-16T14:38-03:00"
+ "gerado_em": "2026-12-16T14:45-03:00"
 }
