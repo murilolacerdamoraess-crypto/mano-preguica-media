@@ -932,6 +932,10 @@
 {
 "t": 1797423247,
 "v": 273
+},
+{
+"t": 1797445916,
+"v": 273
 }
 ],
 "views": 273
@@ -3397,7 +3401,7 @@
 "v": 10100
 }
 ],
-"views": 14400
+"views": 14500
 },
 "7702198101641104661": {
 "titulo": "Ela teve que construir a moto do Mario Kart World pra fantasia de Hal...",
@@ -4437,7 +4441,7 @@
 "v": 3567
 }
 ],
-"views": 5939
+"views": 5948
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -4803,7 +4807,7 @@
 "v": 2232
 }
 ],
-"views": 2308
+"views": 2309
 },
 "7706280079789214997": {
 "titulo": "Pokémon x Marshmello: os lendários lutaram no telão no meio do show #...",
@@ -6983,7 +6987,7 @@
 "v": 1182
 }
 ],
-"views": 1448
+"views": 1449
 },
 "7710603106383449351": {
 "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores b...",
@@ -7178,7 +7182,7 @@
 "v": 355
 }
 ],
-"views": 431
+"views": 432
 },
 "7711344520188661010": {
 "titulo": "Esse cara tá montando o Reaper do Subnautica em LEGO, e o bicho não c...",
@@ -7672,7 +7676,7 @@
 "v": 340
 }
 ],
-"views": 470
+"views": 471
 },
 "7714815154189307142": {
 "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda ...",
@@ -8828,9 +8832,13 @@
 {
 "t": 1797438306,
 "v": 4090
+},
+{
+"t": 1797445916,
+"v": 4103
 }
 ],
-"views": 4090
+"views": 4103
 },
 "7718526147167866113": {
 "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extin...",
@@ -8951,9 +8959,13 @@
 {
 "t": 1797438306,
 "v": 3030
+},
+{
+"t": 1797445916,
+"v": 3039
 }
 ],
-"views": 3030
+"views": 3039
 },
 "7719267995062750470": {
 "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo qu...",
@@ -9042,9 +9054,13 @@
 {
 "t": 1797438306,
 "v": 1202
+},
+{
+"t": 1797445916,
+"v": 1211
 }
 ],
-"views": 1202
+"views": 1211
 }
 }
 }
