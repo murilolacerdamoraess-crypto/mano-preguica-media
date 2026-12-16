@@ -1026,6 +1026,18 @@
  ],
  "backlog": [
   {
+   "id": "P166",
+   "titulo": "O Subnautica 2 diz que você tem 13 minutos de vida, e ele zerou em menos de 5",
+   "rodada": "Candidata pra segunda, 21/12 (do que o público assiste; Murilo, 16/12/2026)",
+   "gancho": "",
+   "por_que_agora": "não vence. A corrida é de maio de 2026 e a versão do jogo já mudou: dizer \"no lançamento\", nunca \"hoje dá pra fazer\".",
+   "formato": "Short de 1,5 a 2 min",
+   "concorrencia": "nada em 3 buscas no YouTube (16/12). **Falta a busca só de Shorts, quando a cota voltar, antes de segunda.**",
+   "status": "no backlog (candidata de 21/12)",
+   "frente": "",
+   "pendente": ""
+  },
+  {
    "id": "P165",
    "titulo": "Um pulo quebrou o Zelda novo, e o Link criança virou um adulto todo torto",
    "rodada": "Candidata pra segunda, 21/12 (do que o público assiste; Murilo, 16/12/2026)",
@@ -5564,5 +5576,5 @@
    "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   }
  ],
- "gerado_em": "2026-12-16T09:46-03:00"
+ "gerado_em": "2026-12-16T09:52-03:00"
 }
