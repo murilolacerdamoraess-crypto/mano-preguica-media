@@ -5567,8 +5567,10 @@
    "video": "Short: Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
    "o_que": "assistir a v1 (2:05) e escolher o título. Sai ter 22/12 18h no principal. Link: https://drive.google.com/file/d/1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6/view",
    "onde": "Assistir",
-   "status": "aberta",
-   "chave": "video:1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6"
+   "status": "feita",
+   "chave": "video:1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6",
+   "fechada_em": "2026-12-16T18:56-03:00",
+   "nota": "aprovado pelo Murilo no chat em 16/12 com ajustes: foto do Mister Peeps com o peixe e mochila com ele na p10, s e f estourados e o t de Subnautica abafado em 1:36. Tesoura corrige e troca o arquivo, não volta pra ele aprovar. Título já escolhido"
   },
   {
    "id": "p366",
@@ -5580,5 +5582,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-16T18:39-03:00"
+ "gerado_em": "2026-12-16T18:56-03:00"
 }
