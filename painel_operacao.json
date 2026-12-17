@@ -5217,9 +5217,9 @@
   {
    "id": "p328",
    "aberta_em": "2026-12-08T09:30-03:00",
-   "agente": "Bússola",
-   "video": "Metricool deslogado",
-   "o_que": "Entrar de novo no Metricool no terminal da Bússola (digitar /mcp, escolher metricool e fazer o login que abre no navegador; uns 2 min). Sem isso ninguém confere os posts do TikTok nas metas.",
+   "agente": "Leme",
+   "video": "TikTok parado: falta entrar no Metricool",
+   "o_que": "Entrar no Metricool pelo terminal do Leme: digitar /mcp, escolher metricool e fazer o login que abre no navegador (uns 2 min). Sem isso o TikTok não recebe vídeo novo: o último é de 14/12. O do Luigi (15/12) e o do sabre (16/12) não saíram, e o da luva é hoje, 17/12, às 18h. Depois do login, o Leme marca os três.",
    "onde": "Outro",
    "status": "aberta"
   },
@@ -5408,11 +5408,10 @@
    "aberta_em": "2026-12-16T00:57-03:00",
    "agente": "Sonar",
    "video": "Homem de Ferro derrubou a live (P162)",
-   "o_que": "Decidir se ainda vale o Short do Homem de Ferro derrubando a live, porque o Vingadores estreia sexta, 18/12. A fila de gravação já esvaziou. O que pesa agora é a edição, que já tem os vídeos que você gravou ontem, e o principal, que está cheio até 01/01. Pra sair perto da estreia ele precisa passar na frente deles. O clipe ainda está crescendo: um dos cortes foi de 267 mil pra 537 mil views em 2 dias.",
+   "o_que": "Decidir se ainda vale o Short do Homem de Ferro derrubando a live. Não dá mais tempo de sair perto da estreia do Vingadores, que é amanhã, 18/12, porque a edição só volta no sábado, 19/12, e o GTA 6 vai na frente. Em 16/12, um dos cortes desse clipe tinha ido de 267 mil pra 537 mil views em 2 dias.",
    "onde": "Decidir",
    "status": "aberta",
    "opcoes": [
-    "Faz agora, na frente dos outros",
     "Faz sem pressa, mesmo depois da estreia",
     "Deixa pra lá"
    ]
@@ -5732,5 +5731,5 @@
    "chave": "narracao:short_gta6_luta_satanas"
   }
  ],
- "gerado_em": "2026-12-17T01:16-03:00"
+ "gerado_em": "2026-12-17T09:31-03:00"
 }
