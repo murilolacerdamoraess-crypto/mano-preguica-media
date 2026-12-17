@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T04:08:11.986537Z",
+ "gerado_em": "2026-12-17T04:09:32.202516Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1050,6 +1050,20 @@
    "motor": null,
    "versao": "1",
    "fonte_yt": "KDB5QdPnX50"
+  },
+  {
+   "arquivo": "short-gta6-luta-satanas.md",
+   "name": "SHORT - O GTA 6 tem uma luta secreta contra o Satanás, e quem vence ganha uma escopeta vermelha",
+   "titulo_roteiro": "SHORT - O GTA 6 tem uma luta secreta contra o Satanás, e quem vence ganha uma escopeta vermelha",
+   "description": "Short do canal principal (P146, do Sonar, 23/11), pedido direto do Murilo em 17/12. Fontes são o guia do MrDalekJD e o clipe da live do IShowSpeed. Tema religioso contado como está no jogo, sem piada com fé.",
+   "status": "roteiro (em conferência (Crivo), versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "ccnkCxGBHKc"
   },
   {
    "arquivo": "short-gta6-monstro-do-mar-de-noite.md",
