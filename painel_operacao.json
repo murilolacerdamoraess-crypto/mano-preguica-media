@@ -1317,7 +1317,7 @@
    "por_que_agora": "o Reel é de 22/11 e tinha 750.415 curtidas no dia seguinte; a matéria do Frandroid diz que passou de 620 mil views em poucas horas. GTA 6 saiu em 19/11.",
    "formato": "Short 45 a 60 s (o estendido dá a jornada: as quedas, as 2 horas e o fim)",
    "concorrencia": "nenhuma no YouTube (busca de 23/11)",
-   "status": "livre (pauta pro Decidir do Murilo, a pedido dele pelo Telegram em 23/11; fila de roteiros cheia, 8 de 8: se ele aprovar, entra como a 1ª quando abrir vaga, ou fura a fila se ele disser)",
+   "status": "pego por Arpão (no Gravar desde 17/12)",
    "frente": "2 (outro jogo com hype), janela do lançamento.",
    "pendente": ""
   },
@@ -1341,7 +1341,7 @@
    "por_que_agora": "GTA 6 saiu em 19/11; os guias são de 23/11 (o do Kephket, sem levar dano, 62.467).",
    "formato": "Short 1 a 1,5 min",
    "concorrencia": "quase livre (1 vídeo do mesmo segredo no canal O Vício, 43.246)",
-   "status": "livre (pauta de TESTE pro Decidir do Murilo, 2ª rodada de 23/11)",
+   "status": "pego por Arpão (no Gravar desde 17/12)",
    "frente": "",
    "pendente": ""
   },
@@ -2967,6 +2967,14 @@
    "tipo": "Short",
    "titulo": "Ela roubou um caça no GTA 6 sem encostar no controle",
    "etapa": "gravação (texto no Gravar com 20 frases; versão 1 aprovada pelo Crivo em 17/12; pedido seu de 17/12, a data sai depois da voz)",
+   "responsavel": "Arpão",
+   "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
+   "titulo": "O GTA 6 tem uma luta secreta contra o Satanás, e quem vence ganha uma escopeta vermelha",
+   "etapa": "gravação (texto no Gravar com 19 frases; versão 1 aprovada pelo Crivo em 17/12; pedido seu de 17/12, a data sai depois da voz)",
    "responsavel": "Arpão",
    "falta_murilo": "gravar a voz",
    "prazo": ""
@@ -5712,7 +5720,17 @@
    "onde": "Gravar",
    "status": "aberta",
    "chave": "narracao:short_gta6_caca_sem_controle"
+  },
+  {
+   "id": "p374",
+   "aberta_em": "2026-12-17T01:16-03:00",
+   "agente": "Arpão",
+   "video": "O GTA 6 tem uma luta secreta contra o Satanás, e quem vence ganha uma escopeta vermelha",
+   "o_que": "gravar a voz (19 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_gta6_luta_satanas"
   }
  ],
- "gerado_em": "2026-12-17T01:12-03:00"
+ "gerado_em": "2026-12-17T01:16-03:00"
 }
