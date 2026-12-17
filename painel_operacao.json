@@ -3310,10 +3310,10 @@
   {
    "tipo": "Short",
    "titulo": "GTA 6 tem um monstro escondido no fundo do mar, e dizem que ele só aparece de madrugada",
-   "etapa": "roteiro aprovado (você gravou as 23 frases em 15/12; o texto já está igual à sua fala, versão 5, e nada precisa ser regravado; o Crivo conferiu os fatos na fala e as imagens de apoio estão no Drive; sai qua 23/12/2026 às 18h no principal; agora é a ordem de edição, com a Lente)",
-   "responsavel": "Arpão",
-   "falta_murilo": "",
-   "prazo": ""
+   "etapa": "edição (17/12 16h23: a versão 1, de 2 min 28, aprovada pelo Crivo, está no Assistir; sai qua 23/12/2026 às 18h no principal)",
+   "responsavel": "Tesoura",
+   "falta_murilo": "assistir e aprovar ou pedir ajuste até ter 22/12",
+   "prazo": "22/12"
   },
   {
    "tipo": "Short",
@@ -5742,7 +5742,17 @@
    "status": "cancelada",
    "fechada_em": "2026-12-17T11:05-03:00",
    "nota": "juntada na p342 em 17/12, uma decisão só; os links continuam escritos aqui"
+  },
+  {
+   "id": "p376",
+   "aberta_em": "2026-12-17T16:23-03:00",
+   "agente": "Tesoura",
+   "video": "Short: GTA 6 tem um monstro escondido no fundo do mar, e dizem que ele só aparece de madrugada",
+   "o_que": "assistir e aprovar ou pedir ajuste até ter 22/12 (sai qua 23/12 18h); ouvir com atenção as emendas da voz em 0:22 e 0:49, que foram só medidas",
+   "onde": "Assistir",
+   "status": "aberta",
+   "chave": "video:1qFasf53E7AHf8XPTxoQtAHCe4jRFHc9Z"
   }
  ],
- "gerado_em": "2026-12-17T13:28-03:00"
+ "gerado_em": "2026-12-17T16:25-03:00"
 }
