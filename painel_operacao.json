@@ -3326,6 +3326,14 @@
  ],
  "navegador": [
   {
+   "tipo": "17/12 17h50 Periscópio, pedido do Maestro",
+   "titulo": "**FEITO ATÉ O LIMITE: Short GTA 6 (#58) é rascunho privado `MllZdVhr4Ao`, aba aberta na Adequação (perfil mano, janela na frente), p377 aberta pro Murilo programar sáb 19/12 18h.** md5 200f34fc conferida antes de subir. Título 1 do roteiro, capa Flow 2 (CAPA GTA6), descrição/12 tags, Jogos/Grand Theft Auto VI, IA Não (voz real), 3 toggles off, VIDEOS CURTOS, 1 produto (chaveiro ACMDSTORE, MLBU3877992883), tudo relido na /edit. **Falta o vídeo relacionado (continua Nenhum): sem par definido no roteiro/FILA e o seletor só lista vídeo público; perguntei ao Maestro.** Fechar a aba só depois de programado e conferido.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "16/12 ~23h40 Periscópio, pedido do Maestro",
    "titulo": "**FEITO ATÉ O LIMITE: 3 SHORTS DO PRINCIPAL SÃO RASCUNHOS PRIVADOS, 3 ABAS ABERTAS NA ADEQUAÇÃO, FALTAM OS CLIQUES DO MURILO (p370, p371, p372).** md5 conferida antes de subir (de9d87a1, f15f47fc, 3f56ccbd), portão de áudio APROVADO nos 3. (1) Peixinho `PcRWglyl-SM`, ter 22/12 18h, capa AMIGO DENTRO (Flow 6). (2) 37 peixes `AeSfdKg5nTA`, qui 24/12 18h, capa ISSO DÁ AR (Flow 3). (3) Comida `vDsMKL_As-0`, sex 25/12 18h, capa JÁ TÁ PODRE (Flow 2). Todos: título e descrição da Embalagem, 12 tags, Jogos/Subnautica, IA Não, promoção Não, 3 toggles off, VIDEOS CURTOS, relacionado = longo da arma contra os leviatãs (o mesmo do megalodon; a Lente pode trocar), **1 produto marcado (chaveiro ACMDSTORE, MLBU3877992883, regra de 1 só desde 16/12)**, tudo relido depois de recarregar. Data e hora não ficam gravadas antes da Adequação: ele põe na Visibilidade. Aviso: o 1º id que li no assistente (s7Q0iv9AwfA) era de outro vídeo (Aliens), nada foi alterado nele. Não toquei Gargantuans nem megalodon nem o navegador do Leme.",
    "etapa": "",
@@ -5756,7 +5764,17 @@
    "chave": "video:1qFasf53E7AHf8XPTxoQtAHCe4jRFHc9Z",
    "fechada_em": "2026-12-17T17:42-03:00",
    "nota": "Murilo 17/12: 'gostei do video de modo geral e pode postar', com 2 apontamentos (take repetido e narrativa)"
+  },
+  {
+   "id": "p377",
+   "aberta_em": "2026-12-17T17:48-03:00",
+   "agente": "Periscópio",
+   "video": "GTA 6 tem um monstro escondido no fundo do mar, e dizem que ele só aparece de madrugada",
+   "o_que": "Programar o Short do monstro do mar do GTA 6 para sáb 19/12 às 18h, no canal principal. A aba já está aberta no Studio, na etapa Adequação. Se ela não estiver aberta, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=MllZdVhr4Ao e, se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho (canto de cima à direita da linha). Passos: na Adequação, marcar Nenhuma das opções e Enviar classificação; Avançar até a Visibilidade; escolher Programar, data 19/12/2026 e hora 18:00; clicar em Programar. Já está pronto: título, capa, descrição, tags, jogo, 1 produto (chaveiro), voz real (IA = Não).",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "programar:gta6-monstro-do-mar:MllZdVhr4Ao"
   }
  ],
- "gerado_em": "2026-12-17T17:43-03:00"
+ "gerado_em": "2026-12-17T17:48-03:00"
 }
