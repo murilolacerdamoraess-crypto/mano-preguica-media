@@ -1,56 +1,5 @@
 {
  "_leia": "Gerado por tiktok_semana.py. O Leme agenda estes no Metricool (MCP), sempre PUBLIC_TO_EVERYONE, e grava cada um em tiktok_agenda.json com o metricool_id e agendado_por. Os de agendar_por tiktok-web (Metricool perto de 20 no mês) vão pro Periscópio agendar no TikTok web.",
- "gerado_em": "2026-12-01T01:22:34.922877-03:00",
- "plano": [
-  {
-   "video_id": "8TO6GuNGHNo",
-   "titulo": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele",
-   "views_youtube": 2918,
-   "tema_score": 0,
-   "agendar_por": "metricool",
-   "quando": "2026-12-02T18:00:00-03:00",
-   "legenda": "Ele tenta fazer a teia do Homem-Aranha há 13 anos, e agora ela gruda no teto e aguenta o peso dele\n\n#games #jogos #curiosidades",
-   "video_url": "https://github.com/murilolacerdamoraess-crypto/mano-preguica-media/releases/download/8TO6GuNGHNo/8TO6GuNGHNo.mp4",
-   "privacidade": "PUBLIC_TO_EVERYONE",
-   "canal": "mp2",
-   "conferir_voz": "voz clonada = isAigc true no Metricool"
-  },
-  {
-   "video_id": "iBX2dFYIcJk",
-   "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou",
-   "views_youtube": 14226,
-   "tema_score": 0,
-   "agendar_por": "metricool",
-   "quando": "2026-12-03T18:00:00-03:00",
-   "legenda": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tentou\n\n#subnautica #games #jogos #curiosidades",
-   "video_url": "https://github.com/murilolacerdamoraess-crypto/mano-preguica-media/releases/download/iBX2dFYIcJk/iBX2dFYIcJk.mp4",
-   "privacidade": "PUBLIC_TO_EVERYONE",
-   "canal": "mp"
-  },
-  {
-   "video_id": "cYnwSHC7Bok",
-   "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?",
-   "views_youtube": 13494,
-   "tema_score": 0,
-   "agendar_por": "metricool",
-   "quando": "2026-12-05T18:00:00-03:00",
-   "legenda": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica?\n\n#subnautica #games #jogos #curiosidades",
-   "video_url": "https://github.com/murilolacerdamoraess-crypto/mano-preguica-media/releases/download/cYnwSHC7Bok/cYnwSHC7Bok.mp4",
-   "privacidade": "PUBLIC_TO_EVERYONE",
-   "canal": "mp"
-  },
-  {
-   "video_id": "ov_w_YyWk90",
-   "titulo": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho",
-   "views_youtube": 23309,
-   "tema_score": 0,
-   "agendar_por": "metricool",
-   "quando": "2026-12-07T18:00:00-03:00",
-   "legenda": "Ele imprimiu um Mewtwo de 2 metros, e o boneco tinha que ficar de pé sozinho\n\n#games #jogos #curiosidades",
-   "video_url": "https://github.com/murilolacerdamoraess-crypto/mano-preguica-media/releases/download/ov_w_YyWk90/ov_w_YyWk90.mp4",
-   "privacidade": "PUBLIC_TO_EVERYONE",
-   "canal": "mp2",
-   "conferir_voz": "voz clonada = isAigc true no Metricool"
-  }
- ]
+ "gerado_em": "2026-12-17T12:00:54.085248-03:00",
+ "plano": []
 }
