@@ -3302,9 +3302,9 @@
   {
    "tipo": "Short",
    "titulo": "Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho",
-   "etapa": "roteiro aprovado (você gravou as 24 frases em 15/12; o texto já está igual à sua fala, versão 4; nada precisa ser regravado; o Crivo conferiu os fatos na fala e as imagens de apoio estão no Drive; agora é a ordem de edição, com a Lente)",
-   "responsavel": "Tarrafa",
-   "falta_murilo": "",
+   "etapa": "pronto pro clique no canal 2 (Studio com 22/12 18h preenchido; título, descrição, capa, 1 produto, jogo e relacionado conferidos)",
+   "responsavel": "Leme",
+   "falta_murilo": "apertar Programar no Studio",
    "prazo": ""
   }
  ],
@@ -5638,7 +5638,17 @@
    "chave": "video:1U9SvvZvFU6x4e-D86wejtPT2YNnyrdWQ",
    "fechada_em": "2026-12-16T22:52-03:00",
    "nota": "aprovado pelo Murilo no chat em 16/12, 22h: 'e do sal tbm'"
+  },
+  {
+   "id": "p369",
+   "aberta_em": "2026-12-16T23:29-03:00",
+   "agente": "Leme",
+   "video": "Short: Ele fez de verdade o traje do FNAF que anda sozinho e fecha em quem tá dentro (canal 2)",
+   "o_que": "Clicar em Programar pro Short do traje de FNAF sair terça 22/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, em Visibilidade, com 22 de dez. 18:00 preenchido e o botão Concluir pra você apertar (título, descrição, capa, 1 produto, jogo e vídeo relacionado conferidos). Se a janela tiver fechado, abra https://studio.youtube.com/video/Pq-c4y_2248/edit, Visibilidade, Programar, 22/12 às 18:00 (o rascunho não guarda a data).",
+   "onde": "Studio",
+   "status": "aberta",
+   "chave": "programar:fnaf-anda-22-12"
   }
  ],
- "gerado_em": "2026-12-16T23:02-03:00"
+ "gerado_em": "2026-12-16T23:29-03:00"
 }
