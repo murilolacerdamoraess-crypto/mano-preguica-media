@@ -5401,7 +5401,9 @@
    "video": "Extensão do YouTube Shopping",
    "o_que": "reinstalar a extensão do YouTube Shopping no navegador que os agentes usam (perfil mano): ela sumiu, e sem ela ninguém acha produto novo pra marcar nos vídeos. Me avise quando puder, eu abro a página na hora",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "feita",
+   "fechada_em": "2026-12-17T10:01-03:00",
+   "nota": "a extensão voltou a funcionar: o Periscópio marcou produto com ela em 16/12"
   },
   {
    "id": "p346",
@@ -5731,5 +5733,5 @@
    "chave": "narracao:short_gta6_luta_satanas"
   }
  ],
- "gerado_em": "2026-12-17T09:31-03:00"
+ "gerado_em": "2026-12-17T10:01-03:00"
 }
