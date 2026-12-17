@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5622,8 +5654,10 @@
    "video": "Short: Ele fez de verdade o traje do FNAF que anda sozinho e fecha em quem tá dentro (canal 2)",
    "o_que": "Clicar em Programar pro Short do traje de FNAF sair terça 22/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, em Visibilidade, com 22 de dez. 18:00 preenchido e o botão Concluir pra você apertar (título, descrição, capa, 1 produto, jogo e vídeo relacionado conferidos). Se a janela tiver fechado, abra https://studio.youtube.com/video/Pq-c4y_2248/edit, Visibilidade, Programar, 22/12 às 18:00 (o rascunho não guarda a data).",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "programar:fnaf-anda-22-12"
+   "status": "feita",
+   "chave": "programar:fnaf-anda-22-12",
+   "fechada_em": "2026-12-17T00:28-03:00",
+   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h27: 22/12 às 18h"
   },
   {
    "id": "p370",
@@ -5652,9 +5686,11 @@
    "video": "Short: Ele deixou o Subnautica tão rápido que a comida estragava antes de ele conseguir comer",
    "o_que": "Fazer a Adequação e Programar pro Short sair sexta 25/12 às 18h (canal principal). A tela está aberta na janela do navegador, na etapa Adequação: marcar Nenhuma das opções, Enviar classificação, Avançar até a Visibilidade, Programar, e pôr 25 de dez. de 2026 às 18:00. Se a aba não estiver na tela, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=vDsMKL_As-0 (se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho, no canto de cima à direita). Já feitos e conferidos: arquivo certo (voz nova), título, descrição, 12 tags, jogo Subnautica, capa JÁ TÁ PODRE, 1 produto marcado (chaveiro de jogo), vídeo relacionado (o longo da arma contra os leviatãs), playlist VIDEOS CURTOS, IA Não.",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "programar:comida:2026-12-25"
+   "status": "feita",
+   "chave": "programar:comida:2026-12-25",
+   "fechada_em": "2026-12-17T00:28-03:00",
+   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h27: 25/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-16T23:57-03:00"
+ "gerado_em": "2026-12-17T00:28-03:00"
 }
