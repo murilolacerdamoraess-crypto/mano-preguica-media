@@ -5666,8 +5666,10 @@
    "video": "Short: Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
    "o_que": "Fazer a Adequação e Programar pro Short da cápsula sair terça 22/12 às 18h (canal principal). A tela já está aberta na janela do navegador, na etapa Adequação: marcar Nenhuma das opções, Enviar classificação, Avançar até a Visibilidade, Programar, e pôr 22 de dez. de 2026 às 18:00. Se a aba não estiver na tela, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=PcRWglyl-SM (se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho, no canto de cima à direita). Já feitos e conferidos: arquivo certo (voz nova), título, descrição, 12 tags, jogo Subnautica, capa AMIGO DENTRO, 1 produto marcado (chaveiro de jogo), vídeo relacionado (o longo da arma contra os leviatãs), playlist VIDEOS CURTOS, IA Não.",
    "onde": "Studio",
-   "status": "aberta",
-   "chave": "programar:peixinho-capsula:2026-12-22"
+   "status": "feita",
+   "chave": "programar:peixinho-capsula:2026-12-22",
+   "fechada_em": "2026-12-17T00:52-03:00",
+   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h52: 22/12 às 18h"
   },
   {
    "id": "p371",
@@ -5692,5 +5694,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h27: 25/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T00:28-03:00"
+ "gerado_em": "2026-12-17T00:55-03:00"
 }
