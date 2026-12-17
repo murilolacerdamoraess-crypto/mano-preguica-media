@@ -5072,8 +5072,10 @@
    "video": "Esse mod do Subnautica pode soltar um Reaper quando você quebra uma pedra",
    "o_que": "jogar o mod Creature Outcrops a partir de 16/11 e gravar um áudio contando como foi",
    "onde": "Gravar",
-   "status": "aberta",
-   "jogando": true
+   "status": "cancelada",
+   "jogando": true,
+   "fechada_em": "2026-12-17T17:30-03:00",
+   "nota": "precisa jogar no PC de casa, e o Murilo só volta em janeiro de 2027 (17/12); reabrir quando ele voltar"
   },
   {
    "id": "p247",
@@ -5754,5 +5756,5 @@
    "chave": "video:1qFasf53E7AHf8XPTxoQtAHCe4jRFHc9Z"
   }
  ],
- "gerado_em": "2026-12-17T16:25-03:00"
+ "gerado_em": "2026-12-17T17:30-03:00"
 }
