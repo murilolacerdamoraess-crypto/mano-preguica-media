@@ -5121,18 +5121,6 @@
    "nota": "gravou 15/12 ~21h (aprovado no Gravar)"
   },
   {
-   "id": "p269",
-   "aberta_em": "2026-11-18T17:01-03:00",
-   "agente": "Arpão",
-   "video": "O Reaper Leviathan do Subnautica contra o megalodon: quem ganha?",
-   "o_que": "gravar a voz (12 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-reaper-contra-megalodon.md@v4",
-   "fechada_em": "2026-12-15T21:01-03:00",
-   "nota": "Murilo gravou 15/12 ~21h"
-  },
-  {
    "id": "p301",
    "aberta_em": "2026-11-25T09:31-03:00",
    "agente": "Bússola",
@@ -5786,5 +5774,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T17:58-03:00"
+ "gerado_em": "2026-12-17T21:08-03:00"
 }
