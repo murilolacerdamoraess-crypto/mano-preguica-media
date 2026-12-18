@@ -996,64 +996,32 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Estrategista Aliê",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -5121,18 +5089,6 @@
    "nota": "O prazo perguntado (15/12) já passou; o ritmo da edição agora se mede no m45 e no m49"
   },
   {
-   "id": "p307",
-   "aberta_em": "2026-11-26T17:30-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
-   "o_que": "Ver o Short do Fallout (canal 2, 2:12) e aprovar ou apontar o que muda. Link: https://drive.google.com/file/d/1YO2eyRFCBcxMvKREUzi_1BeXkZDgpGU6/view",
-   "onde": "Assistir",
-   "status": "cancelada",
-   "chave": "video:1YO2eyRFCBcxMvKREUzi_1BeXkZDgpGU6",
-   "fechada_em": "2026-12-16T01:58-03:00",
-   "nota": "Trocado pelo arquivo com a legenda nova (endereço novo no Drive)"
-  },
-  {
    "id": "p310",
    "aberta_em": "2026-12-01T09:32-03:00",
    "agente": "Sextante",
@@ -5237,22 +5193,6 @@
     "b) Mais 1 chance no principal",
     "c) Até as festas, nenhum de fora no principal: vagas só pra Subnautica"
    ]
-  },
-  {
-   "id": "p341",
-   "aberta_em": "2026-12-15T10:01-03:00",
-   "agente": "Sonar",
-   "video": "Homem de Ferro derrubou a live (P162)",
-   "o_que": "Short do Homem de Ferro derrubando a live: escolher se ele passa na frente da fila do Gravar (que está cheia, 10 de 8) pra sair antes do Vingadores estrear no cinema (18/12). Se passar, o roteiro é escrito hoje e você grava ele primeiro; se não, a pauta espera vaga e provavelmente perde a onda do filme.",
-   "onde": "Decidir",
-   "status": "cancelada",
-   "opcoes": [
-    "Passa na frente, escreve hoje",
-    "Espera a vaga na fila",
-    "Deixa pra lá"
-   ],
-   "fechada_em": "2026-12-16T00:57-03:00",
-   "nota": "texto velho (dizia fila cheia, 10 de 8); trocada por outra com a situação de 16/12"
   },
   {
    "id": "p342",
@@ -5676,5 +5616,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T00:46-03:00"
+ "gerado_em": "2026-12-18T02:05-03:00"
 }
