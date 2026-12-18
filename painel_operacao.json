@@ -5731,8 +5731,10 @@
    "video": "O GTA 6 tem uma luta secreta contra o Satanás, e quem vence ganha uma escopeta vermelha",
    "o_que": "gravar a voz (19 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_gta6_luta_satanas"
+   "status": "feita",
+   "chave": "narracao:short_gta6_luta_satanas",
+   "fechada_em": "2026-12-17T22:37-03:00",
+   "nota": "gravado pelo Murilo em 17/12 ~22h35 (19 de 19 frases)"
   },
   {
    "id": "p375",
@@ -5770,5 +5772,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T22:32-03:00"
+ "gerado_em": "2026-12-17T22:38-03:00"
 }
