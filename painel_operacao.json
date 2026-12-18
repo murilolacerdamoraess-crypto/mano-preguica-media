@@ -5463,8 +5463,10 @@
    "video": "Levaram 5 meses montando o Gargantuan de LEGO, e a boca dele morde",
    "o_que": "gravar a voz (17 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_gargantuan_lego_morde"
+   "status": "feita",
+   "chave": "narracao:short_gargantuan_lego_morde",
+   "fechada_em": "2026-12-17T22:21-03:00",
+   "nota": "gravado pelo Murilo em 17/12 ~22h15 (17 de 17 frases)"
   },
   {
    "id": "p352",
@@ -5764,5 +5766,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T22:16-03:00"
+ "gerado_em": "2026-12-17T22:21-03:00"
 }
