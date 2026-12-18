@@ -5089,18 +5089,6 @@
    "nota": "O prazo perguntado (15/12) já passou; o ritmo da edição agora se mede no m45 e no m49"
   },
   {
-   "id": "p302",
-   "aberta_em": "2026-11-25T09:59-03:00",
-   "agente": "Arpão",
-   "video": "Alguém deixou um peixinho numa cápsula do tempo do Subnautica, e ele já foi achado 44 mil vezes",
-   "o_que": "Peixinho na cápsula do tempo (Subnautica): gravar a voz (17 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-mister-peeps-peixinho-capsula.md@v4",
-   "fechada_em": "2026-12-15T22:54-03:00",
-   "nota": "voz completa no Gravar, 15 de 15, 15/12 22h53"
-  },
-  {
    "id": "p304",
    "aberta_em": "2026-11-26T13:10-03:00",
    "agente": "Arpão",
@@ -5207,30 +5195,6 @@
    "chave": "roteiro:short-gta6-monstro-do-mar-de-noite.md@v2",
    "fechada_em": "2026-12-15T23:42-03:00",
    "nota": "voz completa, 23 de 23, 15/12"
-  },
-  {
-   "id": "p331",
-   "aberta_em": "2026-12-08T22:33-03:00",
-   "agente": "Tarrafa",
-   "video": "Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
-   "o_que": "37 peixes no fundo do Subnautica: gravar a voz (23 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-subnautica-37-peixes-lost-river.md@v4",
-   "fechada_em": "2026-12-15T23:03-03:00",
-   "nota": "voz completa no Gravar, 23 de 23, 15/12 22h58"
-  },
-  {
-   "id": "p332",
-   "aberta_em": "2026-12-08T22:48-03:00",
-   "agente": "Tarrafa",
-   "video": "Ele deixou o Subnautica tão rápido que a comida estragava antes de ele conseguir comer",
-   "o_que": "Comida que estraga no Subnautica: gravar a voz (21 frases, versão 5 refeita pelo seu pedido de 08/12, aprovada pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "narracao:short_subnautica_dias_1_segundo",
-   "fechada_em": "2026-12-15T23:13-03:00",
-   "nota": "voz completa no Gravar, 21 de 21, 15/12"
   },
   {
    "id": "p333",
@@ -5740,5 +5704,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T22:44-03:00"
+ "gerado_em": "2026-12-17T23:18-03:00"
 }
