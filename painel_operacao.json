@@ -5173,42 +5173,6 @@
    "status": "aberta"
   },
   {
-   "id": "p330",
-   "aberta_em": "2026-12-08T22:03-03:00",
-   "agente": "Arpão",
-   "video": "Dizem que o monstro do mar do GTA 6 só sai de noite, e um cara mergulhou no escuro pra conferir",
-   "o_que": "Monstro do mar do GTA 6: gravar a voz (21 frases, aprovado pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-gta6-monstro-do-mar-de-noite.md@v2",
-   "fechada_em": "2026-12-15T23:42-03:00",
-   "nota": "voz completa, 23 de 23, 15/12"
-  },
-  {
-   "id": "p334",
-   "aberta_em": "2026-12-08T23:25-03:00",
-   "agente": "Tarrafa",
-   "video": "O grito do Ghast do Minecraft é um gato de verdade (canal 2)",
-   "o_que": "gravar a voz (13 frases, versão 4 refeita pelas lições de hoje, aprovada pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "narracao:short_grito_ghast_gato",
-   "fechada_em": "2026-12-15T23:45-03:00",
-   "nota": "voz completa, 13 de 13, 15/12"
-  },
-  {
-   "id": "p335",
-   "aberta_em": "2026-12-09T00:37-03:00",
-   "agente": "Tarrafa",
-   "video": "Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho (canal 2)",
-   "o_que": "gravar a voz (24 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "narracao:short_traje_fnaf_anda",
-   "fechada_em": "2026-12-15T23:39-03:00",
-   "nota": "voz completa, 24 de 24, 15/12"
-  },
-  {
    "id": "p338",
    "aberta_em": "2026-12-14T11:45-03:00",
    "agente": "Periscópio",
@@ -5680,5 +5644,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T23:35-03:00"
+ "gerado_em": "2026-12-18T00:45-03:00"
 }
