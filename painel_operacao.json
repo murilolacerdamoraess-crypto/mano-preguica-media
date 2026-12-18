@@ -5133,18 +5133,6 @@
    ]
   },
   {
-   "id": "p301",
-   "aberta_em": "2026-11-25T09:31-03:00",
-   "agente": "Bússola",
-   "video": "Meta 3: Short em 4 h com 1 ajuste",
-   "o_que": "decidir se o prazo da Meta 3 (3 Shorts seguidos feitos em 4 h com no máximo 1 ajuste) passa de 30/11 pra 15/12. Não fecha até 30/11 porque não tem voz nova sua desde 12/11 (você viajou); hoje está 0 de 3.",
-   "onde": "Decidir",
-   "status": "cancelada",
-   "chave": "bussola:meta3-prazo",
-   "fechada_em": "2026-12-16T11:54-03:00",
-   "nota": "O prazo perguntado (15/12) já passou; o ritmo da edição agora se mede no m45 e no m49"
-  },
-  {
    "id": "p310",
    "aberta_em": "2026-12-01T09:32-03:00",
    "agente": "Sextante",
@@ -5163,17 +5151,6 @@
    "onde": "Decidir",
    "status": "aberta",
    "chave": "decisao:longo-contado-volta"
-  },
-  {
-   "id": "p315",
-   "aberta_em": "2026-12-02T11:05-03:00",
-   "agente": "Periscópio",
-   "video": "Quests pagas novas no Lurkit (02/12)",
-   "o_que": "Ver 3 quests pagas do Lurkit e dizer se algum serve: EverRail (sobrevivência num trem, YouTube 12+ min ou live de 2 h, lance seu, ângulo: sobrevivência no gelo combina, mas pede longo); MOGA TD (tower defense co-op, aceita Short, lance seu, até 09/12, ângulo: não dá pra dizer sem ver o jogo); DiscPods (corrida em arena, só YouTube longo 10+ min, lance seu, sem ângulo claro). Nenhuma mostra valor fixo, você propõe o preço. Nada foi pedido.",
-   "onde": "Outro",
-   "status": "cancelada",
-   "fechada_em": "2026-12-16T11:54-03:00",
-   "nota": "MOGA TD venceu em 09/12; as outras duas pedem vídeo longo e não têm ângulo nosso"
   },
   {
    "id": "p322",
@@ -5531,5 +5508,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T10:57-03:00"
+ "gerado_em": "2026-12-18T11:56-03:00"
 }
