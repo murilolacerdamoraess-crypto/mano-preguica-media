@@ -5719,8 +5719,10 @@
    "video": "Ela roubou um caça no GTA 6 sem encostar no controle",
    "o_que": "gravar a voz (20 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_gta6_caca_sem_controle"
+   "status": "feita",
+   "chave": "narracao:short_gta6_caca_sem_controle",
+   "fechada_em": "2026-12-17T22:32-03:00",
+   "nota": "gravado pelo Murilo em 17/12 ~22h25 (20 de 20 frases)"
   },
   {
    "id": "p374",
@@ -5768,5 +5770,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T22:27-03:00"
+ "gerado_em": "2026-12-17T22:32-03:00"
 }
