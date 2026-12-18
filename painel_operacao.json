@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5300,18 +5332,6 @@
    "chave": "capa:short-52-submarino-1960"
   },
   {
-   "id": "p363",
-   "aberta_em": "2026-12-16T12:10-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
-   "o_que": "assistir a v1 (2:20) e escolher o título. Sai qui 24/12 18h no principal. Link: https://drive.google.com/file/d/1qCDpzAKxZhD-BBrPmcti149PYFMGApqN/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1qCDpzAKxZhD-BBrPmcti149PYFMGApqN",
-   "fechada_em": "2026-12-16T19:00-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12; título 1 escolhido: Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio. Só o áudio muda (Tesoura), sem voltar pra ele"
-  },
-  {
    "id": "p364",
    "aberta_em": "2026-12-16T12:16-03:00",
    "agente": "Tarrafa",
@@ -5322,18 +5342,6 @@
    "chave": "narracao:short_robo_piloto_gigantes_de_aco",
    "fechada_em": "2026-12-17T22:26-03:00",
    "nota": "gravado pelo Murilo em 17/12 ~22h20 (17 de 17 frases)"
-  },
-  {
-   "id": "p365",
-   "aberta_em": "2026-12-16T13:06-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
-   "o_que": "assistir a v1 (2:05) e escolher o título. Sai ter 22/12 18h no principal. Link: https://drive.google.com/file/d/1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1rFDuHClhsDnYLBsrYXveNAzSiflLUFf6",
-   "fechada_em": "2026-12-16T18:56-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12 com ajustes: foto do Mister Peeps com o peixe e mochila com ele na p10, s e f estourados e o t de Subnautica abafado em 1:36. Tesoura corrige e troca o arquivo, não volta pra ele aprovar. Título já escolhido"
   },
   {
    "id": "p366",
@@ -5476,5 +5484,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T18:35-03:00"
+ "gerado_em": "2026-12-18T19:19-03:00"
 }
