@@ -996,64 +996,32 @@
  ],
  "equipe": [
   {
-   "nome": "Sonar",
-   "funcao": "Descoberta de pautas"
+   "nome": "Produto",
+   "funcao": "Nazus Produto"
   },
   {
-   "nome": "Farol",
-   "funcao": "Vídeos longos"
+   "nome": "UX e UI",
+   "funcao": "Nazus UX e UI"
   },
   {
-   "nome": "Arpão",
-   "funcao": "Shorts"
+   "nome": "Estrategista da conta",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Anzol",
-   "funcao": "Embalagem"
+   "nome": "Estrategista Aliê",
+   "funcao": "Nazus Estrategista da conta"
   },
   {
-   "nome": "Âncora",
-   "funcao": "Vitrine"
+   "nome": "Dev pedir-e-barra",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Leme",
-   "funcao": "Publicação MP2"
+   "nome": "Dev robo-e-consertos",
+   "funcao": "Nazus Dev"
   },
   {
-   "nome": "Sextante",
-   "funcao": "Análise"
-  },
-  {
-   "nome": "Lente",
-   "funcao": "Direção de produção"
-  },
-  {
-   "nome": "Periscópio",
-   "funcao": "Publicação e navegador"
-  },
-  {
-   "nome": "Tarrafa",
-   "funcao": "Shorts"
-  },
-  {
-   "nome": "Tesoura",
-   "funcao": "Edição de vídeo"
-  },
-  {
-   "nome": "Crivo",
-   "funcao": "Qualidade"
-  },
-  {
-   "nome": "Prumo",
-   "funcao": "Aprendizado dos ajustes"
-  },
-  {
-   "nome": "Bússola",
-   "funcao": "Metas e plano"
-  },
-  {
-   "nome": "Maré",
-   "funcao": "Canal IA (teste dos 30)"
+   "nome": "Dev listas-e-telas",
+   "funcao": "Nazus Dev"
   }
  ],
  "backlog": [
@@ -5311,30 +5279,6 @@
    "nota": "gravado pelo Murilo em 17/12 ~22h (19 de 19 frases)"
   },
   {
-   "id": "p348",
-   "aberta_em": "2026-12-16T01:58-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Colocaram uma pessoa dentro da armadura do Fallout de verdade pela primeira vez",
-   "o_que": "Ver o Short do Fallout com a legenda menor (canal 2, 2:12) e aprovar ou apontar o que muda. Com o seu OK até umas 15h de hoje, ele sai às 18h. Link: https://drive.google.com/file/d/1bha7xGQhwIVonRspocQE9OIXHA5b7N_4/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1bha7xGQhwIVonRspocQE9OIXHA5b7N_4",
-   "fechada_em": "2026-12-16T08:05-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12, 8h04: 'fallout aprovado'"
-  },
-  {
-   "id": "p349",
-   "aberta_em": "2026-12-16T03:01-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
-   "o_que": "Ver o Short do Hulk com a legenda menor (canal 2, 1:59) e aprovar ou apontar o que muda. Link: https://drive.google.com/file/d/1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1KngoDC1la95CrHoxi7Qdshfvd8v2jHQP",
-   "fechada_em": "2026-12-16T08:13-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12: 'hulk aprovado tbm'"
-  },
-  {
    "id": "p350",
    "aberta_em": "2026-12-16T03:10-03:00",
    "agente": "Arpão",
@@ -5355,77 +5299,6 @@
    "chave": "narracao:short_gargantuan_lego_morde",
    "fechada_em": "2026-12-17T22:21-03:00",
    "nota": "gravado pelo Murilo em 17/12 ~22h15 (17 de 17 frases)"
-  },
-  {
-   "id": "p352",
-   "aberta_em": "2026-12-16T04:38-03:00",
-   "agente": "Tesoura",
-   "video": "Short: O Reaper do Subnautica contra o megalodon: quem ganha essa briga?",
-   "o_que": "Assistir e aprovar o Short do Reaper contra o megalodon (#54). Sai amanhã, qui 17/12, às 18h. Link: https://drive.google.com/file/d/1pXk3ZpWDDnjWTkVm3krHLY9CPJ-zA8E0/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1pXk3ZpWDDnjWTkVm3krHLY9CPJ-zA8E0",
-   "fechada_em": "2026-12-16T08:09-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12: 'megalodon aprovado [...] na verdade ele está muito bom'"
-  },
-  {
-   "id": "p353",
-   "aberta_em": "2026-12-16T07:11-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Ela encheu o mar do Subnautica de Gargantuans e tentou zerar o jogo nadando",
-   "o_que": "assistir a v1 (2 min 19 s) e aprovar ou pedir ajuste; sai sexta, 18/12, às 18h. Link: https://drive.google.com/file/d/1itbTfFFovM4TBM9MJAA39q04rDZYmRF6/view",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1itbTfFFovM4TBM9MJAA39q04rDZYmRF6",
-   "fechada_em": "2026-12-16T08:17-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12: 'gargantuans aprovado tbm com uma ressalva, ali nos 2:07 que eu to dizendo até a peça ficar pronta aparece o mar [...] não precisa refazer'"
-  },
-  {
-   "id": "p354",
-   "aberta_em": "2026-12-16T07:30-03:00",
-   "agente": "Faxina",
-   "video": "Mac",
-   "o_que": "liberar disco: só 47.0 GB livres depois da faxina (mínimo 40 GB); ver o log ~/.canal-agente/faxina-mac.log",
-   "onde": "Decidir",
-   "status": "cancelada",
-   "fechada_em": "2026-12-16T08:09-03:00",
-   "nota": "o disco está acima do mínimo de 40 GB; não há nada pro Murilo decidir"
-  },
-  {
-   "id": "p355",
-   "aberta_em": "2026-12-16T08:07-03:00",
-   "agente": "Leme",
-   "video": "Short: Esses caras estão construindo a armadura do Fallout na vida real (canal 2)",
-   "o_que": "Clicar em Programar ANTES DAS 18h de hoje (16/12) pro Short do Fallout sair às 18h no canal 2. A tela já está aberta na janela do navegador do canal 2, na Visibilidade, com 16 de dez. 18:00 preenchido: é só apertar Programar. Se a janela tiver fechado, abra https://studio.youtube.com/video/bDBsRZrMyUw/edit, Editar rascunho, Visibilidade, Programar, 16/12 às 18:00 (o rascunho não guarda a data).",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:fallout-armadura",
-   "fechada_em": "2026-12-16T08:14-03:00",
-   "nota": "Murilo programou o Fallout; API confirma privado com publishAt 2026-12-16T21:00Z (16/12 18h)"
-  },
-  {
-   "id": "p356",
-   "aberta_em": "2026-12-16T08:22-03:00",
-   "agente": "Leme",
-   "video": "Short: Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor (canal 2)",
-   "o_que": "Clicar em Programar pro Short da mão do Hulk sair quinta 17/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, com 17 de dez. 18:00 preenchido. Se a janela tiver fechado, abra https://studio.youtube.com/video/avERnXoLWSQ/edit, Editar rascunho, Visibilidade, Programar, 17/12 às 18:00 (o rascunho não guarda a data).",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:mao-hulk",
-   "fechada_em": "2026-12-16T08:37-03:00",
-   "nota": "programado pelo Murilo em 16/12; conferido no YouTube: 17/12 às 18h"
-  },
-  {
-   "id": "p357",
-   "aberta_em": "2026-12-16T08:26-03:00",
-   "agente": "Periscópio",
-   "video": "Short: O Reaper do Subnautica contra o megalodon: quem ganha essa briga?",
-   "o_que": "Programar o Short do Reaper contra o megalodon pra sair quinta 17/12 às 18h no canal principal (clique antes desse horário). A janela do navegador do canal principal já está aberta nesse Short, na etapa Adequação para publicidade (título, descrição, capa, produtos, jogo e vídeo relacionado já conferidos). Faça assim: (1) marque Nenhuma das opções e clique em Enviar classificação; (2) Avançar até a Visibilidade; (3) escolha Do privado ao público, ponha a data 17 de dez. de 2026 e a hora 18:00 e clique em Programar. Se a janela tiver fechado, abra https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=b84arSe6u-A e, se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha (o rascunho não guarda a data).",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "clique:megalodon-short-principal-17-12",
-   "fechada_em": "2026-12-16T08:37-03:00",
-   "nota": "programado pelo Murilo em 16/12; conferido no YouTube: 17/12 às 18h"
   },
   {
    "id": "p358",
@@ -5660,5 +5533,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T07:46-03:00"
+ "gerado_em": "2026-12-18T08:46-03:00"
 }
