@@ -3630,6 +3630,14 @@
    "prazo": ""
   },
   {
+   "tipo": "18/12 07h09 rotina do banco, automático",
+   "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (rotina_copia.sh: line 44: /copia_seguranca.sh: No such file or directory).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "18/12 04h39 rotina do banco, automático",
    "titulo": "**FALHOU a cópia de segurança diária do banco do painel: a cópia ou a prova de restauração não passou (pg_dump: detail: Query was: SELECT last_value, is_called FROM public.concorrentes_videos_id_seq).** Quem resolve: Lente (não é tarefa de navegador; aviso aqui pra ninguém perder). Log em ~/.canal-agente/banco/rotina.log.",
    "etapa": "",
@@ -5644,5 +5652,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T07:07-03:00"
+ "gerado_em": "2026-12-18T07:27-03:00"
 }
