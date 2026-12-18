@@ -5089,18 +5089,6 @@
    "nota": "O prazo perguntado (15/12) já passou; o ritmo da edição agora se mede no m45 e no m49"
   },
   {
-   "id": "p304",
-   "aberta_em": "2026-11-26T13:10-03:00",
-   "agente": "Arpão",
-   "video": "O maior predador do Subnautica 2 não morre, então três amigos prenderam ele onde ele nasce",
-   "o_que": "gravar a voz (23 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-collector-preso-onde-nasce-subnautica-2.md@v5",
-   "fechada_em": "2026-12-15T23:28-03:00",
-   "nota": "voz completa no Gravar, 21 de 21, 15/12"
-  },
-  {
    "id": "p307",
    "aberta_em": "2026-11-26T17:30-03:00",
    "agente": "Tesoura",
@@ -5195,18 +5183,6 @@
    "chave": "roteiro:short-gta6-monstro-do-mar-de-noite.md@v2",
    "fechada_em": "2026-12-15T23:42-03:00",
    "nota": "voz completa, 23 de 23, 15/12"
-  },
-  {
-   "id": "p333",
-   "aberta_em": "2026-12-08T23:15-03:00",
-   "agente": "Tarrafa",
-   "video": "Um submarino de 1960 foi mais fundo que o Cyclops do Subnautica",
-   "o_que": "gravar a voz (24 frases, versão 5 refeita pelas lições de hoje, aprovada pelo Crivo; gravar aprova o roteiro)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "narracao:short_submarino_1960_cyclops",
-   "fechada_em": "2026-12-15T23:18-03:00",
-   "nota": "voz completa no Gravar, 24 de 24, 15/12"
   },
   {
    "id": "p334",
@@ -5704,5 +5680,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T23:18-03:00"
+ "gerado_em": "2026-12-17T23:35-03:00"
 }
