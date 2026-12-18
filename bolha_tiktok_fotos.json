@@ -960,6 +960,10 @@
 {
 "t": 1797583526,
 "v": 274
+},
+{
+"t": 1797620049,
+"v": 274
 }
 ],
 "views": 274
@@ -1153,7 +1157,7 @@
 "v": 37800
 }
 ],
-"views": 61200
+"views": 61300
 },
 "7695518494489627925": {
 "titulo": "o jogo que o alien deveria ter copiado #alien #aliens #games #curiosi...",
@@ -1299,7 +1303,7 @@
 "v": 431
 }
 ],
-"views": 5512
+"views": 5513
 },
 "7693291794297015604": {
 "titulo": "o alien muda de forma dependendo de quem ele usou #alien #xenomorfo #...",
@@ -1882,7 +1886,7 @@
 "v": 2752
 }
 ],
-"views": 4169
+"views": 4171
 },
 "7697745159374572816": {
 "titulo": "Ele afundou o Subnautica 10 mil metros e achou uma mensagem de outro ...",
@@ -3425,7 +3429,7 @@
 "v": 10100
 }
 ],
-"views": 14600
+"views": 14700
 },
 "7702198101641104661": {
 "titulo": "Ela teve que construir a moto do Mario Kart World pra fantasia de Hal...",
@@ -4465,7 +4469,7 @@
 "v": 3567
 }
 ],
-"views": 6043
+"views": 6055
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -4636,7 +4640,7 @@
 "v": 298
 }
 ],
-"views": 536
+"views": 537
 },
 "7705908946741120274": {
 "titulo": "Esse cara tinha um cartucho do Mario que valia mais de 10 mil dólares...",
@@ -6025,7 +6029,7 @@
 "v": 10100
 }
 ],
-"views": 13000
+"views": 13100
 },
 "7708506553292164373": {
 "titulo": "Esse cara tá tentando transformar um PS2 quebrado num portátil #games...",
@@ -6156,7 +6160,7 @@
 "v": 149
 }
 ],
-"views": 195
+"views": 196
 },
 "7708877602403978502": {
 "titulo": "Fizeram o traje de FNAF que esmaga quem veste, e testaram num boneco ...",
@@ -6586,7 +6590,7 @@
 "v": 157
 }
 ],
-"views": 268
+"views": 272
 },
 "7709619778574355732": {
 "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99 #gta6 #games #jogos",
@@ -7011,7 +7015,7 @@
 "v": 1182
 }
 ],
-"views": 1458
+"views": 1461
 },
 "7710603106383449351": {
 "titulo": "Tem item proibido na cápsula do tempo do Subnautica, e os jogadores b...",
@@ -7975,7 +7979,7 @@
 "v": 3432
 }
 ],
-"views": 3541
+"views": 3543
 },
 "7715186409165917448": {
 "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tento...",
@@ -8234,7 +8238,7 @@
 "v": 891
 }
 ],
-"views": 967
+"views": 976
 },
 "7715928171966778644": {
 "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica...",
@@ -8552,7 +8556,7 @@
 "v": 728
 }
 ],
-"views": 742
+"views": 743
 },
 "7717041717995769108": {
 "titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais d...",
@@ -8711,7 +8715,7 @@
 "v": 662
 }
 ],
-"views": 668
+"views": 670
 },
 "7717784212870302983": {
 "titulo": "Ele atravessou o Subnautica nadando por baixo do mapa, a quase 2 mil ...",
@@ -8940,9 +8944,13 @@
 {
 "t": 1797601176,
 "v": 4255
+},
+{
+"t": 1797620049,
+"v": 4280
 }
 ],
-"views": 4255
+"views": 4280
 },
 "7718526147167866113": {
 "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extin...",
@@ -9119,9 +9127,13 @@
 {
 "t": 1797601176,
 "v": 3073
+},
+{
+"t": 1797620049,
+"v": 3082
 }
 ],
-"views": 3073
+"views": 3082
 },
 "7719267995062750470": {
 "titulo": "Disseram que o Subnautica dele tava fácil, então ele deixou o jogo qu...",
@@ -9282,9 +9294,13 @@
 {
 "t": 1797601176,
 "v": 1311
+},
+{
+"t": 1797620049,
+"v": 1326
 }
 ],
-"views": 1311
+"views": 1326
 },
 "7720381886685596949": {
 "titulo": "Disseram por 24 anos que o Luigi estava escondido no Mario 64, e acha...",
@@ -9309,9 +9325,13 @@
 {
 "t": 1797601176,
 "v": 417
+},
+{
+"t": 1797620049,
+"v": 459
 }
 ],
-"views": 417
+"views": 459
 }
 }
 }
