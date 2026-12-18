@@ -5214,17 +5214,6 @@
    "status": "aberta"
   },
   {
-   "id": "p339",
-   "aberta_em": "2026-12-14T12:44-03:00",
-   "agente": "Periscópio",
-   "video": "TikTok deslogado no navegador do agente",
-   "o_que": "Entrar no TikTok @manopreguica na aba que deixei aberta e marcada (QR code pelo celular). Sem isso não dá pra ver até 17/12 se os 2 vídeos desqualificados (bateria na lava e Pokémon no Subnautica) voltaram a ganhar dinheiro",
-   "onde": "Outro",
-   "status": "feita",
-   "fechada_em": "2026-12-16T09:15-03:00",
-   "nota": "16/12: o Periscópio viu a conta já logada no navegador do agente; Murilo disse que os 2 vídeos voltaram a ganhar"
-  },
-  {
    "id": "p340",
    "aberta_em": "2026-12-14T12:48-03:00",
    "agente": "Sextante",
@@ -5253,17 +5242,6 @@
    ],
    "fechada_em": "2026-12-17T11:38-03:00",
    "nota": "Murilo em 17/12: 'eu n to em casa até janeiro então fica dificil de se comprometer'"
-  },
-  {
-   "id": "p343",
-   "aberta_em": "2026-12-15T11:07-03:00",
-   "agente": "Periscópio",
-   "video": "TikTok: 2 logins novos",
-   "o_que": "Ver se os 2 logins novos no TikTok @manopreguica foram você: 09/12 às 09h31 (Chrome, Paraná) e 14/12 às 15h44 (com código de verificação). Se foram, ignorar; se algum não foi, trocar a senha no app.",
-   "onde": "Outro",
-   "status": "feita",
-   "fechada_em": "2026-12-16T09:14-03:00",
-   "nota": "Murilo, 16/12: os dois logins foram ele"
   },
   {
    "id": "p344",
@@ -5345,18 +5323,6 @@
     "Pode testar a cena",
     "Agora não"
    ]
-  },
-  {
-   "id": "p359",
-   "aberta_em": "2026-12-16T08:44-03:00",
-   "agente": "Periscópio",
-   "video": "Short: Ela encheu o mar do Subnautica de Gargantuans e tentou zerar o jogo nadando",
-   "o_que": "Programar o Short dos Gargantuans para sexta, 18/12, às 18h (canal principal). Já está pronto até a Adequação, a aba está aberta no navegador do agente. 1) Abra o link https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=mh472hPMQYY (se cair na página Detalhes do vídeo, volte à lista de Shorts e clique em Editar rascunho, no canto de cima à direita da linha). 2) Na Adequação, marque Nenhuma das opções e clique em Enviar classificação. 3) Avance até a Visibilidade, escolha Programar, 18 de dez. de 2026, 18:00, e clique em Programar.",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "clique:gargantuans-short-principal-18-12",
-   "fechada_em": "2026-12-16T08:55-03:00",
-   "nota": "Murilo programou em 16/12; API confirma 18/12 18h, privado e processado"
   },
   {
    "id": "p360",
@@ -5565,5 +5531,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T08:47-03:00"
+ "gerado_em": "2026-12-18T09:30-03:00"
 }
