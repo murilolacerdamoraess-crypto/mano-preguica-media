@@ -5109,18 +5109,6 @@
    ]
   },
   {
-   "id": "p268",
-   "aberta_em": "2026-11-18T16:43-03:00",
-   "agente": "Arpão",
-   "video": "Ela trouxe de volta o maior monstro do Subnautica e tentou zerar com dezenas deles soltos",
-   "o_que": "gravar a voz (17 frases, aprovado pelo Crivo)",
-   "onde": "Gravar",
-   "status": "feita",
-   "chave": "roteiro:short-gargantuan-vivo-cyclops-foguete.md@v5",
-   "fechada_em": "2026-12-15T21:32-03:00",
-   "nota": "gravou 15/12 ~21h (aprovado no Gravar)"
-  },
-  {
    "id": "p301",
    "aberta_em": "2026-11-25T09:31-03:00",
    "agente": "Bússola",
@@ -5774,5 +5762,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-17T21:08-03:00"
+ "gerado_em": "2026-12-17T21:38-03:00"
 }
