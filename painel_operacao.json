@@ -3070,7 +3070,7 @@
   {
    "tipo": "Short",
    "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
-   "etapa": "programado no canal 2 para 17/12 18h (conferido pela API; https://studio.youtube.com/video/avERnXoLWSQ/edit)",
+   "etapa": "publicado no canal 2 em 17/12 18h (conferido público pela API; https://studio.youtube.com/video/avERnXoLWSQ/edit)",
    "responsavel": "Leme",
    "falta_murilo": "",
    "prazo": "qui 17/12 18h (canal 2)"
@@ -3286,10 +3286,10 @@
   {
    "tipo": "Short",
    "titulo": "Ele refez o traje de FNAF que esmaga quem veste, e agora o traje anda sozinho",
-   "etapa": "pronto pro clique no canal 2 (Studio com 22/12 18h preenchido; título, descrição, capa, 1 produto, jogo e relacionado conferidos)",
+   "etapa": "programado no canal 2 para ter 22/12 18h (conferido pela API; https://studio.youtube.com/video/Pq-c4y_2248/edit)",
    "responsavel": "Leme",
-   "falta_murilo": "apertar Programar no Studio",
-   "prazo": ""
+   "falta_murilo": "",
+   "prazo": "ter 22/12 18h (canal 2)"
   }
  ],
  "navegador": [
@@ -5476,5 +5476,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T12:12-03:00"
+ "gerado_em": "2026-12-18T12:34-03:00"
 }
