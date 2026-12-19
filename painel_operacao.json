@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -5519,8 +5551,19 @@
    "video": "Facebook: publicar o app da Meta",
    "o_que": "Publicar o app: no Chrome que está aberto, ir na aba 'Canal Agente Painel | Meta for Developers', clicar no botão azul Publicar (canto de baixo à direita) e, se abrir um termo, ler e decidir você. Depois me avisar no chat.",
    "onde": "Outro",
+   "status": "cancelada",
+   "fechada_em": "2026-12-19T13:31-03:00",
+   "nota": "não precisa mais: reaberta com o nome novo do app"
+  },
+  {
+   "id": "p387",
+   "aberta_em": "2026-12-19T13:31-03:00",
+   "agente": "Leme",
+   "video": "Facebook: publicar o app da Meta",
+   "o_que": "Publicar o app: no Chrome que está aberto, ir na aba 'Mano Preguiça | Meta for Developers', clicar no botão azul Publicar (canto de baixo à direita) e, se abrir um termo, ler e decidir você. Depois me avisar no chat.",
+   "onde": "Outro",
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-19T13:30-03:00"
+ "gerado_em": "2026-12-19T13:31-03:00"
 }
