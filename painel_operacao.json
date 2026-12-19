@@ -3342,10 +3342,10 @@
   {
    "tipo": "Short",
    "titulo": "GTA 6 tem um monstro escondido no fundo do mar, e dizem que ele só aparece de madrugada",
-   "etapa": "edição (17/12 16h23: a versão 1, de 2 min 28, aprovada pelo Crivo, está no Assistir; sai qua 23/12/2026 às 18h no principal)",
+   "etapa": "agendado (sáb 19/12/2026 18h no principal, https://youtube.com/shorts/MllZdVhr4Ao)",
    "responsavel": "Tesoura",
-   "falta_murilo": "assistir e aprovar ou pedir ajuste até ter 22/12",
-   "prazo": "22/12"
+   "falta_murilo": "",
+   "prazo": ""
   },
   {
    "tipo": "Short",
@@ -5485,5 +5485,5 @@
    "chave": "roteiro:short-capsula-7-maquina-quebrada.md@v2"
   }
  ],
- "gerado_em": "2026-12-19T10:31-03:00"
+ "gerado_em": "2026-12-19T10:34-03:00"
 }
