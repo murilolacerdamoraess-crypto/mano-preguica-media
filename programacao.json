@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T02:30:52.099158-03:00",
+ "gerado_em": "2026-12-19T13:06:45.322749-03:00",
  "mes": {
   "postados": 6,
   "teto": 93,
@@ -19,6 +19,12 @@
      "video_id": "q7k1RgkWo7s",
      "titulo": "Esse cara tá fazendo um sabre de luz de verdade, e um erro de madrugada salvou o projeto",
      "quando": "2026-12-19T18:00:00-03:00",
+     "fonte": "metricool"
+    },
+    {
+     "video_id": "avERnXoLWSQ",
+     "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
+     "quando": "2026-12-20T18:00:00-03:00",
      "fonte": "metricool"
     }
    ],
