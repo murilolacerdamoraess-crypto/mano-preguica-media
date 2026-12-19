@@ -1329,7 +1329,7 @@
    "por_que_agora": "GTA 6 saiu em 19/11; os vídeos são de 22 e 23/11; o post que o Murilo mandou é resposta ao clipe do Tonin, que tinha 1.345.403 views no X.",
    "formato": "Short 30 a 45 s",
    "concorrencia": "nenhuma no YouTube (buscas \"gta 6 túnel pintado\", \"gta 6 parede pintada túnel\", \"gta 6 papa léguas túnel\", \"gta 6 túnel falso bateu\", 23/11)",
-   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-tunel-pintado.md v1, no Crivo); antes: livre (pauta de TESTE pro Decidir do Murilo, candidata do T16 ao lado da P146 a P148)",
+   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-tunel-pintado.md v1, no Gravar desde 19/12); antes: livre (pauta de TESTE pro Decidir do Murilo, candidata do T16 ao lado da P146 a P148)",
    "frente": "2 (outro jogo com hype), janela do lançamento.",
    "pendente": ""
   },
@@ -1353,7 +1353,7 @@
    "por_que_agora": "GTA 6 saiu em 19/11; o vídeo é de 21/11 e tem 123.228 (canal de 150 mil); \"All Bigfoot Encounters\" (THE GAMER EYES) tem 548.201.",
    "formato": "Short 1,5 a 2 min",
    "concorrencia": "o \"achei o Pé-Grande\" já existe em português (Kleberiano Games, 132.252; LipaoGamer, 127.478; Nobreza Games, 53.490); a virada do xerife quase não (O Meu Canal de Games, explicando o fim do mistério, 77.452)",
-   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-pe-grande-cacador.md v1, no Crivo); antes: livre (pauta de TESTE pro Decidir do Murilo, 2ª rodada de 23/11)",
+   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-pe-grande-cacador.md v1, no Gravar desde 19/12); antes: livre (pauta de TESTE pro Decidir do Murilo, 2ª rodada de 23/11)",
    "frente": "",
    "pendente": ""
   },
@@ -1365,7 +1365,7 @@
    "por_que_agora": "GTA 6 saiu em 19/11; o guia é de 20/11 (102.062) e a cena do Dan Allen de 19/11 (121.339).",
    "formato": "Short 1,5 a 2 min",
    "concorrencia": "forte (LipaoGamer, \"achei e INVADI A ÁREA 51! (Aliens)\", 297.940; Gameplayrj, \"ALIEN Easter Egg SINISTRO\", 129.005)",
-   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-abducao-alien-preso.md v1, no Crivo); antes: livre (pauta de TESTE pro Decidir do Murilo, 2ª rodada de 23/11)",
+   "status": "pego por Arpão (19/12/2026, pedido do Murilo; roteiros/short-gta6-abducao-alien-preso.md v1, no Gravar desde 19/12); antes: livre (pauta de TESTE pro Decidir do Murilo, 2ª rodada de 23/11)",
    "frente": "",
    "pendente": ""
   },
@@ -2981,6 +2981,30 @@
   },
   {
    "tipo": "Short",
+   "titulo": "Tem um Pé-Grande escondido no GTA 6, e o caçador não quer te contar quem ele é",
+   "etapa": "gravação (texto no Gravar com 17 frases; versão 1 aprovada pelo Crivo em 19/12; pedido seu, a data sai depois da voz)",
+   "responsavel": "Arpão",
+   "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
+   "titulo": "No GTA 6 dá pra ser abduzido, e isso te leva até um alien preso numa base secreta",
+   "etapa": "gravação (texto no Gravar com 17 frases; versão 1 aprovada pelo Crivo em 19/12; pedido seu, a data sai depois da voz)",
+   "responsavel": "Arpão",
+   "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
+   "titulo": "Tem um túnel no GTA 6 que é só uma pintura na parede, e os jogadores estão batendo nele",
+   "etapa": "gravação (texto no Gravar com 9 frases; versão 1 aprovada pelo Crivo em 19/12; pedido seu, a data sai depois da voz)",
+   "responsavel": "Arpão",
+   "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
    "titulo": "Levaram 5 meses montando o Gargantuan de LEGO, e a boca dele morde",
    "etapa": "gravação (texto no Gravar com 17 frases; versão 1 aprovada pelo Crivo em 16/12; data a definir pela Lente)",
    "responsavel": "Arpão",
@@ -2998,7 +3022,7 @@
   {
    "tipo": "Short",
    "titulo": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
-   "etapa": "gravação (texto no Gravar com 19 frases; versão 1 aprovada pelo Crivo em 16/12; data a definir pela Lente)",
+   "etapa": "gravação (texto no Gravar com 14 frases; versão 2, contada de novo porque a primeira estava confusa, aprovada pelo Crivo em 19/12; data a definir pela Lente)",
    "responsavel": "Arpão",
    "falta_murilo": "gravar a voz",
    "prazo": ""
