@@ -5266,17 +5266,6 @@
    "status": "aberta"
   },
   {
-   "id": "p328",
-   "aberta_em": "2026-12-08T09:30-03:00",
-   "agente": "Leme",
-   "video": "TikTok parado: falta entrar no Metricool",
-   "o_que": "Entrar no Metricool pelo terminal do Leme: digitar /mcp, escolher metricool e fazer o login que abre no navegador (uns 2 min). Sem isso o TikTok não recebe vídeo novo: o último é de 14/12. O do Luigi (15/12) e o do sabre (16/12) não saíram, e o da luva é hoje, 17/12, às 18h. Depois do login, o Leme marca os três.",
-   "onde": "Outro",
-   "status": "feita",
-   "fechada_em": "2026-12-17T13:03-03:00",
-   "nota": "Login do Metricool voltou 17/12; Luigi 17/12, luva 18/12, sabre 19/12 agendados 18h e conferidos."
-  },
-  {
    "id": "p329",
    "aberta_em": "2026-12-08T11:03-03:00",
    "agente": "Periscópio",
@@ -5539,5 +5528,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-19T13:03-03:00"
+ "gerado_em": "2026-12-19T13:05-03:00"
 }
