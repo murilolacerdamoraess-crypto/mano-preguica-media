@@ -5528,7 +5528,16 @@
    "status": "feita",
    "fechada_em": "2026-12-19T10:36-03:00",
    "nota": "salvo pelo Murilo; conferido na API em 19/12: 37 peixes 26/12 18h, comida 27/12 18h"
+  },
+  {
+   "id": "p384",
+   "aberta_em": "2026-12-19T12:22-03:00",
+   "agente": "Maestro",
+   "video": "Espaço do Google Drive",
+   "o_que": "Abrir one.google.com com a conta murilo.lacerda.moraess, entrar em Gerenciar assinatura e ver o que aconteceu com o plano de 5 TB. Hoje a conta voltou pra 15 GB, com 698 GB guardados nela. Se o plano venceu, decidir se renova. Nada foi apagado.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-19T12:21-03:00"
+ "gerado_em": "2026-12-19T12:22-03:00"
 }
