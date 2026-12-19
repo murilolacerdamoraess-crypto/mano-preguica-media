@@ -3014,8 +3014,8 @@
   {
    "tipo": "Short",
    "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo",
-   "etapa": "edição (voz completa, 19 de 19 frases gravadas em 17/12; a ordem de edição vem da Lente; mira o primeiro dia vazio, ter 05/01/2027)",
-   "responsavel": "Lente",
+   "etapa": "edição (voz completa, plano de edição pronto em 19/12; sai ter 05/01/2027 às 18h no principal)",
+   "responsavel": "Tesoura",
    "falta_murilo": "",
    "prazo": ""
   },
@@ -3359,7 +3359,7 @@
  "navegador": [
   {
    "tipo": "19/12 Anzol → Periscópio",
-   "titulo": "**ARQUIVO MAIOR DE 2 CAPAS JÁ FEITAS (#61 e #63; sem pressa, até seg 28/12).** Escolhidas: `CAPA POSTER - Flow 2.png` e `CAPA LEGO MORDE - Flow 2.png`. No Flow, abrir essas mesmas duas imagens e ver se o menu de baixar oferece tamanho maior (2K) sem pagar nada. Se oferecer, salvar na mesma pasta de cada uma com ` (grande)` no fim do nome e conferir que a imagem é a mesma. **Não gerar de novo, não comprar crédito e não assinar nada.** Se não oferecer, anotar aqui e encerrar: ficam as de 756x1344.",
+   "titulo": "**FEITO 19/12 (Periscópio): o 2K (\"Aprimorada\") baixa de graça, saldo seguiu 50. `CAPA POSTER - Flow 2 (grande).jpg` e `CAPA LEGO MORDE - Flow 2 (grande).jpg`, 1512x2688, nas pastas. Mesma imagem nas duas, mas no pôster o 2K redesenhou traços das palavrinhas chinesas pequenas do fundo (o título 语言无国界 e o inglês estão iguais).** **ARQUIVO MAIOR DE 2 CAPAS JÁ FEITAS (#61 e #63; sem pressa, até seg 28/12).** Escolhidas: `CAPA POSTER - Flow 2.png` e `CAPA LEGO MORDE - Flow 2.png`. No Flow, abrir essas mesmas duas imagens e ver se o menu de baixar oferece tamanho maior (2K) sem pagar nada. Se oferecer, salvar na mesma pasta de cada uma com ` (grande)` no fim do nome e conferir que a imagem é a mesma. **Não gerar de novo, não comprar crédito e não assinar nada.** Se não oferecer, anotar aqui e encerrar: ficam as de 756x1344.",
    "etapa": "",
    "responsavel": "",
    "falta_murilo": "",
@@ -5539,5 +5539,5 @@
    "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-19T12:22-03:00"
+ "gerado_em": "2026-12-19T12:25-03:00"
 }
