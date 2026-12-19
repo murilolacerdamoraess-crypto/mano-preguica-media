@@ -5342,17 +5342,6 @@
    "status": "aberta"
   },
   {
-   "id": "p361",
-   "aberta_em": "2026-12-16T11:03-03:00",
-   "agente": "Periscópio",
-   "video": "Quests pagas novas no Lurkit (16/12)",
-   "o_que": "Ver 2 quests pagas novas e dizer se alguma vale proposta sua (o valor você sugere na oferta; entrar até 22/12, 19h no horário da plataforma; um vídeo curto no TikTok ou YouTube basta, divulgando o playtest na Steam com link rastreável e pesquisa): (1) Vegelypse, ação, https://www.lurkit.com/activations/vegelypse-playtest-promo , postar em até 10 dias depois do contrato; (2) Monolith: Rogue TD, defesa de torres, https://www.lurkit.com/activations/monolith-playtest-promo , prazo de postagem não aparece sem login. Ângulo: não dá pra dizer sem ver os jogos.",
-   "onde": "Outro",
-   "status": "cancelada",
-   "fechada_em": "2026-12-17T11:05-03:00",
-   "nota": "juntada na p342 em 17/12, uma decisão só; os links continuam escritos aqui"
-  },
-  {
    "id": "p362",
    "aberta_em": "2026-12-16T11:38-03:00",
    "agente": "Anzol",
@@ -5406,17 +5395,6 @@
    "chave": "narracao:short_gta6_luta_satanas",
    "fechada_em": "2026-12-17T22:37-03:00",
    "nota": "gravado pelo Murilo em 17/12 ~22h35 (19 de 19 frases)"
-  },
-  {
-   "id": "p375",
-   "aberta_em": "2026-12-17T11:04-03:00",
-   "agente": "Periscópio",
-   "video": "Lurkit: 5 pagas novas com Short, ver se algum ângulo serve",
-   "o_que": "Decidir se vale dar lance no Lurkit (valor e prazo só aparecem logado; todas aceitam Short de YouTube ou TikTok, pagamento combinado no lance). Links em lurkit.com/activations/: 14-overmind (sobrevivência no espaço com anomalias, ângulo: acordar nos destroços e a regra que muda a cada setor); world-of-sea-battle-eng-game-promotion-2026 (MMO naval da era dos piratas, ângulo: o pior erro de um capitão novo; não sei se o jogo rende sem ver); aether-iron-update-4 (RPG de contrabandista com combate de veículos por turno, ângulo: escolha de diálogo que muda o destino; precisa ver o jogo); zombie-rain-skyscraper-security-play-the-demo (FPS retrô de zumbi, demo grátis na Steam, ângulo: não dá pra dizer sem ver); everrail-the-true-scale-update (sobrevivência com trem em coop, a quest pede vídeo de 12+ min ou live, Short só como opção 3). Entra no mesmo pacote da p342 e p361.",
-   "onde": "Outro",
-   "status": "cancelada",
-   "fechada_em": "2026-12-17T11:05-03:00",
-   "nota": "juntada na p342 em 17/12, uma decisão só; os links continuam escritos aqui"
   },
   {
    "id": "p376",
@@ -5504,5 +5482,5 @@
    "nota": "salvo pelo Murilo; conferido na API em 19/12: 37 peixes 26/12 18h, comida 27/12 18h"
   }
  ],
- "gerado_em": "2026-12-19T11:02-03:00"
+ "gerado_em": "2026-12-19T11:06-03:00"
 }
