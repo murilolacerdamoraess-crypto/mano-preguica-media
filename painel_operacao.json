@@ -996,32 +996,64 @@
  ],
  "equipe": [
   {
-   "nome": "Produto",
-   "funcao": "Nazus Produto"
+   "nome": "Sonar",
+   "funcao": "Descoberta de pautas"
   },
   {
-   "nome": "UX e UI",
-   "funcao": "Nazus UX e UI"
+   "nome": "Farol",
+   "funcao": "Vídeos longos"
   },
   {
-   "nome": "Estrategista da conta",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Arpão",
+   "funcao": "Shorts"
   },
   {
-   "nome": "Estrategista Aliê",
-   "funcao": "Nazus Estrategista da conta"
+   "nome": "Anzol",
+   "funcao": "Embalagem"
   },
   {
-   "nome": "Dev pedir-e-barra",
-   "funcao": "Nazus Dev"
+   "nome": "Âncora",
+   "funcao": "Vitrine"
   },
   {
-   "nome": "Dev robo-e-consertos",
-   "funcao": "Nazus Dev"
+   "nome": "Leme",
+   "funcao": "Publicação MP2"
   },
   {
-   "nome": "Dev listas-e-telas",
-   "funcao": "Nazus Dev"
+   "nome": "Sextante",
+   "funcao": "Análise"
+  },
+  {
+   "nome": "Lente",
+   "funcao": "Direção de produção"
+  },
+  {
+   "nome": "Periscópio",
+   "funcao": "Publicação e navegador"
+  },
+  {
+   "nome": "Tarrafa",
+   "funcao": "Shorts"
+  },
+  {
+   "nome": "Tesoura",
+   "funcao": "Edição de vídeo"
+  },
+  {
+   "nome": "Crivo",
+   "funcao": "Qualidade"
+  },
+  {
+   "nome": "Prumo",
+   "funcao": "Aprendizado dos ajustes"
+  },
+  {
+   "nome": "Bússola",
+   "funcao": "Metas e plano"
+  },
+  {
+   "nome": "Maré",
+   "funcao": "Canal IA (teste dos 30)"
   }
  ],
  "backlog": [
@@ -3326,6 +3358,22 @@
  ],
  "navegador": [
   {
+   "tipo": "19/12 Anzol → Periscópio",
+   "titulo": "**CAPA DO PÔSTER DO SUBNAUTICA 2 (#61, sai ter 05/01 18h; sem pressa, até seg 28/12 à noite).** Flow, conta murilo.lacerda.moraess (a do PRO; conferir no avatar a conta e o saldo), 9:16, 1 geração x2, anexos na ordem, dentro dos créditos do plano, sem tratar a imagem. Pasta `Mano Preguica/_refs capa - Shorts 26-10/Poster Subnautica 2/` (conta manopreguicacontato); IMAGEM 1, 2 e 3 = REF 1, REF 2 e REF 3. Saída `CAPA POSTER - Flow 1.png`/`Flow 2.png`. Conferir letra por letra contra a REF 2: o texto em chinês 语言无国界 e o LANGUAGE KNOWS NO BARRIERS; se saírem trocados, ou se o homem ganhar rosto, não serve. Conferir os acentos de TÁ e AÍ. Texto (literal): \"Capa vertical 9:16, 1080x1920, fotorrealista, com a mesma arrumação da IMAGEM 3, cena de dentro de um navio naufragado. Só dois elementos. Na metade de cima, quase da largura do quadro, o pôster da IMAGEM 2 exatamente como ele é (a mesma silhueta preta de homem sem rosto, o mesmo peito laranja, a mesma luz azul, as mesmas letras em chinês e em inglês, a mesma máquina acesa embaixo, a mesma moldura), de frente, aceso, pendurado na parede de metal gasta e enferrujada da IMAGEM 1. O pôster é a única coisa clara e colorida; a parede em volta é escura, com a luz azul do pôster batendo nela. O homem do pôster continua sem rosto, só a silhueta. Logo abaixo do pôster, sem encostar nele, pouco abaixo da metade da altura do quadro, o texto em 3D 'POR QUE ELE TÁ AÍ?', com acento agudo no A de TÁ e no I de AÍ e ponto de interrogação, em uma linha só, quase da largura do quadro, em letras de pôster de suspense, maiúsculas, retas, pesadas, condensadas e sem serifa, de metal branco frio, com sombra escura e forte atrás; nada de letra de desenho animado, arredondada ou inflada. O texto termina antes de 65% da altura. O quarto de baixo do quadro é só a parede escura. Sem pessoa, sem mergulhador, sem monstro. Sem outro texto, sem logo, sem moldura no quadro, sem faixa preta.\"",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
+   "tipo": "19/12 Anzol → Periscópio",
+   "titulo": "**CAPA DO GARGANTUAN DE LEGO (#63, sai sex 08/01 18h; sem pressa, até seg 28/12 à noite).** Flow, conta murilo.lacerda.moraess (a do PRO; conferir no avatar a conta e o saldo), 9:16, 1 geração x2, anexos na ordem, dentro dos créditos do plano, sem tratar a imagem. Pasta `Mano Preguica/_refs capa - Shorts 26-10/Gargantuan LEGO/` (conta manopreguicacontato); IMAGEM 1, 2 e 3 = REF 1, REF 2 e REF 3. Saída `CAPA LEGO MORDE - Flow 1.png`/`Flow 2.png`. Se a boca virar bicho de verdade, se deixar de ser peça de LEGO ou se a mão sair deformada (contar os dedos), não serve. Texto (literal): \"Capa vertical 9:16, 1080x1920, fotografia realista, com a mesma arrumação da IMAGEM 3. Só três elementos. Na metade de cima, enchendo o quadro de um lado ao outro, a cabeça de monstro feita de peças de LEGO da IMAGEM 1 exatamente como ela é (as mesmas peças pretas, as mesmas bolinhas brancas, os mesmos dentes brancos, a mesma boca comprida bem aberta), com os dentes da frente iguais aos da IMAGEM 2. A mesma mão da IMAGEM 1, na mesma posição e sem mudar nada nela, segura o mesmo boneco de LEGO azul deitado dentro da boca aberta. Tudo continua sendo brinquedo de montar, com os encaixes das peças aparecendo. O quarto atrás fica bem desfocado e escuro, sem objeto nem caixa pra ler, e uma luz forte de lado faz os dentes brilharem. Logo abaixo da mão, pouco abaixo da metade da altura do quadro, o texto em 3D 'VAI MORDER?', com ponto de interrogação, em uma linha só, quase da largura do quadro, em letras maiúsculas, retas, pesadas e grossas, brancas, com sombra escura e forte atrás. O texto termina antes de 68% da altura. O quarto de baixo do quadro é só fundo escuro desfocado. Sem rosto de pessoa. Sem outro texto, sem logo, sem moldura, sem faixa preta.\"",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
+  },
+  {
    "tipo": "",
    "titulo": "**FEITO 19/12 (Periscópio): `CAPA SATANAS - Flow 3.png` e `Flow 4.png` salvas. Espinhos saíram nas duas; a cena NÃO subiu (só entrou fumaça nas pernas, escopeta até perto de 92%). Flow 3 perdeu o chifre da direita; Flow 4 manteve os três.** [19/12 Anzol → Periscópio] **CAPA DO SATANÁS, 2ª E ÚLTIMA RODADA, SÓ O ENQUADRAMENTO (#66, sai qua 23/12 18h; até hoje à noite).** Mesma conta (murilo.lacerda.moraess, conferir saldo), mesmo modelo, 9:16, 1 geração x2, sem tratar a imagem. Pasta `Mano Preguica/_refs capa - Shorts 26-10/Satanas GTA 6/`; IMAGEM 1 = `CAPA SATANAS - Flow 1.png`. Saída `CAPA SATANAS - Flow 3.png`/`Flow 4.png`. Se o rosto dela, a escopeta ou a sombra mudarem, não serve, e fica a Flow 1: não gerar mais. Texto (literal): \"Capa vertical 9:16, 1080x1920, fotorrealista. Mantenha a IMAGEM 1 igual em tudo (a mesma sombra preta com o mesmo chifre pra cima e os mesmos dois chifres pros lados, o mesmo braço levantado, o mesmo fogo, a mesma mulher com o mesmo rosto, a mesma camiseta e a mesma escopeta vermelha, o mesmo texto 'MATOU O SATANÁS?' com as mesmas letras, o acento e a interrogação) e mude só duas coisas. (1) O enquadramento: a cena inteira sobe no quadro. A sombra fica cortada pela borda de cima na ponta do chifre, o texto fica em um terço da altura do quadro, e a mulher sobe junto, com a escopeta inteira, até a ponta do cano, terminando antes de três quartos da altura. Embaixo dela, o quarto de baixo do quadro é só fumaça escura e brasas, cobrindo as pernas. (2) Os ombros e os braços da sombra ficam lisos, sem espinhos. Sem outro texto, sem logo, sem moldura, sem faixa preta.\"",
    "etapa": "",
@@ -5490,5 +5538,5 @@
    "nota": "salvo pelo Murilo; conferido na API em 19/12: 37 peixes 26/12 18h, comida 27/12 18h"
   }
  ],
- "gerado_em": "2026-12-19T11:25-03:00"
+ "gerado_em": "2026-12-19T11:30-03:00"
 }
