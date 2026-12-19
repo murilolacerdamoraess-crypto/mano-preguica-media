@@ -1113,7 +1113,7 @@
    "por_que_agora": "saiu em 12/12/2026 e tem 417.139 views em 2 dias.",
    "formato": "Short 2 a 3 min",
    "concorrencia": "nenhum vídeo em português sobre este feito (busca de 14/12 \"pizzaria do freddy na garagem\" e \"construiu a pizzaria do fnaf de verdade\": só gameplay e Minecraft).",
-   "status": "LIBERADA pelo Murilo em 17/12/2026 (\"pode fazer\"), próxima do canal 2, na frente do Gigantes de Aço; roteiro com a Tarrafa a partir de sáb 19/12, sem colar no FNAF de 22/12. Antes: em espera (modo fim de ano do Murilo, 08/12: no canal 2 só vai construção com tamanho ou risco, e a garagem é do mesmo tipo do quarto que virou Pokédex, que o placar conta como construção sem risco; volta depois das festas, atrás da P152 e sem colar com ela)",
+   "status": "pego por Tarrafa (no Gravar desde 19/12, 15 frases). LIBERADA pelo Murilo em 17/12/2026 (\"pode fazer\"), próxima do canal 2, na frente do Gigantes de Aço; roteiro com a Tarrafa a partir de sáb 19/12, sem colar no FNAF de 22/12. Antes: em espera (modo fim de ano do Murilo, 08/12: no canal 2 só vai construção com tamanho ou risco, e a garagem é do mesmo tipo do quarto que virou Pokédex, que o placar conta como construção sem risco; volta depois das festas, atrás da P152 e sem colar com ela)",
    "frente": "2 (outro jogo com público grande).",
    "pendente": ""
   },
@@ -3037,10 +3037,18 @@
   },
   {
    "tipo": "Short",
-   "titulo": "Fizeram o Gigantes de Aço na vida real, e colocaram um cara pra lutar contra o robô",
-   "etapa": "gravação (texto no Gravar com 17 frases; versão 6, refeita em 16/12 a pedido do Maestro e aprovada pelo Crivo; canal 2, uns 2 min 24; agora o vídeo mostra quem decidia os golpes do robô: um piloto escondido fora da jaula; sem data ainda)",
+   "titulo": "Ela nunca tinha mexido com madeira, e decidiu construir a pizzaria do FNAF na garagem de casa",
+   "etapa": "gravação (texto no Gravar com 15 frases; versão 1 aprovada pelo Crivo em 19/12; canal 2, uns 2 min 17; sai antes do Gigantes de Aço; data com o Leme)",
    "responsavel": "Tarrafa",
    "falta_murilo": "gravar a voz",
+   "prazo": ""
+  },
+  {
+   "tipo": "Short",
+   "titulo": "Fizeram o Gigantes de Aço na vida real, e colocaram um cara pra lutar contra o robô",
+   "etapa": "roteiro aprovado (gravado; texto no Gravar com 17 frases; versão 6, refeita em 16/12 a pedido do Maestro e aprovada pelo Crivo; canal 2, uns 2 min 24; agora o vídeo mostra quem decidia os golpes do robô: um piloto escondido fora da jaula; voz completa em 17/12, 17 de 17; sai depois da pizzaria do FNAF)",
+   "responsavel": "Tarrafa",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5399,7 +5407,17 @@
    "chave": "programar:gta6-monstro-do-mar:MllZdVhr4Ao",
    "fechada_em": "2026-12-17T17:57-03:00",
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
+  },
+  {
+   "id": "p378",
+   "aberta_em": "2026-12-19T10:22-03:00",
+   "agente": "Tarrafa",
+   "video": "Ela nunca tinha mexido com madeira, e decidiu construir a pizzaria do FNAF na garagem de casa",
+   "o_que": "gravar a voz (15 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "narracao:short_pizzaria_fnaf_garagem"
   }
  ],
- "gerado_em": "2026-12-19T10:17-03:00"
+ "gerado_em": "2026-12-19T10:22-03:00"
 }
