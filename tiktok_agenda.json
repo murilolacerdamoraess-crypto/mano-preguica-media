@@ -501,6 +501,16 @@
    "agendado_por": "metricool",
    "isAigc": false,
    "nota": "17/12: Metricool voltou com o login; voz real do Murilo (sem selo de IA), PUBLIC_TO_EVERYONE conferido no getScheduledPosts; nada no perfil nem agendado antes. Luva passou pra 18/12 (7 dias, 11/12 18h) e Luigi veio pra hoje; sabre 19/12."
+  },
+  {
+   "video_id": "avERnXoLWSQ",
+   "quando": "2026-12-20T18:00:00-03:00",
+   "titulo": "Esse cara fez a mão do Hulk de verdade, e a força estourou o medidor",
+   "metricool_id": 475861132,
+   "status": "agendado",
+   "isAigc": false,
+   "agendado_por": "metricool",
+   "nota": "19/12: pedido do Maestro; nada maduro pra 20/12 (regra de 10/11: melhor postar do que não postar). Voz real do Murilo. Nada no perfil nem na agenda antes. Arquivo do Drive (yt-dlp falhou)."
   }
  ]
 }
