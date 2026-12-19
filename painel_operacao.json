@@ -5353,78 +5353,6 @@
    "status": "aberta"
   },
   {
-   "id": "p367",
-   "aberta_em": "2026-12-16T22:14-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Ele fez de verdade o traje do FNAF que anda sozinho e fecha em quem tá dentro",
-   "o_que": "assistir o Short do FNAF (canal 2, sai ter 22/12 às 18h) e aprovar ou pedir ajuste, até dom 20/12",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1kvDQi0pThMbR9s4gFweKZRBiXGeWLIsm",
-   "fechada_em": "2026-12-16T22:52-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12, 22h: 'muito bom o do fnaf'"
-  },
-  {
-   "id": "p368",
-   "aberta_em": "2026-12-16T22:35-03:00",
-   "agente": "Tesoura",
-   "video": "Short: Ele deixou o Subnautica tão rápido que a comida estragava antes de ele conseguir comer",
-   "o_que": "assistir o Short da comida que estraga (canal principal, sai sex 25/12 às 18h) e aprovar ou pedir ajuste, até qui 24/12",
-   "onde": "Assistir",
-   "status": "feita",
-   "chave": "video:1U9SvvZvFU6x4e-D86wejtPT2YNnyrdWQ",
-   "fechada_em": "2026-12-16T22:52-03:00",
-   "nota": "aprovado pelo Murilo no chat em 16/12, 22h: 'e do sal tbm'"
-  },
-  {
-   "id": "p369",
-   "aberta_em": "2026-12-16T23:29-03:00",
-   "agente": "Leme",
-   "video": "Short: Ele fez de verdade o traje do FNAF que anda sozinho e fecha em quem tá dentro (canal 2)",
-   "o_que": "Clicar em Programar pro Short do traje de FNAF sair terça 22/12 às 18h no canal 2 (clique antes desse horário). A tela já está aberta na janela do navegador do canal 2, em Visibilidade, com 22 de dez. 18:00 preenchido e o botão Concluir pra você apertar (título, descrição, capa, 1 produto, jogo e vídeo relacionado conferidos). Se a janela tiver fechado, abra https://studio.youtube.com/video/Pq-c4y_2248/edit, Visibilidade, Programar, 22/12 às 18:00 (o rascunho não guarda a data).",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:fnaf-anda-22-12",
-   "fechada_em": "2026-12-17T00:28-03:00",
-   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h27: 22/12 às 18h"
-  },
-  {
-   "id": "p370",
-   "aberta_em": "2026-12-16T23:30-03:00",
-   "agente": "Periscópio",
-   "video": "Short: Existe um segredo numa cápsula do Subnautica, e o site do jogo conta quantas vezes acharam",
-   "o_que": "Fazer a Adequação e Programar pro Short da cápsula sair terça 22/12 às 18h (canal principal). A tela já está aberta na janela do navegador, na etapa Adequação: marcar Nenhuma das opções, Enviar classificação, Avançar até a Visibilidade, Programar, e pôr 22 de dez. de 2026 às 18:00. Se a aba não estiver na tela, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=PcRWglyl-SM (se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho, no canto de cima à direita). Já feitos e conferidos: arquivo certo (voz nova), título, descrição, 12 tags, jogo Subnautica, capa AMIGO DENTRO, 1 produto marcado (chaveiro de jogo), vídeo relacionado (o longo da arma contra os leviatãs), playlist VIDEOS CURTOS, IA Não.",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:peixinho-capsula:2026-12-22",
-   "fechada_em": "2026-12-17T00:52-03:00",
-   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h52: 22/12 às 18h"
-  },
-  {
-   "id": "p371",
-   "aberta_em": "2026-12-16T23:36-03:00",
-   "agente": "Periscópio",
-   "video": "Short: Ele ficou preso no fundo do Subnautica e levou 37 peixes como tanque de oxigênio",
-   "o_que": "Fazer a Adequação e Programar pro Short sair quinta 24/12 às 18h (canal principal). A tela está aberta na janela do navegador, na etapa Adequação: marcar Nenhuma das opções, Enviar classificação, Avançar até a Visibilidade, Programar, e pôr 24 de dez. de 2026 às 18:00. Se a aba não estiver na tela, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=AeSfdKg5nTA (se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho, no canto de cima à direita). Já feitos e conferidos: arquivo certo (voz nova), título, descrição, 12 tags, jogo Subnautica, capa ISSO DÁ AR, 1 produto marcado (chaveiro de jogo), vídeo relacionado (o longo da arma contra os leviatãs), playlist VIDEOS CURTOS, IA Não.",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:37peixes:2026-12-24",
-   "fechada_em": "2026-12-17T01:01-03:00",
-   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 1h01: 24/12 às 18h"
-  },
-  {
-   "id": "p372",
-   "aberta_em": "2026-12-16T23:36-03:00",
-   "agente": "Periscópio",
-   "video": "Short: Ele deixou o Subnautica tão rápido que a comida estragava antes de ele conseguir comer",
-   "o_que": "Fazer a Adequação e Programar pro Short sair sexta 25/12 às 18h (canal principal). A tela está aberta na janela do navegador, na etapa Adequação: marcar Nenhuma das opções, Enviar classificação, Avançar até a Visibilidade, Programar, e pôr 25 de dez. de 2026 às 18:00. Se a aba não estiver na tela, abrir https://studio.youtube.com/channel/UCRKX-GV-beUtYs2IQD-f6jg/videos/short?d=ud&udvid=vDsMKL_As-0 (se cair na página Detalhes do vídeo, voltar à lista de Shorts e clicar em Editar rascunho, no canto de cima à direita). Já feitos e conferidos: arquivo certo (voz nova), título, descrição, 12 tags, jogo Subnautica, capa JÁ TÁ PODRE, 1 produto marcado (chaveiro de jogo), vídeo relacionado (o longo da arma contra os leviatãs), playlist VIDEOS CURTOS, IA Não.",
-   "onde": "Studio",
-   "status": "feita",
-   "chave": "programar:comida:2026-12-25",
-   "fechada_em": "2026-12-17T00:28-03:00",
-   "nota": "programado pelo Murilo; conferido no YouTube em 17/12 0h27: 25/12 às 18h"
-  },
-  {
    "id": "p373",
    "aberta_em": "2026-12-17T01:12-03:00",
    "agente": "Arpão",
@@ -5484,5 +5412,5 @@
    "nota": "programado pelo Murilo; conferido no YouTube em 17/12 17h56: 19/12 às 18h"
   }
  ],
- "gerado_em": "2026-12-18T19:19-03:00"
+ "gerado_em": "2026-12-19T01:26-03:00"
 }
