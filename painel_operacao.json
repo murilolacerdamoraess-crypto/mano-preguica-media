@@ -5269,8 +5269,10 @@
    "video": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
    "o_que": "gravar a voz (19 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
    "onde": "Gravar",
-   "status": "aberta",
-   "chave": "narracao:short_capsula_maquina_quebrada"
+   "status": "cancelada",
+   "chave": "narracao:short_capsula_maquina_quebrada",
+   "fechada_em": "2026-12-19T10:31-03:00",
+   "nota": "Trocada: a história foi contada de novo (versão 2, 14 frases) e o texto antigo saiu do Gravar em 19/12"
   },
   {
    "id": "p351",
@@ -5417,7 +5419,47 @@
    "onde": "Gravar",
    "status": "aberta",
    "chave": "narracao:short_pizzaria_fnaf_garagem"
+  },
+  {
+   "id": "p379",
+   "aberta_em": "2026-12-19T10:31-03:00",
+   "agente": "Arpão",
+   "video": "Tem um Pé-Grande escondido no GTA 6, e o caçador não quer te contar quem ele é",
+   "o_que": "gravar a voz (17 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "roteiro:short-gta6-pe-grande-cacador.md@v1"
+  },
+  {
+   "id": "p380",
+   "aberta_em": "2026-12-19T10:31-03:00",
+   "agente": "Arpão",
+   "video": "No GTA 6 dá pra ser abduzido, e isso te leva até um alien preso numa base secreta",
+   "o_que": "gravar a voz (17 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "roteiro:short-gta6-abducao-alien-preso.md@v1"
+  },
+  {
+   "id": "p381",
+   "aberta_em": "2026-12-19T10:31-03:00",
+   "agente": "Arpão",
+   "video": "Tem um túnel no GTA 6 que é só uma pintura na parede, e os jogadores estão batendo nele",
+   "o_que": "gravar a voz (9 frases, versão 1 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "roteiro:short-gta6-tunel-pintado.md@v1"
+  },
+  {
+   "id": "p382",
+   "aberta_em": "2026-12-19T10:31-03:00",
+   "agente": "Arpão",
+   "video": "Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
+   "o_que": "gravar a voz (14 frases, versão 2 aprovada pelo Crivo; gravar aprova o roteiro)",
+   "onde": "Gravar",
+   "status": "aberta",
+   "chave": "roteiro:short-capsula-7-maquina-quebrada.md@v2"
   }
  ],
- "gerado_em": "2026-12-19T10:26-03:00"
+ "gerado_em": "2026-12-19T10:31-03:00"
 }
