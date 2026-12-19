@@ -5502,7 +5502,25 @@
    "o_que": "Abrir one.google.com com a conta murilo.lacerda.moraess, entrar em Gerenciar assinatura e ver o que aconteceu com o plano de 5 TB. Hoje a conta voltou pra 15 GB, com 698 GB guardados nela. Se o plano venceu, decidir se renova. Nada foi apagado.",
    "onde": "Outro",
    "status": "aberta"
+  },
+  {
+   "id": "p385",
+   "aberta_em": "2026-12-19T13:30-03:00",
+   "agente": "Faxina",
+   "video": "Mac",
+   "o_que": "liberar disco: só 43.8 GB livres depois da faxina (mínimo 40 GB); ver o log ~/.canal-agente/faxina-mac.log",
+   "onde": "Decidir",
+   "status": "aberta"
+  },
+  {
+   "id": "p386",
+   "aberta_em": "2026-12-19T13:30-03:00",
+   "agente": "Leme",
+   "video": "Facebook: publicar o app da Meta",
+   "o_que": "Publicar o app: no Chrome que está aberto, ir na aba 'Canal Agente Painel | Meta for Developers', clicar no botão azul Publicar (canto de baixo à direita) e, se abrir um termo, ler e decidir você. Depois me avisar no chat.",
+   "onde": "Outro",
+   "status": "aberta"
   }
  ],
- "gerado_em": "2026-12-19T13:29-03:00"
+ "gerado_em": "2026-12-19T13:30-03:00"
 }
