@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T13:15:03.609603Z",
+ "gerado_em": "2026-12-19T13:17:05.751438Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -817,14 +817,14 @@
    "arquivo": "short-capsula-7-maquina-quebrada.md",
    "name": "SHORT - Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
    "titulo_roteiro": "SHORT - Dá pra zerar o Subnautica começando com uma máquina que erra 2 de cada 3 coisas?",
-   "description": "Short do canal principal (P138, do Sonar, 16/12), a partir do desafio do canal Ninjaspazboy com o mod da cápsula 7. O pronome de quem fez não foi confirmado, então a fala e o título não usam \"ele\" nem \"ela\".",
-   "status": "roteiro aprovado pelo Crivo, no Gravar (versão 1)",
+   "description": "Short do canal principal (P138, do Sonar, 16/12), a partir do desafio do canal Ninjaspazboy com o mod da cápsula 7. Versão 2, contada de novo em 19/12 porque o Murilo achou a primeira muito confusa. O pronome de quem fez",
+   "status": "roteiro (em conferência (Crivo), versão 2)",
    "gate": "",
    "video_id": null,
    "publicado_em": null,
    "formato": "short MP1 (voz real do Murilo)",
    "motor": null,
-   "versao": "1",
+   "versao": "2",
    "fonte_yt": "R-HtszyJ6QQ"
   },
   {
@@ -1052,6 +1052,20 @@
    "fonte_yt": null
   },
   {
+   "arquivo": "short-gta6-abducao-alien-preso.md",
+   "name": "SHORT - No GTA 6 dá pra ser abduzido, e isso te leva até um alien preso numa base secreta",
+   "titulo_roteiro": "SHORT - No GTA 6 dá pra ser abduzido, e isso te leva até um alien preso numa base secreta",
+   "description": "Short do canal principal (P148, do Sonar, 23/11), pedido direto do Murilo. Fontes são o guia do MrDalekJD e a cena do Dan Allen Gaming, com os quadros conferidos.",
+   "status": "roteiro (em conferência (Crivo), versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "dRflari7pQA"
+  },
+  {
    "arquivo": "short-gta6-caca-sem-controle.md",
    "name": "SHORT - Ela roubou um caça no GTA 6 sem encostar no controle",
    "titulo_roteiro": "SHORT - Ela roubou um caça no GTA 6 sem encostar no controle",
@@ -1106,6 +1120,20 @@
    "motor": null,
    "versao": "1",
    "fonte_yt": "vet3RV4ssvE"
+  },
+  {
+   "arquivo": "short-gta6-tunel-pintado.md",
+   "name": "SHORT - Tem um túnel no GTA 6 que é só uma pintura na parede, e os jogadores estão batendo nele",
+   "titulo_roteiro": "SHORT - Tem um túnel no GTA 6 que é só uma pintura na parede, e os jogadores estão batendo nele",
+   "description": "Short curto do canal principal (P150, do Sonar, 23/11), pedido direto do Murilo. Fontes são o EenGamer, o Download Dave Gaming e três matérias. A Rockstar não confirmou que é homenagem ao desenho, e a fala diz isso.",
+   "status": "roteiro (em conferência (Crivo), versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "CkqJMe2qsXg"
   },
   {
    "arquivo": "short-heroi-subnautica-1-13-minutos-no-2.md",
