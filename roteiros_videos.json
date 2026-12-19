@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T13:13:14.320514Z",
+ "gerado_em": "2026-12-19T13:15:03.609603Z",
  "roteiros": [
   {
    "arquivo": "alien-isolation-mike-tanaka-twitter.md",
@@ -1092,6 +1092,20 @@
    "motor": null,
    "versao": "5",
    "fonte_yt": "2WsMtAqqFdU"
+  },
+  {
+   "arquivo": "short-gta6-pe-grande-cacador.md",
+   "name": "SHORT - Tem um Pé-Grande escondido no GTA 6, e o caçador não quer te contar quem ele é",
+   "titulo_roteiro": "SHORT - Tem um Pé-Grande escondido no GTA 6, e o caçador não quer te contar quem ele é",
+   "description": "Short do canal principal (P147, do Sonar, 23/11), pedido direto do Murilo. Fontes são o vídeo do Gator Keys, a legenda do próprio jogo e os guias escritos. O Pé-Grande ser um homem sumido é o que o caçador acredita, e a ",
+   "status": "roteiro (em conferência (Crivo), versão 1)",
+   "gate": "",
+   "video_id": null,
+   "publicado_em": null,
+   "formato": "short MP1 (voz real do Murilo)",
+   "motor": null,
+   "versao": "1",
+   "fonte_yt": "vet3RV4ssvE"
   },
   {
    "arquivo": "short-heroi-subnautica-1-13-minutos-no-2.md",
