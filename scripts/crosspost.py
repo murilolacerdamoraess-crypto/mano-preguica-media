@@ -165,7 +165,15 @@ def ultima_vez(net, p):
 
 # ---------- YouTube: atualizar ledger ----------
 def yt_get(u):
-    return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA)))
+    # 19/12/2026: sem prazo, a conexão morta (Mac dormindo) prendeu a prateleira 15 h e o post da noite 11 h. É só leitura: pode repetir.
+    for volta in range(3):
+        try:
+            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30))
+        except urllib.error.HTTPError:
+            raise
+        except OSError as e:
+            if volta == 2: raise
+            log(f"youtube não respondeu ({e}), tentando de novo"); time.sleep(5)
 def dur2s(du):
     m = re.match(r'^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$', du)
     if not m: return 0
