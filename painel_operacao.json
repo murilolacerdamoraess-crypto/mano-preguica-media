@@ -2982,9 +2982,9 @@
   {
    "tipo": "Short",
    "titulo": "Tem um pôster escondido no Subnautica 2 que guarda a história de um fã que traduziu o jogo",
-   "etapa": "gravação (texto no Gravar com 19 frases; versão 1 aprovada pelo Crivo em 16/12; mira o primeiro dia vazio, ter 05/01/2027)",
-   "responsavel": "Arpão",
-   "falta_murilo": "gravar a voz",
+   "etapa": "edição (voz completa, 19 de 19 frases gravadas em 17/12; a ordem de edição vem da Lente; mira o primeiro dia vazio, ter 05/01/2027)",
+   "responsavel": "Lente",
+   "falta_murilo": "",
    "prazo": ""
   },
   {
@@ -5482,5 +5482,5 @@
    "nota": "salvo pelo Murilo; conferido na API em 19/12: 37 peixes 26/12 18h, comida 27/12 18h"
   }
  ],
- "gerado_em": "2026-12-19T11:06-03:00"
+ "gerado_em": "2026-12-19T11:13-03:00"
 }
