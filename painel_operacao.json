@@ -5132,6 +5132,14 @@
    "responsavel": "",
    "falta_murilo": "",
    "prazo": ""
+  },
+  {
+   "tipo": "19/12 Periscópio",
+   "titulo": "p383 fechada (Maestro conferiu na API: 37 peixes 26/12, comida 27/12). Navegador do perfil mano fechado.",
+   "etapa": "",
+   "responsavel": "",
+   "falta_murilo": "",
+   "prazo": ""
   }
  ],
  "pendencias": [
@@ -5499,8 +5507,10 @@
    "video": "Mudar a data de 2 Shorts",
    "o_que": "Na janela do navegador que deixei na frente, em cada uma das 2 abas: clicar em Concluir (canto de baixo do quadro Visibilidade) e depois em Salvar (no topo da página). Aba da frente, 37 peixes: sáb 26/12 às 18h. Outra aba, comida que estraga: dom 27/12 às 18h. A data já está preenchida.",
    "onde": "Outro",
-   "status": "aberta"
+   "status": "feita",
+   "fechada_em": "2026-12-19T10:36-03:00",
+   "nota": "salvo pelo Murilo; conferido na API em 19/12: 37 peixes 26/12 18h, comida 27/12 18h"
   }
  ],
- "gerado_em": "2026-12-19T10:35-03:00"
+ "gerado_em": "2026-12-19T10:37-03:00"
 }
