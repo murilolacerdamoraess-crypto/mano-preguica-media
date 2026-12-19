@@ -3437,7 +3437,7 @@
 "v": 10100
 }
 ],
-"views": 14800
+"views": 14900
 },
 "7702198101641104661": {
 "titulo": "Ela teve que construir a moto do Mario Kart World pra fantasia de Hal...",
@@ -4477,7 +4477,7 @@
 "v": 3567
 }
 ],
-"views": 6092
+"views": 6100
 },
 "7705537843451497748": {
 "titulo": "Esse cara fez o machado do Kratos na vida real e quebra até tijolo #g...",
@@ -4648,7 +4648,7 @@
 "v": 298
 }
 ],
-"views": 542
+"views": 543
 },
 "7705908946741120274": {
 "titulo": "Esse cara tinha um cartucho do Mario que valia mais de 10 mil dólares...",
@@ -6598,7 +6598,7 @@
 "v": 157
 }
 ],
-"views": 276
+"views": 277
 },
 "7709619778574355732": {
 "titulo": "GTA 6 sai dia 19, eu voltando do trampo às 17:99 #gta6 #games #jogos",
@@ -7987,7 +7987,7 @@
 "v": 3432
 }
 ],
-"views": 3546
+"views": 3547
 },
 "7715186409165917448": {
 "titulo": "Pokémon chegou ao Subnautica, ou pelo menos foi o que esse cara tento...",
@@ -8246,7 +8246,7 @@
 "v": 891
 }
 ],
-"views": 988
+"views": 989
 },
 "7715928171966778644": {
 "titulo": "Por que a bateria do submarino sumia tão rápido na lava do Subnautica...",
@@ -8564,7 +8564,7 @@
 "v": 728
 }
 ],
-"views": 750
+"views": 751
 },
 "7717041717995769108": {
 "titulo": "Ela tentou fazer o lançador de gancho do Batman, e foi a coisa mais d...",
@@ -8970,7 +8970,7 @@
 "v": 4359
 }
 ],
-"views": 4382
+"views": 4399
 },
 "7718526147167866113": {
 "titulo": "Ele zerou o mod mais difícil do Subnautica sem andar, só com um extin...",
@@ -9163,6 +9163,10 @@
 {
 "t": 1797668901,
 "v": 3098
+},
+{
+"t": 1797692403,
+"v": 3098
 }
 ],
 "views": 3098
@@ -9342,6 +9346,10 @@
 {
 "t": 1797668901,
 "v": 1342
+},
+{
+"t": 1797692403,
+"v": 1342
 }
 ],
 "views": 1342
@@ -9412,9 +9420,13 @@
 {
 "t": 1797684951,
 "v": 35300
+},
+{
+"t": 1797692403,
+"v": 38700
 }
 ],
-"views": 35300
+"views": 38700
 }
 }
 }
